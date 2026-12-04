@@ -2473,7 +2473,7 @@
     "id": "world.anlabo.mdnailtool.vpm",
     "author": "An-Labo",
     "hash": "455014ff5c2f95a6997716bc5faeb7c532644c9dbaa6305c55839d10d4b51d5c",
-    "last_updated": "2026-12-03T22:22:47.000Z",
+    "last_updated": "2026-12-03T22:22:46.000Z",
     "packageCount": 1,
     "packages": {
       "world.anlabo.mdnailtool": {
@@ -11317,8 +11317,8 @@
     "name": "あらまあ素敵なショップ",
     "id": "io.github.aramaa.vpm",
     "author": "あらまあ",
-    "hash": "80c459956323c48b45922d1928c28ee0e4e0d58929566c6da881b7d44a85a321",
-    "last_updated": "2026-11-29T04:37:06.000Z",
+    "hash": "d697237d6f52d0d9fa1891a790cb1e4fb65c59438c4b20e18a379ca7c76780e1",
+    "last_updated": "2026-12-04T10:37:28.000Z",
     "packageCount": 3,
     "packages": {
       "jp.aramaa.ochibi-chans-converter-tool": {
@@ -11745,7 +11745,7 @@
         "displayName": "だこちてギミック【ワールド版】",
         "description": "VRChat Worlds向けのプレイヤー抱っこ・投げギミック。",
         "latestVersion": "0.1.0-beta.1",
-        "versionCount": 9,
+        "versionCount": 10,
         "keywords": [],
         "unity": "2022.3",
         "author": {
@@ -11855,6 +11855,18 @@
             "displayName": "だこちてギミック【ワールド版】",
             "description": "VRChat Worlds向けのプレイヤー抱っこ・投げギミック。",
             "url": "https://github.com/aramaa-vr/player-carry-and-throw/releases/download/0.1.2/jp.aramaa.player-carry-and-throw-0.1.2.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": ">=3.10.5 <4.0.0"
+            }
+          },
+          "0.1.3-alpha": {
+            "version": "0.1.3-alpha",
+            "name": "jp.aramaa.player-carry-and-throw",
+            "displayName": "だこちてギミック【ワールド版】",
+            "description": "VRChat Worlds向けのプレイヤー抱っこ・投げギミック。",
+            "url": "https://github.com/aramaa-vr/player-carry-and-throw/releases/download/0.1.3-alpha/jp.aramaa.player-carry-and-throw-0.1.3-alpha.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -14475,7 +14487,7 @@
     "id": "befuddledlabs.linuxvrchatsdkpatch",
     "author": "BefuddledLabs",
     "hash": "3a640f66c15e35c6d7ab0de3a45670c1b6474993e4965be24d1b769863545216",
-    "last_updated": "2026-11-05T16:48:35.000Z",
+    "last_updated": "2026-11-05T16:48:34.000Z",
     "packageCount": 3,
     "packages": {
       "befuddledlabs.linuxvrchatsdkpatch-worlds": {
@@ -15415,7 +15427,7 @@
     "id": "cc.orbiters.vpm",
     "author": "blackorbit",
     "hash": "00accf3c17ea4888965cd17e7d1472cb9a3358781a0830af051f1b9e4e238a05",
-    "last_updated": "2026-12-03T23:25:50.000Z",
+    "last_updated": "2026-12-04T12:28:29.000Z",
     "packageCount": 12,
     "packages": {
       "orbiters.mcb": {
@@ -18727,7 +18739,7 @@
     "id": "com.surarin.vpm",
     "author": "Surarin",
     "hash": "01f63e49ba01b1361e52d2caf566ac678676ad7accb612ed861a8f3a37e444fb",
-    "last_updated": "2026-10-29T09:38:10.000Z",
+    "last_updated": "2026-10-29T09:38:09.000Z",
     "packageCount": 1,
     "packages": {
       "com.surarin.worldtitlegimmick": {
@@ -25825,7 +25837,7 @@
     "id": "com.docme.listing",
     "author": "DocMe",
     "hash": "eb5d9f703a3ea4f0e2136fb2618d56da34f9cdf5aad5e4f8765cf1b18e212c90",
-    "last_updated": "2026-12-03T03:46:48.000Z",
+    "last_updated": "2026-12-04T05:11:39.000Z",
     "packageCount": 5,
     "packages": {
       "com.docme.eye-installer": {
@@ -26695,8 +26707,8 @@
     "name": "Meshia — drcain fork",
     "id": "io.github.drcain1.meshia.repository",
     "author": "drcain1",
-    "hash": "8d8d8d74abf44488e89a5cc357ab144803a6b675ddb0a3afa67c31b3ac5925de",
-    "last_updated": "2026-12-02T22:27:30.000Z",
+    "hash": "79692b38a61f1c5c6c347134516025824cca3f53cd60e33b08c80679f5ccc194",
+    "last_updated": "2026-12-04T12:39:26.000Z",
     "packageCount": 1,
     "packages": {
       "io.github.drcain1.meshia.mesh-simplification": {
@@ -26704,8 +26716,8 @@
         "name": "io.github.drcain1.meshia.mesh-simplification",
         "displayName": "Meshia — drcain fork",
         "description": "Independent Meshia fork maintained by drcain1, with FA-QEM texture-mapping preservation, cascading avatar budgets, and NDMF integration. Based on Meshia by Ram.Type-0. Replaces upstream Meshia; install only one variant per project.",
-        "latestVersion": "1.3.0-beta.5",
-        "versionCount": 32,
+        "latestVersion": "1.3.0-beta.8",
+        "versionCount": 35,
         "keywords": [
           "mesh",
           "optimization",
@@ -26718,6 +26730,42 @@
           "url": "https://github.com/drcain1"
         },
         "versions": {
+          "1.3.0-beta.8": {
+            "version": "1.3.0-beta.8",
+            "name": "io.github.drcain1.meshia.mesh-simplification",
+            "displayName": "Meshia — drcain fork",
+            "description": "Independent Meshia fork maintained by drcain1, with FA-QEM texture-mapping preservation, cascading avatar budgets, and NDMF integration. Based on Meshia by Ram.Type-0. Replaces upstream Meshia; install only one variant per project.",
+            "url": "https://github.com/drcain1/Meshia.MeshSimplification/releases/download/fork-v1.3.0-beta.8/io.github.drcain1.meshia.mesh-simplification-1.3.0-beta.8.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.anatawa12.custom-localization-for-editor-extension": "^1.2.1"
+            }
+          },
+          "1.3.0-beta.7": {
+            "version": "1.3.0-beta.7",
+            "name": "io.github.drcain1.meshia.mesh-simplification",
+            "displayName": "Meshia — drcain fork",
+            "description": "Independent Meshia fork maintained by drcain1, with FA-QEM texture-mapping preservation, cascading avatar budgets, and NDMF integration. Based on Meshia by Ram.Type-0. Replaces upstream Meshia; install only one variant per project.",
+            "url": "https://github.com/drcain1/Meshia.MeshSimplification/releases/download/fork-v1.3.0-beta.7/io.github.drcain1.meshia.mesh-simplification-1.3.0-beta.7.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.anatawa12.custom-localization-for-editor-extension": "^1.2.1"
+            }
+          },
+          "1.3.0-beta.6": {
+            "version": "1.3.0-beta.6",
+            "name": "io.github.drcain1.meshia.mesh-simplification",
+            "displayName": "Meshia — drcain fork",
+            "description": "Independent Meshia fork maintained by drcain1, with FA-QEM texture-mapping preservation, cascading avatar budgets, and NDMF integration. Based on Meshia by Ram.Type-0. Replaces upstream Meshia; install only one variant per project.",
+            "url": "https://github.com/drcain1/Meshia.MeshSimplification/releases/download/fork-v1.3.0-beta.6/io.github.drcain1.meshia.mesh-simplification-1.3.0-beta.6.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.anatawa12.custom-localization-for-editor-extension": "^1.2.1"
+            }
+          },
           "1.3.0-beta.5": {
             "version": "1.3.0-beta.5",
             "name": "io.github.drcain1.meshia.mesh-simplification",
@@ -33230,7 +33278,7 @@
     "id": "com.furality.repos.official",
     "author": "Furality, Inc.",
     "hash": "1f058d849e3d6f8fbf1320164b63cd1f1019b43a7993a1adfa11f274f8288e49",
-    "last_updated": "2026-08-08T02:49:10.000Z",
+    "last_updated": "2026-08-08T02:49:09.000Z",
     "packageCount": 3,
     "packages": {
       "com.furality.sylvashader": {
@@ -37113,7 +37161,7 @@
     "id": "com.synthos.packages",
     "author": "Synthos",
     "hash": "7a912c63b905a4651faf9121ad6c902ab03a31aeb88d98c37b9413137b06e0f7",
-    "last_updated": "2026-12-03T17:47:23.000Z",
+    "last_updated": "2026-12-04T10:07:14.000Z",
     "packageCount": 10,
     "packages": {
       "com.synthos.scene-optimizer": {
@@ -41336,8 +41384,8 @@
     "name": "[VPMM.dev] hackebein",
     "id": "dev.vpmm.public.hackebein",
     "author": "Hackebein",
-    "hash": "3ef531bb180fc8c8e850afc91c16a67e3fafa8d7aa68dfb93c5d44791c7696e2",
-    "last_updated": "2026-12-01T14:05:28.000Z",
+    "hash": "4ae2894fa3b78afd0a24a0bd029195e650afa788e682a9467584733974038167",
+    "last_updated": "2026-12-04T05:34:47.000Z",
     "packageCount": 10,
     "packages": {
       "com.poiyomi.pro": {
@@ -48962,7 +49010,7 @@
     "id": "com.hhotatea.avatar-pose-library.listing",
     "author": "HhotateA",
     "hash": "a41974ff48bfadda8ca1a3c9ab17f8ff2a4f1089fd96f49fe473b98a8cf5ecb9",
-    "last_updated": "2026-11-27T14:58:23.000Z",
+    "last_updated": "2026-11-27T14:58:24.000Z",
     "packageCount": 1,
     "packages": {
       "com.hhotatea.avatar-pose-library": {
@@ -51542,7 +51590,7 @@
     "id": "com.horicraft.vpm",
     "author": "HoriCraft",
     "hash": "dc975d1397ce107372949311ebff9c87b2475ea8a0827d7b3c6c9caa9a314034",
-    "last_updated": "2026-12-03T16:01:59.000Z",
+    "last_updated": "2026-12-04T11:01:16.000Z",
     "packageCount": 1,
     "packages": {
       "com.horicraft.texslim": {
@@ -54545,9 +54593,9 @@
     "name": "kamyu_ VCC Listing",
     "id": "me.kamyu.vpm",
     "author": "kamyu_",
-    "hash": "0d510b5e5d9bfab2911e7ce0c5a34673fce310098bdcc2cc4f52d0b86b6c9eb0",
-    "last_updated": "2026-12-03T03:41:49.000Z",
-    "packageCount": 3,
+    "hash": "5bbc57e74ebea20c26d943f90aae39d9d263946548c717000c1053e40062b8d3",
+    "last_updated": "2026-12-04T01:59:51.000Z",
+    "packageCount": 4,
     "packages": {
       "me.kamyu.tooncolorassistant": {
         "id": "me.kamyu.tooncolorassistant",
@@ -54745,6 +54793,56 @@
               "com.vrchat.avatars": ">=3.7.0",
               "nadena.dev.ndmf": ">=1.5.0 <2.0.0-a",
               "nadena.dev.modular-avatar": ">=1.11.0 <2.0.0-a"
+            }
+          }
+        }
+      },
+      "me.kamyu.hr-osc-avatar": {
+        "id": "me.kamyu.hr-osc-avatar",
+        "name": "me.kamyu.hr-osc-avatar",
+        "displayName": "HR-OSC Avatar",
+        "description": "Heart rate displays for VRChat avatars driven by hr-osc, built with NDMF and Modular Avatar.",
+        "latestVersion": "0.1.0",
+        "versionCount": 2,
+        "keywords": [
+          "avatar",
+          "vrchat",
+          "ndmf",
+          "osc",
+          "heartrate"
+        ],
+        "unity": "2022.3",
+        "author": {
+          "name": "kamyu",
+          "url": "https://github.com/kamyu1537"
+        },
+        "versions": {
+          "0.1.0": {
+            "version": "0.1.0",
+            "name": "me.kamyu.hr-osc-avatar",
+            "displayName": "HR-OSC Avatar",
+            "description": "Heart rate displays for VRChat avatars driven by hr-osc, built with NDMF and Modular Avatar.",
+            "url": "https://kamyu1537.github.io/hr-osc-avatar/vpm/me.kamyu.hr-osc-avatar-0.1.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.7.0",
+              "nadena.dev.ndmf": ">=1.14.8 <2.0.0-a",
+              "nadena.dev.modular-avatar": ">=1.17.0 <2.0.0-a"
+            }
+          },
+          "0.1.1": {
+            "version": "0.1.1",
+            "name": "me.kamyu.hr-osc-avatar",
+            "displayName": "HR-OSC Avatar",
+            "description": "Heart rate displays for VRChat avatars driven by hr-osc, built with NDMF and Modular Avatar.",
+            "url": "https://kamyu1537.github.io/hr-osc-avatar/vpm/me.kamyu.hr-osc-avatar-0.1.1.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.7.0",
+              "nadena.dev.ndmf": ">=1.14.8 <2.0.0-a",
+              "nadena.dev.modular-avatar": ">=1.17.0 <2.0.0-a"
             }
           }
         }
@@ -61964,7 +62062,7 @@
     "id": "com.kikurage1989.utilsscript",
     "author": "kikurage1989_",
     "hash": "a479bbbb44186c8db52473fa68813010d0cde6afd082f97f0ee93a79ee10ca50",
-    "last_updated": "2026-07-30T11:03:58.000Z",
+    "last_updated": "2026-07-30T11:03:57.000Z",
     "packageCount": 2,
     "packages": {
       "com.kikurage1989.utilsscript": {
@@ -74521,7 +74619,7 @@
     "id": "com.mame8.vpm",
     "author": "mame8",
     "hash": "880c4bc843e71444652593ac77a1a92bd04b01453281fbe2f51c3cd1ea8bf95a",
-    "last_updated": "2026-07-02T19:27:29.000Z",
+    "last_updated": "2026-07-02T19:27:30.000Z",
     "packageCount": 3,
     "packages": {
       "com.mame8.animator-controller-context": {
@@ -81119,17 +81217,17 @@
     "name": "Virtual Gryphon Packages",
     "id": "com.nidonocu.virtual-gryphon-packages",
     "author": "Nidonocu",
-    "hash": "8888b2937c7fb3f354d230430c9dab27972616ccacb908dc6418271c7b4e9875",
-    "last_updated": "2026-12-03T20:03:33.000Z",
+    "hash": "9d116c21b3ed42b7d9ed3ddf402a40617f2a49577d0c9d25550d208c5011571f",
+    "last_updated": "2026-12-04T03:04:42.000Z",
     "packageCount": 1,
     "packages": {
       "com.nidonocu.vrcunitytoolbar": {
         "id": "com.nidonocu.vrcunitytoolbar",
         "name": "com.nidonocu.vrcunitytoolbar",
         "displayName": "VRC Unity Toolbar",
-        "description": "Adds additional buttons to the Unity Editor's Toolbar that removes the need to perform various frequent actions done when building avatars and worlds in VR Chat. It also provides various automatic bulk functions via the Tools menu and quick installers and update management for some non-VCC packages, such as the Mochie Shader.",
-        "latestVersion": "3.3.0-beta",
-        "versionCount": 25,
+        "description": "Adds additional buttons to the Unity Editor's Toolbar that removes the need to perform various frequent actions done when building avatars and worlds in VR Chat. It also provides various automatic bulk functions via the Tools menu and quick installers and update management for some non-VCC packages.",
+        "latestVersion": "3.3.0-beta.2",
+        "versionCount": 27,
         "keywords": [
           "toolbar",
           "buttons",
@@ -81147,6 +81245,30 @@
           "url": "https://nidonocu.com"
         },
         "versions": {
+          "3.3.0-beta.2": {
+            "version": "3.3.0-beta.2",
+            "name": "com.nidonocu.vrcunitytoolbar",
+            "displayName": "VRC Unity Toolbar",
+            "description": "Adds additional buttons to the Unity Editor's Toolbar that removes the need to perform various frequent actions done when building avatars and worlds in VR Chat. It also provides various automatic bulk functions via the Tools menu and quick installers and update management for some non-VCC packages.",
+            "url": "https://github.com/Nidonocu/vrc-unity-toolbar/releases/download/3.3.0-beta.2/com.nidonocu.vrcunitytoolbar-3.3.0-beta.2.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.base": "^3.10.6"
+            }
+          },
+          "3.3.0": {
+            "version": "3.3.0",
+            "name": "com.nidonocu.vrcunitytoolbar",
+            "displayName": "VRC Unity Toolbar",
+            "description": "Adds additional buttons to the Unity Editor's Toolbar that removes the need to perform various frequent actions done when building avatars and worlds in VR Chat. It also provides various automatic bulk functions via the Tools menu and quick installers and update management for some non-VCC packages.",
+            "url": "https://github.com/Nidonocu/vrc-unity-toolbar/releases/download/3.3.0/com.nidonocu.vrcunitytoolbar-3.3.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.base": "^3.10.6"
+            }
+          },
           "3.3.0-beta": {
             "version": "3.3.0-beta",
             "name": "com.nidonocu.vrcunitytoolbar",
@@ -81514,7 +81636,7 @@
     "id": "com.njsgdd10086.vpm-repo",
     "author": "ATRI_NAIXU",
     "hash": "8eb7ef3d40daad7419a0265faf691b20f3070224ef1502e661bf9162c3b2c517",
-    "last_updated": "2026-12-03T12:36:15.000Z",
+    "last_updated": "2026-12-04T08:10:42.000Z",
     "packageCount": 3,
     "packages": {
       "com.atrinaxu.nontoon.lightlimit": {
@@ -82854,7 +82976,7 @@
     "id": "com.nyaohtech.vpm",
     "author": "nyaohtech",
     "hash": "2d9276eec2f3593a8ee6ee631598778660a3c88402aaa7be1491d7665cf5bffc",
-    "last_updated": "2026-12-03T02:18:58.000Z",
+    "last_updated": "2026-12-04T04:17:48.000Z",
     "packageCount": 5,
     "packages": {
       "com.nyaohtech.avatorperformancechecker": {
@@ -99978,7 +100100,7 @@
     "id": "dev.raspichu.vpm",
     "author": "Pichu",
     "hash": "9a2f82e471fcf06456f855e8c746d6e95e053484b4737bc9a83a7c2fe7bd6b32",
-    "last_updated": "2026-09-07T15:01:36.000Z",
+    "last_updated": "2026-09-07T15:01:35.000Z",
     "packageCount": 2,
     "packages": {
       "dev.raspichu.inspector-enhancements": {
@@ -102455,9 +102577,9 @@
     "name": "TeeTools",
     "id": "dev.teetools.vpm",
     "author": "TeeTee-Ropan",
-    "hash": "7aaef047cf10c43201814f0e7cffd29a586a26bf4a4e2762ddd6de72f75b5d55",
+    "hash": "40fa48cc78b7f6f4bdd10c1978d5e3dc1f9301233fce5d6948a31553304acba3",
     "last_updated": "2026-11-16T04:39:09.226Z",
-    "packageCount": 3,
+    "packageCount": 2,
     "packages": {
       "dev.teetools.avatarhealth": {
         "id": "dev.teetools.avatarhealth",
@@ -102490,7 +102612,7 @@
         "displayName": "TeeTools - Play Tester",
         "description": "Walk, run, jump, crouch and prone your avatar inside Unity Play Mode with VRChat-style locomotion parameters, plus an optional personal mirror. Runs on top of Lyuma's Av3Emulator.",
         "latestVersion": "0.1.0",
-        "versionCount": 25,
+        "versionCount": 26,
         "keywords": [],
         "unity": "2019.4",
         "author": {
@@ -102790,44 +102912,17 @@
             "vpmDependencies": {
               "lyuma.av3emulator": ">=3.4.0"
             }
-          }
-        }
-      },
-      "dev.teetools.clothesmaster": {
-        "id": "dev.teetools.clothesmaster",
-        "name": "dev.teetools.clothesmaster",
-        "displayName": "TeeTools - Clothes Master",
-        "description": "Fits any outfit onto any avatar: live avatar scan, automatic bone mapping, size/thickness fitting with no clipping, and Modular Avatar setup (Merge Armature / Bone Proxy).",
-        "latestVersion": "0.1.0",
-        "versionCount": 2,
-        "keywords": [],
-        "unity": "2022.3",
-        "author": {
-          "name": "TeeTools"
-        },
-        "versions": {
-          "0.1.0": {
-            "version": "0.1.0",
-            "name": "dev.teetools.clothesmaster",
-            "displayName": "TeeTools - Clothes Master",
-            "description": "Fits any outfit onto any avatar: live avatar scan, automatic bone mapping, size/thickness fitting with no clipping, and Modular Avatar setup (Merge Armature / Bone Proxy).",
-            "url": "https://github.com/TeeTee-Ropan/TeeTools-vpm/releases/download/ClothesMaster-V0.1.0/dev.teetools.clothesmaster-0.1.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "nadena.dev.modular-avatar": ">=1.9.0"
-            }
           },
-          "0.2.0": {
-            "version": "0.2.0",
-            "name": "dev.teetools.clothesmaster",
-            "displayName": "TeeTools - Clothes Master",
-            "description": "Fits any outfit onto any avatar: live scan, automatic bone mapping, size/thickness fitting, pose-tested no-clip fit (inner layers like bra/underwear), real foot fit for shoes, and Modular Avatar setup.",
-            "url": "https://github.com/TeeTee-Ropan/TeeTools-vpm/releases/download/ClothesMaster-V0.2.0/dev.teetools.clothesmaster-0.2.0.zip",
+          "1.5.3": {
+            "version": "1.5.3",
+            "name": "dev.teetools.playtester",
+            "displayName": "TeeTools - Play Tester",
+            "description": "Test your avatar in Unity Play Mode without uploading: VRChat-style walk, run, jump, crouch and prone, an optional personal mirror, a dance / emote player for any animation clip, and first / third person on desktop, a mirror stage (pinned copy + real mirror), and a VR mode (beta) to test in a headset with head, hand and crouch tracking. Runs on top of Lyuma's Av3Emulator, which is installed automatically. English / 日本語.",
+            "url": "https://github.com/TeeTee-Ropan/TeeTools-vpm/releases/download/V1.5.3/dev.teetools.playtester-1.5.3.zip",
             "zipSha256": null,
-            "unity": "2022.3",
+            "unity": "2019.4",
             "vpmDependencies": {
-              "nadena.dev.modular-avatar": ">=1.9.0"
+              "lyuma.av3emulator": ">=3.4.0"
             }
           }
         }
@@ -112030,7 +112125,7 @@
     "id": "com.mizore-nekoyanagi.vpm-packages",
     "author": "Mizore Nekoyanagi",
     "hash": "df5c206bda4082fc4825f6e0002aea2319d15d80cf9dc71813ef06fb4db812e7",
-    "last_updated": "2026-02-19T08:55:53.000Z",
+    "last_updated": "2026-02-19T08:55:54.000Z",
     "packageCount": 4,
     "packages": {
       "com.mizore-nekoyanagi.utils.apply-prefab-window": {
@@ -114419,8 +114514,8 @@
     "name": "suzufactory",
     "id": "com.suzufactory.vpm",
     "author": "suzufactory",
-    "hash": "69b1e7f8042d6682f81891373009e59cba3fbe6752022fd0f38742e34de83681",
-    "last_updated": "2026-11-24T22:33:04.000Z",
+    "hash": "662ba21a5e45070940c2fe432afcddffe482571b7cf52555e16bb660f3d464ca",
+    "last_updated": "2026-12-04T02:12:33.000Z",
     "packageCount": 2,
     "packages": {
       "com.suzufactory.hikari": {
@@ -114428,8 +114523,8 @@
         "name": "com.suzufactory.hikari",
         "displayName": "Hikari",
         "description": null,
-        "latestVersion": "2.7.7",
-        "versionCount": 31,
+        "latestVersion": "2.8.2",
+        "versionCount": 32,
         "keywords": [],
         "unity": "2022.3",
         "author": {
@@ -114437,6 +114532,15 @@
           "url": "https://suzufactory.com"
         },
         "versions": {
+          "2.8.2": {
+            "version": "2.8.2",
+            "name": "com.suzufactory.hikari",
+            "displayName": "Hikari",
+            "url": "https://github.com/suzufactory/vpm-repos/releases/download/hikari-2.8.2/com.suzufactory.hikari.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {}
+          },
           "2.7.7": {
             "version": "2.7.7",
             "name": "com.suzufactory.hikari",
@@ -121210,7 +121314,7 @@
     "id": "com.tentee.vpm-repos",
     "author": "TenteEEEE",
     "hash": "0c66c050896ac0fd7eea8a6a858b62f8a635ce931c58877e7fd7c8ddd187ee8e",
-    "last_updated": "2026-11-25T05:27:28.000Z",
+    "last_updated": "2026-11-25T05:27:27.000Z",
     "packageCount": 10,
     "packages": {
       "com.tentee.vrc-rotation-timer": {
@@ -125011,7 +125115,7 @@
     "id": "jp.toh.package-listing",
     "author": "toh",
     "hash": "cc3967c59f319ff5c3910acb82ddac984aa9ad35b5aaec5e395d6ab2cf0dfd4f",
-    "last_updated": "2025-04-28T14:28:14.000Z",
+    "last_updated": "2025-04-28T14:28:15.000Z",
     "packageCount": 1,
     "packages": {
       "jp.toh.easy-object-switch": {
@@ -126290,7 +126394,7 @@
     "id": "com.triturbo.blendshare.listing",
     "author": "Triturbo",
     "hash": "8d43fe402736de6cd2621406d3b850107d5fa9a6bc801a1a5857547ed262526d",
-    "last_updated": "2026-07-05T12:32:45.000Z",
+    "last_updated": "2026-07-05T12:32:46.000Z",
     "packageCount": 1,
     "packages": {
       "com.triturbo.blendshare": {
@@ -127277,7 +127381,7 @@
     "id": "io.github.tumayouzyo.tools",
     "author": "tumayouzyo",
     "hash": "30c3d971761241c4e6f1c5a55b9b6fdb25537668ed0e4871b043c8a9def43f64",
-    "last_updated": "2026-12-03T16:38:16.000Z",
+    "last_updated": "2026-12-04T09:02:19.000Z",
     "packageCount": 3,
     "packages": {
       "io.github.tumayouzyo.fx-facial-assistant": {
@@ -128872,7 +128976,7 @@
     "id": "dev.aitsys.vcc",
     "author": "Lala Sabathil",
     "hash": "0a38da773bfc9c2eb42319357b87c0ab7ec103bf3d6add573d472259d7fd4185",
-    "last_updated": "2026-11-20T23:53:50.000Z",
+    "last_updated": "2026-11-20T23:53:51.000Z",
     "packageCount": 1,
     "packages": {
       "dev.aitsys.vrc-discord-rpc": {
@@ -129662,7 +129766,7 @@
     "id": "co.raphii.vpm-listing",
     "author": "Raphiiko",
     "hash": "13d7c0741bdb67306d4706066396ddccd4188238b4335f6b126e26cf84767a0b",
-    "last_updated": "2026-07-03T23:15:31.000Z",
+    "last_updated": "2026-07-03T23:15:32.000Z",
     "packageCount": 1,
     "packages": {
       "co.raphii.vrti.avatarmenu": {
@@ -129725,8 +129829,8 @@
     "name": "VRCFury Repo",
     "id": "com.vrcfury.vcc",
     "author": "VRCFury Developers",
-    "hash": "0e5c08573f4fe2757b6b7eb2a161e89054c7ab152156d3e324771ae5396520e7",
-    "last_updated": "2026-12-03T23:37:02.000Z",
+    "hash": "62b5208184da862fa681a7d1b76b768e0fca1ebb0937292e5adaf05f9c5ab25b",
+    "last_updated": "2026-12-04T12:51:03.000Z",
     "packageCount": 1,
     "packages": {
       "com.vrcfury.vrcfury": {
@@ -145751,7 +145855,7 @@
     "id": "io.mekabu.vpm-repository",
     "author": "contact@mekabu.io",
     "hash": "afb531d339483772668bf9b0fbe2f91415a0d37733b4adad67544741ae03cb2e",
-    "last_updated": "2026-12-03T23:33:29.000Z",
+    "last_updated": "2026-12-04T12:42:27.000Z",
     "packageCount": 2,
     "packages": {
       "com.mekabu.blendshape-animation-creator": {
@@ -155052,427 +155156,10 @@
     "name": "BluWizard LABS Repository",
     "id": "net.bluwizard.vpmlist",
     "author": "BluWizard",
-    "hash": "a9e5e20014a3dd708f3e1894daa4961092ce136c0434ea1748d36e41421b1e1f",
-    "last_updated": "2026-12-02T01:27:34.000Z",
-    "packageCount": 7,
+    "hash": "7a3035dde7db0ad5c7f2414fade854d530da39de31c13e3eaea164139ea10b46",
+    "last_updated": "2026-12-04T02:28:53.000Z",
+    "packageCount": 6,
     "packages": {
-      "net.bluwizard.poipresets": {
-        "id": "net.bluwizard.poipresets",
-        "name": "net.bluwizard.poipresets",
-        "displayName": "BluWizard LABS - Poiyomi Presets",
-        "description": "Collection of Material Presets for Poiyomi Shaders.",
-        "latestVersion": "2.1.0",
-        "versionCount": 41,
-        "keywords": [],
-        "unity": "2022.3",
-        "author": {
-          "name": "BluWizard",
-          "email": "17975114+BluWizard10@users.noreply.github.com",
-          "url": "https://vpm.bluwizard.net"
-        },
-        "versions": {
-          "2.1.0": {
-            "version": "2.1.0",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "BluWizard LABS - Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Shaders.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/2.1.0/net.bluwizard.poipresets-2.1.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "2.0.6": {
-            "version": "2.0.6",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "BluWizard LABS - Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/2.0.6/net.bluwizard.poipresets-2.0.6.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "2.0.5": {
-            "version": "2.0.5",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "BluWizard LABS - Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/2.0.5/net.bluwizard.poipresets-2.0.5.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "2.0.4": {
-            "version": "2.0.4",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "BluWizard LABS - Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/2.0.4/net.bluwizard.poipresets-2.0.4.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "2.0.3": {
-            "version": "2.0.3",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "BluWizard LABS - Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/2.0.3/net.bluwizard.poipresets-2.0.3.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "2.0.2": {
-            "version": "2.0.2",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "BluWizard LABS - Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/2.0.2/net.bluwizard.poipresets-2.0.2.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "2.0.1": {
-            "version": "2.0.1",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "BluWizard LABS - Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/2.0.1/net.bluwizard.poipresets-2.0.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "2.0.0": {
-            "version": "2.0.0",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "BluWizard LABS - Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/2.0.0/net.bluwizard.poipresets-2.0.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.14.0": {
-            "version": "1.14.0",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "BluWizard LABS - Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.14.0/net.bluwizard.poipresets-1.14.0.zip",
-            "zipSha256": null,
-            "unity": "2019.4",
-            "vpmDependencies": {}
-          },
-          "1.12.0": {
-            "version": "1.12.0",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "BluWizard LABS - Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.12.0/net.bluwizard.poipresets-1.12.0.zip",
-            "zipSha256": null,
-            "unity": "2019.4",
-            "vpmDependencies": {}
-          },
-          "1.11.0": {
-            "version": "1.11.0",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "BluWizard LABS - Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.11.0/net.bluwizard.poipresets-1.11.0.zip",
-            "zipSha256": null,
-            "unity": "2019.4",
-            "vpmDependencies": {}
-          },
-          "1.10.0": {
-            "version": "1.10.0",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "BluWizard LABS - Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.10.0/net.bluwizard.poipresets-1.10.0.zip",
-            "zipSha256": null,
-            "unity": "2019.4",
-            "vpmDependencies": {}
-          },
-          "1.9.1": {
-            "version": "1.9.1",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "BluWizard LABS - Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.9.1/net.bluwizard.poipresets-1.9.1.zip",
-            "zipSha256": null,
-            "unity": "2019.4",
-            "vpmDependencies": {}
-          },
-          "1.9.0-beta.1": {
-            "version": "1.9.0-beta.1",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "BluWizard LABS - Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.9.0-beta.1/net.bluwizard.poipresets-1.9.0-beta.1.zip",
-            "zipSha256": null,
-            "unity": "2019.4",
-            "vpmDependencies": {}
-          },
-          "1.9.0": {
-            "version": "1.9.0",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "BluWizard LABS - Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.9.0/net.bluwizard.poipresets-1.9.0.zip",
-            "zipSha256": null,
-            "unity": "2019.4",
-            "vpmDependencies": {}
-          },
-          "1.8.2": {
-            "version": "1.8.2",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "BluWizard LABS - Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.8.2/net.bluwizard.poipresets-1.8.2.zip",
-            "zipSha256": null,
-            "unity": "2019.4",
-            "vpmDependencies": {}
-          },
-          "1.8.1": {
-            "version": "1.8.1",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "BluWizard LABS - Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.8.1/net.bluwizard.poipresets-1.8.1.zip",
-            "zipSha256": null,
-            "unity": "2019.4",
-            "vpmDependencies": {}
-          },
-          "1.8.0": {
-            "version": "1.8.0",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "BluWizard LABS - Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.8.0/net.bluwizard.poipresets-1.8.0.zip",
-            "zipSha256": null,
-            "unity": "2019.4",
-            "vpmDependencies": {}
-          },
-          "1.7.2": {
-            "version": "1.7.2",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "BluWizard LABS - Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.7.2/net.bluwizard.poipresets-1.7.2.zip",
-            "zipSha256": null,
-            "unity": "2019.4",
-            "vpmDependencies": {}
-          },
-          "1.7.1": {
-            "version": "1.7.1",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "BluWizard LABS - Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.7.1/net.bluwizard.poipresets-1.7.1.zip",
-            "zipSha256": null,
-            "unity": "2019.4",
-            "vpmDependencies": {}
-          },
-          "1.7.0": {
-            "version": "1.7.0",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "BluWizard LABS - Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.7.0/net.bluwizard.poipresets-1.7.0.zip",
-            "zipSha256": null,
-            "unity": "2019.4",
-            "vpmDependencies": {}
-          },
-          "1.6.2": {
-            "version": "1.6.2",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "BluWizard LABS - Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.6.2/net.bluwizard.poipresets-1.6.2.zip",
-            "zipSha256": null,
-            "unity": "2019.4",
-            "vpmDependencies": {}
-          },
-          "1.6.1": {
-            "version": "1.6.1",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "BluWizard LABS - Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.6.1/net.bluwizard.poipresets-1.6.1.zip",
-            "zipSha256": null,
-            "unity": "2019.4",
-            "vpmDependencies": {}
-          },
-          "1.6.0": {
-            "version": "1.6.0",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "BluWizard LABS - Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.6.0/net.bluwizard.poipresets-1.6.0.zip",
-            "zipSha256": null,
-            "unity": "2019.4",
-            "vpmDependencies": {}
-          },
-          "1.5.5": {
-            "version": "1.5.5",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "BluWizard LABS - Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.5.5/net.bluwizard.poipresets-1.5.5.zip",
-            "zipSha256": null,
-            "unity": "2019.4",
-            "vpmDependencies": {}
-          },
-          "1.5.4": {
-            "version": "1.5.4",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "BluWizard LABS - Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.5.4/net.bluwizard.poipresets-1.5.4.zip",
-            "zipSha256": null,
-            "unity": "2019.4",
-            "vpmDependencies": {}
-          },
-          "1.5.3": {
-            "version": "1.5.3",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "BluWizard LABS - Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.5.3/net.bluwizard.poipresets-1.5.3.zip",
-            "zipSha256": null,
-            "unity": "2019.4",
-            "vpmDependencies": {}
-          },
-          "1.5.2": {
-            "version": "1.5.2",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "BluWizard LABS - Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.5.2/net.bluwizard.poipresets-1.5.2.zip",
-            "zipSha256": null,
-            "unity": "2019.4",
-            "vpmDependencies": {}
-          },
-          "1.5.1": {
-            "version": "1.5.1",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "BluWizard LABS - Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.5.1/net.bluwizard.poipresets-1.5.1.zip",
-            "zipSha256": null,
-            "unity": "2019.4",
-            "vpmDependencies": {}
-          },
-          "1.5.0": {
-            "version": "1.5.0",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "Blu's Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.5.0/net.bluwizard.poipresets-1.5.0.zip",
-            "zipSha256": null,
-            "unity": "2019.4",
-            "vpmDependencies": {}
-          },
-          "1.3.6": {
-            "version": "1.3.6",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "Blu's Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.3.6/net.bluwizard.poipresets-1.3.6.zip",
-            "zipSha256": null,
-            "unity": "2019.4",
-            "vpmDependencies": {}
-          },
-          "1.3.5": {
-            "version": "1.3.5",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "Blu's Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.3.5/net.bluwizard.poipresets-1.3.5.zip",
-            "zipSha256": null,
-            "vpmDependencies": {}
-          },
-          "1.3.4": {
-            "version": "1.3.4",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "Blu's Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.3.4/net.bluwizard.poipresets-1.3.4.zip",
-            "zipSha256": null,
-            "vpmDependencies": {}
-          },
-          "1.3.3": {
-            "version": "1.3.3",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "Blu's Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.3.3/net.bluwizard.poipresets-1.3.3.zip",
-            "zipSha256": null,
-            "vpmDependencies": {}
-          },
-          "1.3.2": {
-            "version": "1.3.2",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "Blu's Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.3.2/net.bluwizard.poipresets-1.3.2.zip",
-            "zipSha256": null,
-            "vpmDependencies": {}
-          },
-          "1.3.1": {
-            "version": "1.3.1",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "Blu's Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.3.1/net.bluwizard.poipresets-1.3.1.zip",
-            "zipSha256": null,
-            "vpmDependencies": {}
-          },
-          "1.3.0": {
-            "version": "1.3.0",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "Blu's Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.3.0/net.bluwizard.poipresets-1.3.0.zip",
-            "zipSha256": null,
-            "vpmDependencies": {}
-          },
-          "1.2.2": {
-            "version": "1.2.2",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "Blu's Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.2.2/net.bluwizard.poipresets-1.2.2.zip",
-            "zipSha256": null,
-            "vpmDependencies": {}
-          },
-          "1.2.1": {
-            "version": "1.2.1",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "Blu's Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.2.1/net.bluwizard.poipresets-1.2.1.zip",
-            "zipSha256": null,
-            "vpmDependencies": {}
-          },
-          "1.2.0": {
-            "version": "1.2.0",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "Blu's Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.2.0/net.bluwizard.poipresets-1.2.0.zip",
-            "zipSha256": null,
-            "vpmDependencies": {}
-          },
-          "1.1.0": {
-            "version": "1.1.0",
-            "name": "net.bluwizard.poipresets",
-            "displayName": "Blu's Poiyomi Presets",
-            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
-            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.1.0/net.bluwizard.poipresets-1.1.0.zip",
-            "zipSha256": null,
-            "vpmDependencies": {}
-          }
-        }
-      },
       "net.bluwizard.hierarchy": {
         "id": "net.bluwizard.hierarchy",
         "name": "net.bluwizard.hierarchy",
@@ -156030,13 +155717,13 @@
           }
         }
       },
-      "net.bluwizard.ui": {
-        "id": "net.bluwizard.ui",
-        "name": "net.bluwizard.ui",
-        "displayName": "BluWizard LABS - World UI Templates",
-        "description": "Collection of various interactable UI templates and designs using Canvas UI, made specifically for your own custom interactable panels in your VRChat Worlds.",
-        "latestVersion": "0.4.0-alpha",
-        "versionCount": 8,
+      "net.bluwizard.poipresets": {
+        "id": "net.bluwizard.poipresets",
+        "name": "net.bluwizard.poipresets",
+        "displayName": "BluWizard LABS - Poiyomi Presets",
+        "description": "Collection of Material Presets for Poiyomi Shaders.",
+        "latestVersion": "2.1.0",
+        "versionCount": 41,
         "keywords": [],
         "unity": "2022.3",
         "author": {
@@ -156045,98 +155732,405 @@
           "url": "https://vpm.bluwizard.net"
         },
         "versions": {
-          "0.4.0-alpha": {
-            "version": "0.4.0-alpha",
-            "name": "net.bluwizard.ui",
-            "displayName": "BluWizard LABS - World UI Templates",
-            "description": "Collection of various interactable UI templates and designs using Canvas UI, made specifically for your own custom interactable panels in your VRChat Worlds.",
-            "url": "https://github.com/BluWizard10/Blu-UI/releases/download/0.4.0-alpha/net.bluwizard.ui-0.4.0-alpha.zip",
+          "2.1.0": {
+            "version": "2.1.0",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "BluWizard LABS - Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Shaders.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/2.1.0/net.bluwizard.poipresets-2.1.0.zip",
             "zipSha256": null,
             "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.worlds": "^3.4.0"
-            }
+            "vpmDependencies": {}
           },
-          "0.3.0-alpha": {
-            "version": "0.3.0-alpha",
-            "name": "net.bluwizard.ui",
-            "displayName": "BluWizard LABS - World UI Templates",
-            "description": "Collection of various interactable UI templates and designs using Canvas UI, made specifically for your own custom interactable panels in your VRChat Worlds.",
-            "url": "https://github.com/BluWizard10/Blu-UI/releases/download/0.3.0-alpha/net.bluwizard.ui-0.3.0-alpha.zip",
+          "2.0.6": {
+            "version": "2.0.6",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "BluWizard LABS - Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/2.0.6/net.bluwizard.poipresets-2.0.6.zip",
             "zipSha256": null,
             "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.worlds": "^3.4.0"
-            }
+            "vpmDependencies": {}
           },
-          "0.2.1-alpha": {
-            "version": "0.2.1-alpha",
-            "name": "net.bluwizard.ui",
-            "displayName": "BluWizard LABS - World UI Templates",
-            "description": "Collection of various interactable UI templates and designs using Canvas UI, made specifically for your own custom interactable panels in your VRChat Worlds.",
-            "url": "https://github.com/BluWizard10/Blu-UI/releases/download/0.2.1-alpha/net.bluwizard.ui-0.2.1-alpha.zip",
+          "2.0.5": {
+            "version": "2.0.5",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "BluWizard LABS - Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/2.0.5/net.bluwizard.poipresets-2.0.5.zip",
             "zipSha256": null,
             "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.worlds": "^3.4.0"
-            }
+            "vpmDependencies": {}
           },
-          "0.2.0-alpha": {
-            "version": "0.2.0-alpha",
-            "name": "net.bluwizard.ui",
-            "displayName": "Blu's World UI Templates",
-            "description": "Collection of various interactable UI templates and designs using Canvas UI, made specifically for your own custom interactable panels in your VRChat Worlds.",
-            "url": "https://github.com/BluWizard10/Blu-UI/releases/download/0.2.0-alpha/net.bluwizard.ui-0.2.0-alpha.zip",
+          "2.0.4": {
+            "version": "2.0.4",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "BluWizard LABS - Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/2.0.4/net.bluwizard.poipresets-2.0.4.zip",
             "zipSha256": null,
             "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.worlds": "^3.4.0"
-            }
+            "vpmDependencies": {}
           },
-          "0.1.3-alpha": {
-            "version": "0.1.3-alpha",
-            "name": "net.bluwizard.ui",
-            "displayName": "Blu's World UI Templates",
-            "description": "Work-in-progress collection of various design styles and templates using Canvas UI, made specifically for your own custom interactable panels in your VRChat Worlds.",
-            "url": "https://github.com/BluWizard10/Blu-UI/releases/download/0.1.3-alpha/net.bluwizard.ui-0.1.3-alpha.zip",
+          "2.0.3": {
+            "version": "2.0.3",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "BluWizard LABS - Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/2.0.3/net.bluwizard.poipresets-2.0.3.zip",
             "zipSha256": null,
             "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.worlds": "^3.4.0"
-            }
+            "vpmDependencies": {}
           },
-          "0.1.2-alpha": {
-            "version": "0.1.2-alpha",
-            "name": "net.bluwizard.ui",
-            "displayName": "Blu's World UI Templates",
-            "description": "Work-in-progress collection of various design styles and templates using Canvas UI, made specifically for your own custom interactable panels in your VRChat Worlds.",
-            "url": "https://github.com/BluWizard10/Blu-UI/releases/download/0.1.2-alpha/net.bluwizard.ui-0.1.2-alpha.zip",
+          "2.0.2": {
+            "version": "2.0.2",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "BluWizard LABS - Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/2.0.2/net.bluwizard.poipresets-2.0.2.zip",
             "zipSha256": null,
-            "vpmDependencies": {
-              "com.vrchat.worlds": "^3.4.0"
-            }
+            "unity": "2022.3",
+            "vpmDependencies": {}
           },
-          "0.1.1-alpha": {
-            "version": "0.1.1-alpha",
-            "name": "net.bluwizard.ui",
-            "displayName": "Blu's World UI Templates",
-            "description": "Work-in-progress collection of various design styles and templates using Canvas UI, made specifically for your own custom interactable panels in your VRChat Worlds.",
-            "url": "https://github.com/BluWizard10/Blu-UI/releases/download/0.1.1-alpha/net.bluwizard.ui-0.1.1-alpha.zip",
+          "2.0.1": {
+            "version": "2.0.1",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "BluWizard LABS - Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/2.0.1/net.bluwizard.poipresets-2.0.1.zip",
             "zipSha256": null,
-            "vpmDependencies": {
-              "com.vrchat.worlds": "^3.4.0"
-            }
+            "unity": "2022.3",
+            "vpmDependencies": {}
           },
-          "0.1.0-alpha": {
-            "version": "0.1.0-alpha",
-            "name": "net.bluwizard.ui",
-            "displayName": "Blu's World UI Templates",
-            "description": "Collection of various design styles and templates using Canvas UI, made specifically for your own custom interactable panels in your VRChat Worlds.",
-            "url": "https://github.com/BluWizard10/Blu-UI/releases/download/0.1.0-alpha/net.bluwizard.ui-0.1.0-alpha.zip",
+          "2.0.0": {
+            "version": "2.0.0",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "BluWizard LABS - Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/2.0.0/net.bluwizard.poipresets-2.0.0.zip",
             "zipSha256": null,
-            "vpmDependencies": {
-              "com.vrchat.worlds": "^3.4.0"
-            }
+            "unity": "2022.3",
+            "vpmDependencies": {}
+          },
+          "1.14.0": {
+            "version": "1.14.0",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "BluWizard LABS - Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.14.0/net.bluwizard.poipresets-1.14.0.zip",
+            "zipSha256": null,
+            "unity": "2019.4",
+            "vpmDependencies": {}
+          },
+          "1.12.0": {
+            "version": "1.12.0",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "BluWizard LABS - Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.12.0/net.bluwizard.poipresets-1.12.0.zip",
+            "zipSha256": null,
+            "unity": "2019.4",
+            "vpmDependencies": {}
+          },
+          "1.11.0": {
+            "version": "1.11.0",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "BluWizard LABS - Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.11.0/net.bluwizard.poipresets-1.11.0.zip",
+            "zipSha256": null,
+            "unity": "2019.4",
+            "vpmDependencies": {}
+          },
+          "1.10.0": {
+            "version": "1.10.0",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "BluWizard LABS - Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.10.0/net.bluwizard.poipresets-1.10.0.zip",
+            "zipSha256": null,
+            "unity": "2019.4",
+            "vpmDependencies": {}
+          },
+          "1.9.1": {
+            "version": "1.9.1",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "BluWizard LABS - Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.9.1/net.bluwizard.poipresets-1.9.1.zip",
+            "zipSha256": null,
+            "unity": "2019.4",
+            "vpmDependencies": {}
+          },
+          "1.9.0-beta.1": {
+            "version": "1.9.0-beta.1",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "BluWizard LABS - Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.9.0-beta.1/net.bluwizard.poipresets-1.9.0-beta.1.zip",
+            "zipSha256": null,
+            "unity": "2019.4",
+            "vpmDependencies": {}
+          },
+          "1.9.0": {
+            "version": "1.9.0",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "BluWizard LABS - Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.9.0/net.bluwizard.poipresets-1.9.0.zip",
+            "zipSha256": null,
+            "unity": "2019.4",
+            "vpmDependencies": {}
+          },
+          "1.8.2": {
+            "version": "1.8.2",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "BluWizard LABS - Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.8.2/net.bluwizard.poipresets-1.8.2.zip",
+            "zipSha256": null,
+            "unity": "2019.4",
+            "vpmDependencies": {}
+          },
+          "1.8.1": {
+            "version": "1.8.1",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "BluWizard LABS - Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.8.1/net.bluwizard.poipresets-1.8.1.zip",
+            "zipSha256": null,
+            "unity": "2019.4",
+            "vpmDependencies": {}
+          },
+          "1.8.0": {
+            "version": "1.8.0",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "BluWizard LABS - Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.8.0/net.bluwizard.poipresets-1.8.0.zip",
+            "zipSha256": null,
+            "unity": "2019.4",
+            "vpmDependencies": {}
+          },
+          "1.7.2": {
+            "version": "1.7.2",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "BluWizard LABS - Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.7.2/net.bluwizard.poipresets-1.7.2.zip",
+            "zipSha256": null,
+            "unity": "2019.4",
+            "vpmDependencies": {}
+          },
+          "1.7.1": {
+            "version": "1.7.1",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "BluWizard LABS - Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.7.1/net.bluwizard.poipresets-1.7.1.zip",
+            "zipSha256": null,
+            "unity": "2019.4",
+            "vpmDependencies": {}
+          },
+          "1.7.0": {
+            "version": "1.7.0",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "BluWizard LABS - Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.7.0/net.bluwizard.poipresets-1.7.0.zip",
+            "zipSha256": null,
+            "unity": "2019.4",
+            "vpmDependencies": {}
+          },
+          "1.6.2": {
+            "version": "1.6.2",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "BluWizard LABS - Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.6.2/net.bluwizard.poipresets-1.6.2.zip",
+            "zipSha256": null,
+            "unity": "2019.4",
+            "vpmDependencies": {}
+          },
+          "1.6.1": {
+            "version": "1.6.1",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "BluWizard LABS - Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.6.1/net.bluwizard.poipresets-1.6.1.zip",
+            "zipSha256": null,
+            "unity": "2019.4",
+            "vpmDependencies": {}
+          },
+          "1.6.0": {
+            "version": "1.6.0",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "BluWizard LABS - Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.6.0/net.bluwizard.poipresets-1.6.0.zip",
+            "zipSha256": null,
+            "unity": "2019.4",
+            "vpmDependencies": {}
+          },
+          "1.5.5": {
+            "version": "1.5.5",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "BluWizard LABS - Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.5.5/net.bluwizard.poipresets-1.5.5.zip",
+            "zipSha256": null,
+            "unity": "2019.4",
+            "vpmDependencies": {}
+          },
+          "1.5.4": {
+            "version": "1.5.4",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "BluWizard LABS - Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.5.4/net.bluwizard.poipresets-1.5.4.zip",
+            "zipSha256": null,
+            "unity": "2019.4",
+            "vpmDependencies": {}
+          },
+          "1.5.3": {
+            "version": "1.5.3",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "BluWizard LABS - Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.5.3/net.bluwizard.poipresets-1.5.3.zip",
+            "zipSha256": null,
+            "unity": "2019.4",
+            "vpmDependencies": {}
+          },
+          "1.5.2": {
+            "version": "1.5.2",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "BluWizard LABS - Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.5.2/net.bluwizard.poipresets-1.5.2.zip",
+            "zipSha256": null,
+            "unity": "2019.4",
+            "vpmDependencies": {}
+          },
+          "1.5.1": {
+            "version": "1.5.1",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "BluWizard LABS - Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.5.1/net.bluwizard.poipresets-1.5.1.zip",
+            "zipSha256": null,
+            "unity": "2019.4",
+            "vpmDependencies": {}
+          },
+          "1.5.0": {
+            "version": "1.5.0",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "Blu's Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.5.0/net.bluwizard.poipresets-1.5.0.zip",
+            "zipSha256": null,
+            "unity": "2019.4",
+            "vpmDependencies": {}
+          },
+          "1.3.6": {
+            "version": "1.3.6",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "Blu's Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.3.6/net.bluwizard.poipresets-1.3.6.zip",
+            "zipSha256": null,
+            "unity": "2019.4",
+            "vpmDependencies": {}
+          },
+          "1.3.5": {
+            "version": "1.3.5",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "Blu's Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.3.5/net.bluwizard.poipresets-1.3.5.zip",
+            "zipSha256": null,
+            "vpmDependencies": {}
+          },
+          "1.3.4": {
+            "version": "1.3.4",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "Blu's Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.3.4/net.bluwizard.poipresets-1.3.4.zip",
+            "zipSha256": null,
+            "vpmDependencies": {}
+          },
+          "1.3.3": {
+            "version": "1.3.3",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "Blu's Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.3.3/net.bluwizard.poipresets-1.3.3.zip",
+            "zipSha256": null,
+            "vpmDependencies": {}
+          },
+          "1.3.2": {
+            "version": "1.3.2",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "Blu's Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.3.2/net.bluwizard.poipresets-1.3.2.zip",
+            "zipSha256": null,
+            "vpmDependencies": {}
+          },
+          "1.3.1": {
+            "version": "1.3.1",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "Blu's Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.3.1/net.bluwizard.poipresets-1.3.1.zip",
+            "zipSha256": null,
+            "vpmDependencies": {}
+          },
+          "1.3.0": {
+            "version": "1.3.0",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "Blu's Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.3.0/net.bluwizard.poipresets-1.3.0.zip",
+            "zipSha256": null,
+            "vpmDependencies": {}
+          },
+          "1.2.2": {
+            "version": "1.2.2",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "Blu's Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.2.2/net.bluwizard.poipresets-1.2.2.zip",
+            "zipSha256": null,
+            "vpmDependencies": {}
+          },
+          "1.2.1": {
+            "version": "1.2.1",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "Blu's Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.2.1/net.bluwizard.poipresets-1.2.1.zip",
+            "zipSha256": null,
+            "vpmDependencies": {}
+          },
+          "1.2.0": {
+            "version": "1.2.0",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "Blu's Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.2.0/net.bluwizard.poipresets-1.2.0.zip",
+            "zipSha256": null,
+            "vpmDependencies": {}
+          },
+          "1.1.0": {
+            "version": "1.1.0",
+            "name": "net.bluwizard.poipresets",
+            "displayName": "Blu's Poiyomi Presets",
+            "description": "Collection of Material Presets for Poiyomi Toon Shader.",
+            "url": "https://github.com/BluWizard10/Poiyomi-Presets/releases/download/1.1.0/net.bluwizard.poipresets-1.1.0.zip",
+            "zipSha256": null,
+            "vpmDependencies": {}
           }
         }
       },
@@ -156369,9 +156363,9 @@
         "id": "net.bluwizard.source",
         "name": "net.bluwizard.source",
         "displayName": "BluWizard LABS - Source",
-        "description": "BluWizard's Package of Esssential Stuff and Gimmicks that Blu uses across their Projects. You will find some interesting and possibly useless gimmicks in here.",
-        "latestVersion": "2.3.5",
-        "versionCount": 26,
+        "description": "BluWizard's Package of Esssential Stuff and Gimmicks that she uses across their Projects. You will find some interesting and possibly useless gimmicks in here.",
+        "latestVersion": "3.0.1",
+        "versionCount": 1,
         "keywords": [],
         "unity": "2022.3",
         "author": {
@@ -156380,306 +156374,15 @@
           "url": "https://bluwizard.net"
         },
         "versions": {
-          "2.3.5": {
-            "version": "2.3.5",
+          "3.0.1": {
+            "version": "3.0.1",
             "name": "net.bluwizard.source",
             "displayName": "BluWizard LABS - Source",
-            "description": "BluWizard's Package of Esssential Stuff and Gimmicks that Blu uses across their Projects. You will find some interesting and possibly useless gimmicks in here.",
-            "url": "https://github.com/BluWizard10/BluSource/releases/download/2.3.5/net.bluwizard.source-2.3.5.zip",
+            "description": "BluWizard's Package of Esssential Stuff and Gimmicks that she uses across their Projects. You will find some interesting and possibly useless gimmicks in here.",
+            "url": "https://github.com/BluWizard10/BluSource/releases/download/3.0.1/net.bluwizard.source-3.0.1.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {}
-          },
-          "2.3.4": {
-            "version": "2.3.4",
-            "name": "net.bluwizard.source",
-            "displayName": "BluWizard LABS - Source",
-            "description": "BluWizard's Package of Esssential Stuff and Gimmicks that Blu uses across their Projects. You will find some interesting and possibly useless gimmicks in here.",
-            "url": "https://github.com/BluWizard10/BluSource/releases/download/2.3.4/net.bluwizard.source-2.3.4.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "2.3.3": {
-            "version": "2.3.3",
-            "name": "net.bluwizard.source",
-            "displayName": "BluWizard LABS - Source",
-            "description": "BluWizard's Package of Esssential Stuff and Gimmicks that Blu uses across their Projects. You will find some interesting and possibly useless gimmicks in here.",
-            "url": "https://github.com/BluWizard10/BluSource/releases/download/2.3.3/net.bluwizard.source-2.3.3.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "2.3.2": {
-            "version": "2.3.2",
-            "name": "net.bluwizard.source",
-            "displayName": "BluWizard LABS - Source",
-            "description": "BluWizard's Package of Esssential Stuff and Gimmicks that Blu uses across their Projects. You will find some interesting and possibly useless gimmicks in here.",
-            "url": "https://github.com/BluWizard10/BluSource/releases/download/2.3.2/net.bluwizard.source-2.3.2.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "2.3.1": {
-            "version": "2.3.1",
-            "name": "net.bluwizard.source",
-            "displayName": "BluWizard LABS - Source",
-            "description": "BluWizard's Package of Esssential Stuff and Gimmicks that Blu uses across their Projects. You will find some interesting and possibly useless gimmicks in here.",
-            "url": "https://github.com/BluWizard10/BluSource/releases/download/2.3.1/net.bluwizard.source-2.3.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "2.3.0": {
-            "version": "2.3.0",
-            "name": "net.bluwizard.source",
-            "displayName": "BluWizard LABS - Source",
-            "description": "BluWizard's Package of Esssential Stuff and Gimmicks that Blu uses across their Projects. You will find some interesting and possibly useless gimmicks in here.",
-            "url": "https://github.com/BluWizard10/BluSource/releases/download/2.3.0/net.bluwizard.source-2.3.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "2.2.0": {
-            "version": "2.2.0",
-            "name": "net.bluwizard.source",
-            "displayName": "BluWizard LABS - Source",
-            "description": "BluWizard's Package of Esssential Stuff and Gimmicks that Blu uses across their Projects. You will find some interesting and possibly useless gimmicks in here.",
-            "url": "https://github.com/BluWizard10/BluSource/releases/download/2.2.0/net.bluwizard.source-2.2.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "2.1.0": {
-            "version": "2.1.0",
-            "name": "net.bluwizard.source",
-            "displayName": "BluWizard LABS - Source",
-            "description": "BluWizard's Package of Esssential Stuff and Gimmicks that Blu uses across their Projects. You will find some interesting and possibly useless gimmicks in here.",
-            "url": "https://github.com/BluWizard10/BluSource/releases/download/2.1.0/net.bluwizard.source-2.1.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "2.0.0": {
-            "version": "2.0.0",
-            "name": "net.bluwizard.source",
-            "displayName": "BluWizard LABS - Source",
-            "description": "BluWizard's Package of Esssential Stuff and Gimmicks that Blu uses across their Projects. You will find some interesting and possibly useless gimmicks in here.",
-            "url": "https://github.com/BluWizard10/BluSource/releases/download/2.0.0/net.bluwizard.source-2.0.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.26.0": {
-            "version": "1.26.0",
-            "name": "net.bluwizard.source",
-            "displayName": "BluWizard LABS - Source",
-            "description": "BluWizard's Package of Esssential Stuff and Gimmicks that Blu uses across their Projects. You will find some interesting and possibly useless gimmicks in here.",
-            "url": "https://github.com/BluWizard10/BluSource/releases/download/1.26.0/net.bluwizard.source-1.26.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.25.2": {
-            "version": "1.25.2",
-            "name": "net.bluwizard.source",
-            "displayName": "BluWizard LABS - Source",
-            "description": "BluWizard's Package of Esssential Stuff and Gimmicks that Blu uses across their Projects. You will find some interesting and possibly useless gimmicks in here.",
-            "url": "https://github.com/BluWizard10/BluSource/releases/download/1.25.2/net.bluwizard.source-1.25.2.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.25.1": {
-            "version": "1.25.1",
-            "name": "net.bluwizard.source",
-            "displayName": "BluWizard LABS - Source",
-            "description": "BluWizard's Package of Esssential Stuff and Gimmicks that Blu uses across their Projects. You will find some interesting and possibly useless gimmicks in here.",
-            "url": "https://github.com/BluWizard10/BluSource/releases/download/1.25.1/net.bluwizard.source-1.25.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.25.0": {
-            "version": "1.25.0",
-            "name": "net.bluwizard.source",
-            "displayName": "BluWizard LABS - Source",
-            "description": "BluWizard's Package of Esssential Stuff and Gimmicks that Blu uses across their Projects. You will find some interesting and possibly useless gimmicks in here.",
-            "url": "https://github.com/BluWizard10/BluSource/releases/download/1.25.0/net.bluwizard.source-1.25.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.24.0": {
-            "version": "1.24.0",
-            "name": "net.bluwizard.source",
-            "displayName": "BluWizard LABS - Source",
-            "description": "BluWizard's Package of Esssential Stuff and Gimmicks that Blu uses across their Projects. You will find some interesting and possibly useless gimmicks in here.",
-            "url": "https://github.com/BluWizard10/BluSource/releases/download/1.24.0/net.bluwizard.source-1.24.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.23.0": {
-            "version": "1.23.0",
-            "name": "net.bluwizard.source",
-            "displayName": "BluWizard LABS - Source",
-            "description": "BluWizard's Package of Esssential Stuff and Gimmicks that Blu uses across their Projects. You will find some interesting and possibly useless gimmicks in here.",
-            "url": "https://github.com/BluWizard10/BluSource/releases/download/1.23.0/net.bluwizard.source-1.23.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.22.0": {
-            "version": "1.22.0",
-            "name": "net.bluwizard.source",
-            "displayName": "BluWizard LABS - Source",
-            "description": "BluWizard's Package of Esssential Stuff and Gimmicks that Blu uses across their Projects. You will find some interesting and possibly useless gimmicks in here.",
-            "url": "https://github.com/BluWizard10/BluSource/releases/download/1.22.0/net.bluwizard.source-1.22.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.21.0": {
-            "version": "1.21.0",
-            "name": "net.bluwizard.source",
-            "displayName": "BluWizard LABS - Source",
-            "description": "BluWizard's Package of Esssential Stuff and Gimmicks that Blu uses across their Projects. You will find some interesting and possibly useless gimmicks in here.",
-            "url": "https://github.com/BluWizard10/BluSource/releases/download/1.21.0/net.bluwizard.source-1.21.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.20.0": {
-            "version": "1.20.0",
-            "name": "net.bluwizard.source",
-            "displayName": "BluWizard LABS - Source",
-            "description": "BluWizard's Package of Esssential Stuff and Gimmicks that Blu uses across their Projects. You will find some interesting and possibly useless gimmicks in here.",
-            "url": "https://github.com/BluWizard10/BluSource/releases/download/1.20.0/net.bluwizard.source-1.20.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.10.0-dev": {
-            "version": "1.10.0-dev",
-            "name": "net.bluwizard.source",
-            "displayName": "BluWizard LABS - Source",
-            "description": "BluWizard's Private Package of Esssential Stuff and Gimmicks that Blu uses across their projects.",
-            "url": "https://github.com/BluWizard10/BluSource/releases/download/1.10.0-dev/net.bluwizard.source-1.10.0-dev.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.9.0-dev": {
-            "version": "1.9.0-dev",
-            "name": "net.bluwizard.source",
-            "displayName": "BluWizard LABS - Source",
-            "description": "BluWizard's Private Package of Esssential Stuff and Gimmicks that Blu uses across their projects.",
-            "url": "https://github.com/BluWizard10/BluSource/releases/download/1.9.0-dev/net.bluwizard.source-1.9.0-dev.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.8.2-dev": {
-            "version": "1.8.2-dev",
-            "name": "net.bluwizard.source",
-            "displayName": "BluWizard LABS - Source",
-            "description": "BluWizard's Private Package of Esssential Stuff and Gimmicks that Blu uses across their projects.",
-            "url": "https://github.com/BluWizard10/BluSource/releases/download/1.8.2-dev/net.bluwizard.source-1.8.2-dev.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.8.1-dev": {
-            "version": "1.8.1-dev",
-            "name": "net.bluwizard.source",
-            "displayName": "BluWizard LABS - Source",
-            "description": "BluWizard's Private Package of Esssential Stuff and Gimmicks that Blu uses across their projects.",
-            "url": "https://github.com/BluWizard10/BluSource/releases/download/1.8.1-dev/net.bluwizard.source-1.8.1-dev.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.8.0-dev": {
-            "version": "1.8.0-dev",
-            "name": "net.bluwizard.source",
-            "displayName": "BluWizard LABS - Source",
-            "description": "BluWizard's Private Package of Esssential Stuff and Gimmicks that Blu uses across their projects.",
-            "url": "https://github.com/BluWizard10/BluSource/releases/download/1.8.0-dev/net.bluwizard.source-1.8.0-dev.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.7.0-dev": {
-            "version": "1.7.0-dev",
-            "name": "net.bluwizard.source",
-            "displayName": "BluWizard LABS - Source",
-            "description": "BluWizard's Private Package of Esssential Stuff and Gimmicks that Blu uses across their projects.",
-            "url": "https://github.com/BluWizard10/BluSource/releases/download/1.7.0-dev/net.bluwizard.source-1.7.0-dev.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.6.11-dev": {
-            "version": "1.6.11-dev",
-            "name": "net.bluwizard.source",
-            "displayName": "BluWizard LABS - Source",
-            "description": "BluWizard's Private Package of Esssential Stuff and Gimmicks that Blu uses across their projects.",
-            "url": "https://github.com/BluWizard10/BluSource/releases/download/1.6.11-dev/net.bluwizard.source-1.6.11-dev.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.6.10-dev": {
-            "version": "1.6.10-dev",
-            "name": "net.bluwizard.source",
-            "displayName": "BluWizard LABS - Source",
-            "description": "BluWizard's Private Package of Esssential Stuff and Gimmicks that Blu uses across their projects.",
-            "url": "https://github.com/BluWizard10/BluSource/releases/download/1.6.10-dev/net.bluwizard.source-1.6.10-dev.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          }
-        }
-      },
-      "net.bluwizard.udon": {
-        "id": "net.bluwizard.udon",
-        "name": "net.bluwizard.udon",
-        "displayName": "BluWizard LABS - Udon Templates",
-        "description": "Collection of Udon Scripts I've created.",
-        "latestVersion": "1.1.0",
-        "versionCount": 2,
-        "keywords": [],
-        "unity": "2022.3",
-        "author": {
-          "name": "BluWizard",
-          "email": "17975114+BluWizard10@users.noreply.github.com",
-          "url": "https://bluwizard.net"
-        },
-        "versions": {
-          "1.1.0": {
-            "version": "1.1.0",
-            "name": "net.bluwizard.udon",
-            "displayName": "BluWizard LABS - Udon Templates",
-            "description": "Collection of Udon Scripts I've created.",
-            "url": "https://github.com/BluWizard10/udon-scripts/releases/download/1.1.0/net.bluwizard.udon-1.1.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.worlds": ">=3.10.3"
-            }
-          },
-          "1.0.0": {
-            "version": "1.0.0",
-            "name": "net.bluwizard.udon",
-            "displayName": "BluWizard LABS - Udon Templates",
-            "description": "Collection of Udon Scripts I've created.",
-            "url": "https://github.com/BluWizard10/udon-scripts/releases/download/1.0.0/net.bluwizard.udon-1.0.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.worlds": "^3.7.0"
-            }
           }
         }
       },
@@ -156688,8 +156391,8 @@
         "name": "net.bluwizard.utilities",
         "displayName": "BluWizard LABS - Editor Utilities",
         "description": "Handy utilities that fixes some bugs, some strange behaviors I found in Unity, and some other debugging tools.",
-        "latestVersion": "0.2.0",
-        "versionCount": 5,
+        "latestVersion": "0.4.0",
+        "versionCount": 7,
         "keywords": [],
         "unity": "2022.3",
         "author": {
@@ -156698,6 +156401,26 @@
           "url": "https://vpm.bluwizard.net"
         },
         "versions": {
+          "0.4.0": {
+            "version": "0.4.0",
+            "name": "net.bluwizard.utilities",
+            "displayName": "BluWizard LABS - Editor Utilities",
+            "description": "Handy utilities that fixes some bugs, some strange behaviors I found in Unity, and some other debugging tools.",
+            "url": "https://github.com/BluWizard10/Editor-Utilities/releases/download/0.4.0/net.bluwizard.utilities-0.4.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {}
+          },
+          "0.3.0": {
+            "version": "0.3.0",
+            "name": "net.bluwizard.utilities",
+            "displayName": "BluWizard LABS - Editor Utilities",
+            "description": "Handy utilities that fixes some bugs, some strange behaviors I found in Unity, and some other debugging tools.",
+            "url": "https://github.com/BluWizard10/Editor-Utilities/releases/download/0.3.0/net.bluwizard.utilities-0.3.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {}
+          },
           "0.2.0": {
             "version": "0.2.0",
             "name": "net.bluwizard.utilities",
@@ -156746,6 +156469,33 @@
             "url": "https://github.com/BluWizard10/Editor-Utilities/releases/download/0.1.0/net.bluwizard.utilities-0.1.0.zip",
             "zipSha256": null,
             "unity": "2022.3",
+            "vpmDependencies": {}
+          }
+        }
+      },
+      "net.bluwizard.preview": {
+        "id": "net.bluwizard.preview",
+        "name": "net.bluwizard.preview",
+        "displayName": "BluWizard LABS - Preview",
+        "description": "Lighting Preview Scene for basic Avatar Creation.",
+        "latestVersion": "0.1.0",
+        "versionCount": 1,
+        "keywords": [],
+        "unity": "6000.0",
+        "author": {
+          "name": "BluWizard",
+          "email": "17975114+BluWizard10@users.noreply.github.com",
+          "url": "https://vpm.bluwizard.net"
+        },
+        "versions": {
+          "0.1.0": {
+            "version": "0.1.0",
+            "name": "net.bluwizard.preview",
+            "displayName": "BluWizard LABS - Preview",
+            "description": "Lighting Preview Scene for basic Avatar Creation.",
+            "url": "https://github.com/BluWizard10/Preview/releases/download/0.1.0/net.bluwizard.preview-0.1.0.zip",
+            "zipSha256": null,
+            "unity": "6000.0",
             "vpmDependencies": {}
           }
         }
@@ -159530,8 +159280,8 @@
     "name": "[VPMM.dev] hackebein",
     "id": "dev.vpmm.public.hackebein",
     "author": "Hackebein",
-    "hash": "3ef531bb180fc8c8e850afc91c16a67e3fafa8d7aa68dfb93c5d44791c7696e2",
-    "last_updated": "2026-12-01T14:05:28.000Z",
+    "hash": "4ae2894fa3b78afd0a24a0bd029195e650afa788e682a9467584733974038167",
+    "last_updated": "2026-12-04T05:34:47.000Z",
     "packageCount": 10,
     "packages": {
       "com.poiyomi.pro": {
@@ -162735,7 +162485,7 @@
     "id": "jp.hinasense.vpm",
     "author": "HinanoAira",
     "hash": "6101414a61af4480361097ebeaa841db500396ff4f3b1c47e3db8a078521a2fc",
-    "last_updated": "2026-12-03T23:00:02.000Z",
+    "last_updated": "2026-12-04T12:00:01.000Z",
     "packageCount": 2,
     "packages": {
       "jp.hinasense.liltoon.freak": {
@@ -169722,7 +169472,7 @@
     "id": "dev.ladyluh.vpm",
     "author": "luna-gelmini",
     "hash": "29b50b3a46469eb3ade74e9b7cfef4546be058b5d397a4dc015b615979324093",
-    "last_updated": "2026-12-03T19:41:12.000Z",
+    "last_updated": "2026-12-04T10:21:18.000Z",
     "packageCount": 4,
     "packages": {
       "dev.ladyluh.questkit": {
@@ -191686,7 +191436,7 @@
     "id": "jp.pipipigiken.vpm",
     "author": "orange3134",
     "hash": "fdfcf0227a2be7d6ef7e840800fc48834054e85de4dd49202c7e2154a08fece3",
-    "last_updated": "2026-12-03T05:12:46.000Z",
+    "last_updated": "2026-12-04T06:03:44.000Z",
     "packageCount": 2,
     "packages": {
       "jp.pipipigiken.mpavatar-package": {
@@ -197716,7 +197466,7 @@
     "id": "dev.thry.vpm",
     "author": "Thryrallo",
     "hash": "0189583cd590af92f6337bf072cfea3211c6a3ca90738536d8f30bcd5fab82cb",
-    "last_updated": "2024-08-05T22:13:00.000Z",
+    "last_updated": "2024-08-05T22:13:01.000Z",
     "packageCount": 1,
     "packages": {
       "de.thryrallo.vrc.avatar-performance-tools": {
@@ -208659,7 +208409,7 @@
     "id": "com.vrvlog.packages",
     "author": "VR Vlog",
     "hash": "4efaf168dc738f61627af4968c435ea359f4a8a7103068f554790f4a795ebfcf",
-    "last_updated": "2026-12-03T00:29:41.000Z",
+    "last_updated": "2026-12-03T00:29:40.000Z",
     "packageCount": 5,
     "packages": {
       "com.anatawa12.avatar-optimizer": {
@@ -210306,56 +210056,13 @@
   },
   {
     "url": "https://waya0125.com/vpm",
-    "name": "waya0125 Package List",
-    "id": "com.waya0125",
+    "name": "Waya0125 VPM",
+    "id": "waya0125.com",
     "author": "waya0125@waya0125.com",
-    "hash": "35e4bd158cb01957dee5221de0cc7188cacc11aa43571ef6a972ebc425e10934",
+    "hash": null,
     "last_updated": "2024-07-10T03:49:01.000Z",
-    "packageCount": 1,
-    "packages": {
-      "com.waya0125.screencapture": {
-        "id": "com.waya0125.screencapture",
-        "name": "com.waya0125.screencapture",
-        "displayName": "waya0125 - Screen Capture",
-        "description": "This software is intended to photograph characters.",
-        "latestVersion": "1.0.1",
-        "versionCount": 2,
-        "keywords": [
-          "Screen",
-          "Capture",
-          "Avatar",
-          "waya0125"
-        ],
-        "unity": "2017.1",
-        "author": {
-          "name": "wayamoti2015@waya0125",
-          "email": "wayamoti2015@waya0125.com",
-          "url": "https://misskey.waya0125.com/@waya"
-        },
-        "versions": {
-          "1.0.1": {
-            "version": "1.0.1",
-            "name": "com.waya0125.screencapture",
-            "displayName": "waya0125 - Screen Capture",
-            "description": "This software is intended to photograph characters.",
-            "url": "https://files.waya0125.com/vpm/ScreenCapture/ScreenCapture_1.0.1.zip",
-            "zipSha256": null,
-            "unity": "2017.1",
-            "vpmDependencies": {}
-          },
-          "1.0.0": {
-            "version": "1.0.0",
-            "name": "com.waya0125.screencapture",
-            "displayName": "waya0125 - Screen Capture",
-            "description": "This software is intended to photograph characters.",
-            "url": "https://files.waya0125.com/vpm/ScreenCapture/ScreenCapture_1.0.0.zip",
-            "zipSha256": null,
-            "unity": "2017.1",
-            "vpmDependencies": {}
-          }
-        }
-      }
-    }
+    "packageCount": 0,
+    "packages": {}
   },
   {
     "url": "https://whiteflare.github.io/vpm-repos/vpm.json",
@@ -212648,7 +212355,7 @@
     "id": "idv.jlchntoz.xtlcdn-listing",
     "author": "Jeremy Lam aka. Vistanz",
     "hash": "ed3ec49c9915ee8f7262e973f3d82cb7e46d0f2544980835e4498d98312bb73b",
-    "last_updated": "2026-12-03T15:17:30.000Z",
+    "last_updated": "2026-12-03T15:17:29.000Z",
     "packageCount": 15,
     "packages": {
       "idv.jlchntoz.vrcw-foundation": {
@@ -221054,8 +220761,8 @@
     "name": "ZenithVal's VPM Repo",
     "id": "io.github.ZenithVal.vpm",
     "author": "ZenithVal",
-    "hash": "1c4d747e8486be736b300c6804f84dbbd21d056c582330994cadc6dfa61a34f7",
-    "last_updated": "2026-11-17T19:29:32.000Z",
+    "hash": "37d98aa39a50cbd8c32f731d5893d73a63736dcb168c6a5d9037323ec52be903",
+    "last_updated": "2026-12-04T06:59:14.000Z",
     "packageCount": 2,
     "packages": {
       "io.github.zenithval.vrc-bulk-upload": {
@@ -221126,14 +220833,27 @@
         "name": "io.github.zenithval.zeni-avatar-ndmf",
         "displayName": "Zeni Avatar NDMF",
         "description": "A suite of tools for assembling your avatar out of reusable components",
-        "latestVersion": "0.0.11",
-        "versionCount": 7,
+        "latestVersion": "0.0.12",
+        "versionCount": 8,
         "keywords": [],
         "unity": "2022.3",
         "author": {
           "name": "ZenithVal"
         },
         "versions": {
+          "0.0.12": {
+            "version": "0.0.12",
+            "name": "io.github.zenithval.zeni-avatar-ndmf",
+            "displayName": "Zeni Avatar NDMF",
+            "description": "A suite of tools for assembling your avatar out of reusable components",
+            "url": "https://github.com/ZenithVal/Zeni-Avatar-NDMF/releases/download/0.0.12/io.github.zenithval.zeni-avatar-ndmf-0.0.12.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.8.2",
+              "nadena.dev.modular-avatar": ">=1.15.0 <2.0.0-a"
+            }
+          },
           "0.0.11": {
             "version": "0.0.11",
             "name": "io.github.zenithval.zeni-avatar-ndmf",
