@@ -2619,8 +2619,8 @@
     "name": "An-Labo NailTool",
     "id": "world.anlabo.mdnailtool.vpm",
     "author": "An-Labo",
-    "hash": "14797298b63765b4101ccc013b568121c3c8b723f50446e8890619f41d02339d",
-    "last_updated": "2026-12-06T21:06:39.000Z",
+    "hash": "78c82a8d709992f1ffdb4b6e49c48636e45c81f1cfabe7158181634c5cb38d50",
+    "last_updated": "2026-12-10T21:07:19.000Z",
     "packageCount": 1,
     "packages": {
       "world.anlabo.mdnailtool": {
@@ -2629,7 +2629,7 @@
         "displayName": "An-Labo NailTool",
         "description": "An-Labo NailTool",
         "latestVersion": "0.9.141",
-        "versionCount": 514,
+        "versionCount": 515,
         "keywords": [],
         "unity": "2022.3",
         "author": {
@@ -8830,6 +8830,19 @@
               "com.vrchat.avatars": ">=3.5.0",
               "nadena.dev.modular-avatar": ">=1.17.0"
             }
+          },
+          "0.11.26": {
+            "version": "0.11.26",
+            "name": "world.anlabo.mdnailtool",
+            "displayName": "An-Labo NailTool",
+            "description": "An-Labo NailTool",
+            "url": "https://github.com/An-Labo/An-Labo-NailTool/releases/download/0.11.26/world.anlabo.mdnailtool-0.11.26.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.5.0",
+              "nadena.dev.modular-avatar": ">=1.17.0"
+            }
           }
         }
       }
@@ -12334,7 +12347,7 @@
     "id": "com.avistry.toolkit.listing",
     "author": "Avistry contributors",
     "hash": "b569e8f83f52b3c1cda68652569eb3688648262f159cbeb0db043229c9c4e052",
-    "last_updated": "2026-12-10T08:34:18.000Z",
+    "last_updated": "2026-12-11T08:17:52.000Z",
     "packageCount": 1,
     "packages": {
       "com.avistry.toolkit": {
@@ -13523,8 +13536,8 @@
     "name": "Azelrack package's Listing",
     "id": "com.vrchat.azelrack.vpm.listing",
     "author": "Azelrack",
-    "hash": "2d56d96b21c981039f6aeabab3848d0f4ea92309392f43c1302f9608a6067f4c",
-    "last_updated": "2026-12-05T15:19:53.000Z",
+    "hash": "47c603c4640e90485e9edc132dc0077e9dbb19b54a199068eac8af21d2a2c359",
+    "last_updated": "2026-12-11T01:15:11.000Z",
     "packageCount": 3,
     "packages": {
       "com.azelrack.vrchat-udon-avatar-scaler": {
@@ -13673,8 +13686,8 @@
         "name": "com.azelrack.vrchat-udon-player-pickup",
         "displayName": "Udon Player Pickup",
         "description": "Scripts and prefab allowing players to pickup each others, with a extra options and features!",
-        "latestVersion": "0.4.1",
-        "versionCount": 6,
+        "latestVersion": "0.4.2",
+        "versionCount": 7,
         "keywords": [
           "Script",
           "Prefab",
@@ -13688,6 +13701,21 @@
           "url": "https://github.com/Azelrack"
         },
         "versions": {
+          "0.4.2": {
+            "version": "0.4.2",
+            "name": "com.azelrack.vrchat-udon-player-pickup",
+            "displayName": "Udon Player Pickup",
+            "description": "Scripts and prefab allowing players to pickup each others, with a extra options and features!",
+            "url": "https://github.com/Azelrack/VRChat-UdonPlayerPickup/releases/download/0.4.2/VRChat-UdonPlayerPickup.v0.4.2.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.base": ">=3.10.6",
+              "com.vrchat.worlds": ">=3.10.6",
+              "com.vrchat.core.vpm-resolver": ">=0.1.29",
+              "com.azelrack.vrchat-udon-common-tools": "^0.2.0"
+            }
+          },
           "0.4.1": {
             "version": "0.4.1",
             "name": "com.azelrack.vrchat-udon-player-pickup",
@@ -13785,8 +13813,8 @@
         "name": "com.azelrack.vrchat-udon-common-tools",
         "displayName": "Udon Common Tools",
         "description": "Collection of scripts and prefabs used in my packages. Mostly UI bricks.",
-        "latestVersion": "0.1.3",
-        "versionCount": 4,
+        "latestVersion": "0.2.0",
+        "versionCount": 5,
         "keywords": [
           "Script",
           "Prefab",
@@ -13799,6 +13827,20 @@
           "url": "https://github.com/Azelrack"
         },
         "versions": {
+          "0.2.0": {
+            "version": "0.2.0",
+            "name": "com.azelrack.vrchat-udon-common-tools",
+            "displayName": "Udon Common Tools",
+            "description": "Collection of scripts and prefabs used in my packages. Mostly UI bricks.",
+            "url": "https://github.com/Azelrack/VRChat-UdonCommonTools/releases/download/0.2.0/VRChat-UdonCommonTools-0.2.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.base": ">=3.10.6",
+              "com.vrchat.worlds": ">=3.10.6",
+              "com.vrchat.core.vpm-resolver": ">=0.1.29"
+            }
+          },
           "0.1.3": {
             "version": "0.1.3",
             "name": "com.azelrack.vrchat-udon-common-tools",
@@ -14821,7 +14863,7 @@
     "id": "befuddledlabs.linuxvrchatsdkpatch",
     "author": "BefuddledLabs",
     "hash": "3a640f66c15e35c6d7ab0de3a45670c1b6474993e4965be24d1b769863545216",
-    "last_updated": "2026-11-05T16:48:35.000Z",
+    "last_updated": "2026-11-05T16:48:34.000Z",
     "packageCount": 3,
     "packages": {
       "befuddledlabs.linuxvrchatsdkpatch-worlds": {
@@ -15760,8 +15802,8 @@
     "name": "Orbiters VPM",
     "id": "cc.orbiters.vpm",
     "author": "blackorbit",
-    "hash": "a9d6cc7210da1263715295758b31ebc54697627570b1d29f5152e8ea1d1b8a38",
-    "last_updated": "2026-12-10T12:34:41.000Z",
+    "hash": "cbbdb8af08930315b0db7279a79ec61c10dd422b7e9e8c8b8c0244337dcf4f6d",
+    "last_updated": "2026-12-11T13:26:13.000Z",
     "packageCount": 12,
     "packages": {
       "orbiters.mcb": {
@@ -17417,8 +17459,8 @@
         "name": "orbiters.toolkit",
         "displayName": "Orbiters Toolkit",
         "description": "Shared Orbiters account, editor UI, feature flags, VPM dependency prompts, bone matching, accessory attachment and posing preview, blendshape links, custom base refits (records, build-time blendshape links, fit checks), avatar photoshoot, mirror posing, Scene view gizmos (bones, weight paint, mesh edges, avatar budget), mesh editing primitives (BVH, neighbors, FBX writer), background window capture, N4N0 (the Orbiters companion prop), the avatar gun and avatar manifests for Orbiters - N4N0.",
-        "latestVersion": "0.5.15",
-        "versionCount": 59,
+        "latestVersion": "0.5.16",
+        "versionCount": 60,
         "keywords": [],
         "unity": "2022.3",
         "author": {
@@ -17427,6 +17469,21 @@
           "email": "blackorbit.eclaire@gmail.com"
         },
         "versions": {
+          "0.5.16": {
+            "version": "0.5.16",
+            "name": "orbiters.toolkit",
+            "displayName": "Orbiters Toolkit",
+            "description": "Shared Orbiters account, editor UI, feature flags, VPM dependency prompts, bone matching, accessory attachment and posing preview, blendshape links, custom base refits (records, build-time blendshape links, fit checks), avatar photoshoot, mirror posing, Scene view gizmos (bones, weight paint, mesh edges, avatar budget), mesh editing primitives (BVH, neighbors, FBX writer), background window capture, N4N0 (the Orbiters companion prop), the avatar gun and avatar manifests for Orbiters - N4N0.",
+            "url": "https://github.com/Orbiters-cc/Toolkit/releases/download/0.5.16/Toolkit-0.5.16.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.unity.burst": "1.8.7",
+              "com.unity.collections": "2.1.4",
+              "com.unity.mathematics": "1.3.2",
+              "com.unity.nuget.newtonsoft-json": "3.2.1"
+            }
+          },
           "0.5.15": {
             "version": "0.5.15",
             "name": "orbiters.toolkit",
@@ -19680,6 +19737,79 @@
             "unity": "2019.4",
             "vpmDependencies": {
               "com.vrchat.worlds": "3.5.x"
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "url": "https://brightlabs-vrc.github.io/vpm-listing/index.json",
+    "name": "Bright Labs VPM Listing",
+    "id": "com.brightlabs.vpm-listing",
+    "author": "Bright Labs",
+    "hash": "8d53b9c3e9dd95a06f364d3a6a11fb3b3863bd9ca319efbaf31296489290c88f",
+    "last_updated": "2026-12-02T01:28:49.000Z",
+    "packageCount": 2,
+    "packages": {
+      "com.brightlabs.atmosphere": {
+        "id": "com.brightlabs.atmosphere",
+        "name": "com.brightlabs.atmosphere",
+        "displayName": "BrightLabs Atmosphere",
+        "description": "Reusable VRChat world atmosphere: day/night skybox, screen-space weather overlay, and UdonSharp-driven weather/time controller.",
+        "latestVersion": "2026.11.29-oss",
+        "versionCount": 1,
+        "keywords": [],
+        "unity": "2022.3",
+        "author": {
+          "name": "Bright Labs",
+          "url": "https://github.com/brightlabs-vrc"
+        },
+        "versions": {
+          "2026.11.29-oss": {
+            "version": "2026.11.29-oss",
+            "name": "com.brightlabs.atmosphere",
+            "displayName": "BrightLabs Atmosphere",
+            "description": "Reusable VRChat world atmosphere: day/night skybox, screen-space weather overlay, and UdonSharp-driven weather/time controller.",
+            "url": "https://github.com/brightlabs-vrc/brightlabs-atmosphere/releases/download/2026.11.29-oss/com.brightlabs.atmosphere-2026.11.29-oss.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": ">=3.10.5"
+            }
+          }
+        }
+      },
+      "com.brightlabs.cesario": {
+        "id": "com.brightlabs.cesario",
+        "name": "com.brightlabs.cesario",
+        "displayName": "Cesario",
+        "description": "Promise-style async for UdonSharp (VRChat). Provides Then/Catch/Chain, combinators, and a pooled PromiseSystem runtime.",
+        "latestVersion": "2026.11.29-oss",
+        "versionCount": 1,
+        "keywords": [
+          "udon",
+          "udonsharp",
+          "vrchat",
+          "promises",
+          "async"
+        ],
+        "unity": "2022.3",
+        "author": {
+          "name": "Bright Labs",
+          "url": "https://github.com/brightlabs-vrc"
+        },
+        "versions": {
+          "2026.11.29-oss": {
+            "version": "2026.11.29-oss",
+            "name": "com.brightlabs.cesario",
+            "displayName": "Cesario",
+            "description": "Promise-style async for UdonSharp (VRChat). Provides Then/Catch/Chain, combinators, and a pooled PromiseSystem runtime.",
+            "url": "https://github.com/brightlabs-vrc/Cesario/releases/download/2026.11.29-oss/com.brightlabs.cesario-2026.11.29-oss.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": ">=3.10.5"
             }
           }
         }
@@ -33895,7 +34025,7 @@
     "id": "com.furality.repos.official",
     "author": "Furality, Inc.",
     "hash": "1f058d849e3d6f8fbf1320164b63cd1f1019b43a7993a1adfa11f274f8288e49",
-    "last_updated": "2026-08-08T02:49:10.000Z",
+    "last_updated": "2026-08-08T02:49:09.000Z",
     "packageCount": 3,
     "packages": {
       "com.furality.sylvashader": {
@@ -37778,7 +37908,7 @@
     "id": "com.synthos.packages",
     "author": "Synthos",
     "hash": "7a912c63b905a4651faf9121ad6c902ab03a31aeb88d98c37b9413137b06e0f7",
-    "last_updated": "2026-12-10T02:19:18.000Z",
+    "last_updated": "2026-12-11T09:59:18.000Z",
     "packageCount": 10,
     "packages": {
       "com.synthos.scene-optimizer": {
@@ -42041,7 +42171,7 @@
     "name": "Hackebein's VPM Listing",
     "id": "dev.vpmm.public.hackebein",
     "author": "Hackebein",
-    "hash": "db7028aa73d8ac54442b9d0ba88f9a260610b9d601b8a88ef5712c4443e2760e",
+    "hash": "ef2cf44777beb87b7702322322093e984513dd217db09e5d3f0b315b89009a02",
     "last_updated": "2026-12-06T02:31:15.000Z",
     "packageCount": 11,
     "packages": {
@@ -43526,7 +43656,7 @@
             "name": "nadena.dev.ndmf",
             "displayName": "Non-Destructive Modular Framework",
             "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
-            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.15.1/nadena.dev.ndmf-1.15.1.zip",
+            "url": "https://packages.vpm.nadena.dev/repositories/nadena.dev/packages/nadena.dev.ndmf/1.15.1/09a7c0a7bb2d1a938ce1a66d9ac0813c0c89d1f00aec46b10265bdea7f21a905.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -43540,7 +43670,7 @@
             "name": "nadena.dev.ndmf",
             "displayName": "Non-Destructive Modular Framework",
             "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
-            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.15.0/nadena.dev.ndmf-1.15.0.zip",
+            "url": "https://packages.vpm.nadena.dev/repositories/nadena.dev/packages/nadena.dev.ndmf/1.15.0/01b91eb0411cac76d1f882256322527a37ca1073ea2f937f1f4466184a975baf.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -43554,7 +43684,7 @@
             "name": "nadena.dev.ndmf",
             "displayName": "Non-Destructive Modular Framework",
             "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
-            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.15.0-beta.5/nadena.dev.ndmf-1.15.0-beta.5.zip",
+            "url": "https://packages.vpm.nadena.dev/repositories/nadena.dev/packages/nadena.dev.ndmf/1.15.0-beta.5/6b9413fc105d2ff583c15ec3f16f789ecd545065ce0daf6c28fc4d46990c4b23.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -43568,7 +43698,7 @@
             "name": "nadena.dev.ndmf",
             "displayName": "Non-Destructive Modular Framework",
             "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
-            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.15.0-beta.4/nadena.dev.ndmf-1.15.0-beta.4.zip",
+            "url": "https://packages.vpm.nadena.dev/repositories/nadena.dev/packages/nadena.dev.ndmf/1.15.0-beta.4/fd831be9d16f0efa52106588a7c98c64a204bda2be0ba0c3c5ea7bed0e6f22c4.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -43582,7 +43712,7 @@
             "name": "nadena.dev.ndmf",
             "displayName": "Non-Destructive Modular Framework",
             "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
-            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.15.0-beta.3/nadena.dev.ndmf-1.15.0-beta.3.zip",
+            "url": "https://packages.vpm.nadena.dev/repositories/nadena.dev/packages/nadena.dev.ndmf/1.15.0-beta.3/b932c1bc77db4c986077143fb6ebb2bc68e46653cb2fc046072b1b380b04535f.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -43596,7 +43726,7 @@
             "name": "nadena.dev.ndmf",
             "displayName": "Non-Destructive Modular Framework",
             "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
-            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.15.0-beta.2/nadena.dev.ndmf-1.15.0-beta.2.zip",
+            "url": "https://packages.vpm.nadena.dev/repositories/nadena.dev/packages/nadena.dev.ndmf/1.15.0-beta.2/67a76abcf06d6be6c8675282a4edccd1b902f1356fc2c94ab3c0b62186690375.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -43610,7 +43740,7 @@
             "name": "nadena.dev.ndmf",
             "displayName": "Non-Destructive Modular Framework",
             "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
-            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.15.0-beta.1/nadena.dev.ndmf-1.15.0-beta.1.zip",
+            "url": "https://packages.vpm.nadena.dev/repositories/nadena.dev/packages/nadena.dev.ndmf/1.15.0-beta.1/038f8c78e487affc243957931f273cf3455acfcc3ce23e8c782138b15db229ef.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -43624,7 +43754,7 @@
             "name": "nadena.dev.ndmf",
             "displayName": "Non-Destructive Modular Framework",
             "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
-            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.15.0-beta.0/nadena.dev.ndmf-1.15.0-beta.0.zip",
+            "url": "https://packages.vpm.nadena.dev/repositories/nadena.dev/packages/nadena.dev.ndmf/1.15.0-beta.0/adcbd39006973e9b636cbbd6271fc284eb0736816e2c06df3adcfd0f512b5bab.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -43638,7 +43768,7 @@
             "name": "nadena.dev.ndmf",
             "displayName": "Non-Destructive Modular Framework",
             "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
-            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.14.8/nadena.dev.ndmf-1.14.8.zip",
+            "url": "https://vpm.vrczh.org/files/download/nadena.dev.ndmf@1.14.8@nadena.zip?fileId=packages%2Fe1103ea150b9f1d49d415d632ed4da4e46cd8121a1f1f7ea917b155193a1ab83%2Fnadena.dev.ndmf@1.14.8@nadena.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -43652,7 +43782,7 @@
             "name": "nadena.dev.ndmf",
             "displayName": "Non-Destructive Modular Framework",
             "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
-            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.14.7/nadena.dev.ndmf-1.14.7.zip",
+            "url": "https://packages.vpm.nadena.dev/repositories/nadena.dev/packages/nadena.dev.ndmf/1.14.7/82564a9b559239db5be9e351b40357ba8feb6373d3fc4e30dabe3ff76aa06054.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -43666,7 +43796,7 @@
             "name": "nadena.dev.ndmf",
             "displayName": "Non-Destructive Modular Framework",
             "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
-            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.14.6/nadena.dev.ndmf-1.14.6.zip",
+            "url": "https://packages.vpm.nadena.dev/repositories/nadena.dev/packages/nadena.dev.ndmf/1.14.6/9eb5734b50a838aaa6b246526e3f86bc0f881a32e4cbe294d6ff5d1000368e37.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -43680,7 +43810,7 @@
             "name": "nadena.dev.ndmf",
             "displayName": "Non-Destructive Modular Framework",
             "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
-            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.14.4/nadena.dev.ndmf-1.14.4.zip",
+            "url": "https://vpm.vrczh.org/files/download/nadena.dev.ndmf@1.14.4@nadena.zip?fileId=packages%2F2b2ad36097b140e840e5171cacb08937f5848e90d1e09f4c3e1bb164c205a9e5%2Fnadena.dev.ndmf@1.14.4@nadena.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -44080,7 +44210,7 @@
             "name": "nadena.dev.ndmf",
             "displayName": "Non-Destructive Modular Framework",
             "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
-            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.8.0-beta.4/nadena.dev.ndmf-1.8.0-beta.4.zip?",
+            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.8.0-beta.4/nadena.dev.ndmf-1.8.0-beta.4.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {}
@@ -44100,7 +44230,7 @@
             "name": "nadena.dev.ndmf",
             "displayName": "Non-Destructive Modular Framework",
             "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
-            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.8.0-beta.2/nadena.dev.ndmf-1.8.0-beta.2.zip?",
+            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.8.0-beta.2/nadena.dev.ndmf-1.8.0-beta.2.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {}
@@ -44110,7 +44240,7 @@
             "name": "nadena.dev.ndmf",
             "displayName": "Non-Destructive Modular Framework",
             "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
-            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.8.0-beta.1/nadena.dev.ndmf-1.8.0-beta.1.zip?",
+            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.8.0-beta.1/nadena.dev.ndmf-1.8.0-beta.1.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {}
@@ -49369,7 +49499,7 @@
     "id": "com.hfcred.vpm-listing",
     "author": "hfcRed",
     "hash": "d12e93901437ffd021a0e8659a97f25144e5c03433ce16a16232e6aced8db053",
-    "last_updated": "2026-11-14T18:46:27.000Z",
+    "last_updated": "2026-11-14T18:46:28.000Z",
     "packageCount": 2,
     "packages": {
       "com.hfcred.animationrepathing": {
@@ -49730,7 +49860,7 @@
     "id": "com.hhotatea.avatar-pose-library.listing",
     "author": "HhotateA",
     "hash": "a41974ff48bfadda8ca1a3c9ab17f8ff2a4f1089fd96f49fe473b98a8cf5ecb9",
-    "last_updated": "2026-11-27T14:58:23.000Z",
+    "last_updated": "2026-11-27T14:58:24.000Z",
     "packageCount": 1,
     "packages": {
       "com.hhotatea.avatar-pose-library": {
@@ -52360,7 +52490,7 @@
     "id": "com.horicraft.vpm",
     "author": "HoriCraft",
     "hash": "dc975d1397ce107372949311ebff9c87b2475ea8a0827d7b3c6c9caa9a314034",
-    "last_updated": "2026-12-10T10:25:57.000Z",
+    "last_updated": "2026-12-10T18:25:28.000Z",
     "packageCount": 1,
     "packages": {
       "com.horicraft.texslim": {
@@ -54145,7 +54275,7 @@
     "id": "dev.jetees.vpm-listing",
     "author": "JeTeeS",
     "hash": "c43d1d46596697e66705b99d7740a062daf269bacdf077d0810963cb05d466da",
-    "last_updated": "2024-05-22T15:17:52.000Z",
+    "last_updated": "2024-05-22T15:17:51.000Z",
     "packageCount": 1,
     "packages": {
       "dev.jetees.memoryoptimizer": {
@@ -62978,7 +63108,7 @@
     "id": "com.kikurage1989.utilsscript",
     "author": "kikurage1989_",
     "hash": "a479bbbb44186c8db52473fa68813010d0cde6afd082f97f0ee93a79ee10ca50",
-    "last_updated": "2026-07-30T11:03:57.000Z",
+    "last_updated": "2026-07-30T11:03:58.000Z",
     "packageCount": 2,
     "packages": {
       "com.kikurage1989.utilsscript": {
@@ -63427,7 +63557,7 @@
     "id": "dev.kmnk.vpm",
     "author": "kmnk",
     "hash": "9201a91f384f78944fbd021c8d7906cd827b530edb02bd17b9b3b4c354d653f5",
-    "last_updated": "2026-12-09T18:24:43.000Z",
+    "last_updated": "2026-12-10T18:26:47.000Z",
     "packageCount": 2,
     "packages": {
       "dev.kmnk.log-stream": {
@@ -64092,8 +64222,8 @@
     "name": "KOZ39",
     "id": "io.github.koz39.vpm-listing",
     "author": "KOZ39",
-    "hash": "8b46056b1bc78c1b9f6ecfc5e3d28f3f1615c2887ce5faf15effc40bbc0dc5dc",
-    "last_updated": "2026-12-05T15:24:37.000Z",
+    "hash": "a0f43cad08d3f3a85a78570d24e9dc04ae67fcf0fd266ba9dd1e4b9376d8da23",
+    "last_updated": "2026-12-10T21:48:36.000Z",
     "packageCount": 4,
     "packages": {
       "dev.koz39.elbow-fixer": {
@@ -64101,8 +64231,8 @@
         "name": "dev.koz39.elbow-fixer",
         "displayName": "Elbow Fixer",
         "description": "A non-destructive elbow-to-wrist twist correction tool for VRChat avatars.",
-        "latestVersion": "1.1.2",
-        "versionCount": 13,
+        "latestVersion": "1.2.0",
+        "versionCount": 14,
         "keywords": [],
         "unity": "2022.3",
         "author": {
@@ -64111,6 +64241,19 @@
           "url": "https://github.com/KOZ39"
         },
         "versions": {
+          "1.2.0": {
+            "version": "1.2.0",
+            "name": "dev.koz39.elbow-fixer",
+            "displayName": "Elbow Fixer",
+            "description": "A non-destructive elbow-to-wrist twist correction tool for VRChat avatars.",
+            "url": "https://github.com/KOZ39/Elbow-Fixer/releases/download/1.2.0/dev.koz39.elbow-fixer-1.2.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.7.3 <4.0.0",
+              "nadena.dev.ndmf": ">=1.8.0 <2.0.0"
+            }
+          },
           "1.1.2": {
             "version": "1.1.2",
             "name": "dev.koz39.elbow-fixer",
@@ -67932,7 +68075,7 @@
     "id": "net.euan.lazyoptimiser.listing",
     "author": "euan142",
     "hash": "6a0b4ea94d87ae345649306e6fda40f7bd86325206e58e1a4c5943450a9fe4ee",
-    "last_updated": "2025-02-20T10:25:22.000Z",
+    "last_updated": "2025-02-20T10:25:21.000Z",
     "packageCount": 1,
     "packages": {
       "net.euan.lazyoptimiser": {
@@ -68036,8 +68179,8 @@
     "name": "LEMONERU",
     "id": "com.lemoneru.vpm",
     "author": "LEMONERU",
-    "hash": "cd948cb881e5f2deed1f618f1891d7a111090390133759627c4aade1aa64e79d",
-    "last_updated": "2026-12-08T09:40:37.000Z",
+    "hash": "833b4bee20cb9f2ddad0669237437464ee4633f24aa84772f97c453ca2a45bd6",
+    "last_updated": "2026-12-10T13:20:20.000Z",
     "packageCount": 2,
     "packages": {
       "com.lemoneru.avatar-blink-fix": {
@@ -68503,7 +68646,7 @@
         "displayName": "Avatar Blink Fix Presets",
         "description": "Avatar Blink Fix のアバター別 Auto Fix プリセット集。Avatar Blink Fix 本体と一緒に入ります。",
         "latestVersion": "1.0.0",
-        "versionCount": 7,
+        "versionCount": 8,
         "keywords": [],
         "unity": "2022.3",
         "author": {
@@ -68577,6 +68720,16 @@
             "displayName": "Avatar Blink Fix Presets",
             "description": "Avatar Blink Fix のアバター別 Auto Fix プリセット集。Avatar Blink Fix 本体と一緒に入ります。",
             "url": "https://github.com/lemoneru/vpm-repos/releases/download/com.lemoneru.avatar-blink-fix.presets-1.1.3/com.lemoneru.avatar-blink-fix.presets-1.1.3.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {}
+          },
+          "1.1.4": {
+            "version": "1.1.4",
+            "name": "com.lemoneru.avatar-blink-fix.presets",
+            "displayName": "Avatar Blink Fix Presets",
+            "description": "Avatar Blink Fix のアバター別 Auto Fix プリセット集。Avatar Blink Fix 本体と一緒に入ります。",
+            "url": "https://github.com/lemoneru/vpm-repos/releases/download/com.lemoneru.avatar-blink-fix.presets-1.1.4/com.lemoneru.avatar-blink-fix.presets-1.1.4.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {}
@@ -68860,8 +69013,8 @@
     "name": "LGC VRC Packages",
     "id": "com.lgcchina.vrc-packages",
     "author": "LgcChina",
-    "hash": "ed2c6722002f769a4ef13190f41b4865bf75b47d7f56122d9de452118e037f53",
-    "last_updated": "2026-11-26T20:23:32.000Z",
+    "hash": "91753c463f4baece49606faae016e98393211d78f66e805f62cbde3d454b9a5b",
+    "last_updated": "2026-12-10T18:12:28.000Z",
     "packageCount": 15,
     "packages": {
       "com.lgcchina.pickup-quick-setup": {
@@ -69612,8 +69765,8 @@
         "name": "com.lgcchina.ma-fury-localization",
         "displayName": "LGC_VRCMAFury_中文拓展",
         "description": "自动检测 VRChat SDK、Modular Avatar 与 VRCFury 的独立简体中文界面拓展，支持停用还原与重载词典；覆盖世界与人物常用 SDK 组件、人物描述器、登录、上传与设置界面，以及 MA / VRCFury。",
-        "latestVersion": "2.3.7",
-        "versionCount": 3,
+        "latestVersion": "2.3.9",
+        "versionCount": 1,
         "keywords": [
           "modular-avatar",
           "vrcfury",
@@ -69629,36 +69782,12 @@
           "url": "https://github.com/LgcChina"
         },
         "versions": {
-          "2.3.7": {
-            "version": "2.3.7",
+          "2.3.9": {
+            "version": "2.3.9",
             "name": "com.lgcchina.ma-fury-localization",
             "displayName": "LGC_VRCMAFury_中文拓展",
             "description": "自动检测 VRChat SDK、Modular Avatar 与 VRCFury 的独立简体中文界面拓展，支持停用还原与重载词典；覆盖世界与人物常用 SDK 组件、人物描述器、登录、上传与设置界面，以及 MA / VRCFury。",
-            "url": "https://github.com/LgcChina/LGC_MA_Fury_Localization/releases/download/v2.3.7/com.lgcchina.ma-fury-localization-2.3.7.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.base": "*"
-            }
-          },
-          "2.3.6": {
-            "version": "2.3.6",
-            "name": "com.lgcchina.ma-fury-localization",
-            "displayName": "LGC_VRCMAFury_中文拓展",
-            "description": "自动检测 VRChat SDK、Modular Avatar 与 VRCFury 的独立简体中文界面拓展，支持停用还原与重载词典；覆盖常用 SDK 组件、人物描述器、登录、上传与设置界面，以及 MA / VRCFury。",
-            "url": "https://github.com/LgcChina/LGC_MA_Fury_Localization/releases/download/v2.3.6/com.lgcchina.ma-fury-localization-2.3.6.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.base": "*"
-            }
-          },
-          "2.0.0": {
-            "version": "2.0.0",
-            "name": "com.lgcchina.ma-fury-localization",
-            "displayName": "LGC_MAFury_中文拓展",
-            "description": "自动检测 Modular Avatar 与 VRCFury 的独立简体中文界面拓展，分别支持停用还原与重载词典；覆盖 MA 和 VRCFury 组件、动作、菜单与 SPS 面板。",
-            "url": "https://github.com/LgcChina/LGC_MA_Fury_Localization/releases/download/v2.0.0/com.lgcchina.ma-fury-localization-2.0.0.zip",
+            "url": "https://github.com/LgcChina/LGC_MA_Fury_Localization/releases/download/v2.3.9/com.lgcchina.ma-fury-localization-2.3.9.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -69674,8 +69803,8 @@
     "name": "AjisaiFlow",
     "id": "com.ajisaiflow.vpm",
     "author": "AjisaiFlow",
-    "hash": "ec670aabad212ad40f740d51b891c42ec1005766d1713a76ba467f32d63b0885",
-    "last_updated": "2026-12-09T15:02:36.000Z",
+    "hash": "f7959a508f563f8c11160a54c5772135267aba93f57af9a15c86a7f8c8680360",
+    "last_updated": "2026-12-11T13:10:10.000Z",
     "packageCount": 4,
     "packages": {
       "net.ajisaiflow.anti-ripping": {
@@ -69683,8 +69812,8 @@
         "name": "net.ajisaiflow.anti-ripping",
         "displayName": "Anti-Ripping",
         "description": "VRChatアバターのリッピング対策ツール。NDMFでメッシュとテクスチャの暗号化、ダミーBlendShapeの追加、各種難読化を行います。",
-        "latestVersion": "0.58.2",
-        "versionCount": 75,
+        "latestVersion": "0.59.0-beta.5",
+        "versionCount": 79,
         "keywords": [
           "vrchat",
           "anti-ripping",
@@ -69698,6 +69827,48 @@
           "url": "https://github.com/lighfu"
         },
         "versions": {
+          "0.59.0-beta.5": {
+            "version": "0.59.0-beta.5",
+            "name": "net.ajisaiflow.anti-ripping",
+            "displayName": "Anti-Ripping",
+            "description": "VRChatアバターのリッピング対策ツール。NDMFでメッシュとテクスチャの暗号化、ダミーBlendShapeの追加、各種難読化を行います。",
+            "url": "https://github.com/lighfu/vpm/releases/download/anti-ripping-v0.59.0-beta.5/net.ajisaiflow.anti-ripping-0.59.0-beta.5.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.10.6",
+              "nadena.dev.ndmf": ">=1.13.1",
+              "nadena.dev.modular-avatar": ">=1.10.0"
+            }
+          },
+          "0.59.0-beta.4": {
+            "version": "0.59.0-beta.4",
+            "name": "net.ajisaiflow.anti-ripping",
+            "displayName": "Anti-Ripping",
+            "description": "VRChatアバターのリッピング対策ツール。NDMFでメッシュとテクスチャの暗号化、ダミーBlendShapeの追加、各種難読化を行います。",
+            "url": "https://github.com/lighfu/vpm/releases/download/anti-ripping-v0.59.0-beta.4/net.ajisaiflow.anti-ripping-0.59.0-beta.4.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.10.6",
+              "nadena.dev.ndmf": ">=1.13.1",
+              "nadena.dev.modular-avatar": ">=1.10.0"
+            }
+          },
+          "0.59.0-beta.3": {
+            "version": "0.59.0-beta.3",
+            "name": "net.ajisaiflow.anti-ripping",
+            "displayName": "Anti-Ripping",
+            "description": "VRChatアバターのリッピング対策ツール。NDMFでメッシュとテクスチャの暗号化、ダミーBlendShapeの追加、各種難読化を行います。",
+            "url": "https://github.com/lighfu/vpm/releases/download/anti-ripping-v0.59.0-beta.3/net.ajisaiflow.anti-ripping-0.59.0-beta.3.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.10.6",
+              "nadena.dev.ndmf": ">=1.13.1",
+              "nadena.dev.modular-avatar": ">=1.10.0"
+            }
+          },
           "0.58.2": {
             "version": "0.58.2",
             "name": "net.ajisaiflow.anti-ripping",
@@ -69828,6 +69999,20 @@
             "unity": "2022.3",
             "vpmDependencies": {
               "nadena.dev.ndmf": ">=1.4.0",
+              "nadena.dev.modular-avatar": ">=1.10.0"
+            }
+          },
+          "0.59.0-beta.2": {
+            "version": "0.59.0-beta.2",
+            "name": "net.ajisaiflow.anti-ripping",
+            "displayName": "Anti-Ripping",
+            "description": "VRChatアバターのリッピング対策ツール。NDMFでメッシュとテクスチャの暗号化、ダミーBlendShapeの追加、各種難読化を行います。",
+            "url": "https://github.com/lighfu/vpm/releases/download/anti-ripping-v0.59.0-beta.2/net.ajisaiflow.anti-ripping-0.59.0-beta.2.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.10.6",
+              "nadena.dev.ndmf": ">=1.13.1",
               "nadena.dev.modular-avatar": ">=1.10.0"
             }
           },
@@ -71578,7 +71763,7 @@
         "displayName": "UnityAgent",
         "description": "AI-powered Unity Editor agent for VRChat avatar creation. 400+ tools.",
         "latestVersion": "0.5.0",
-        "versionCount": 57,
+        "versionCount": 59,
         "keywords": [
           "unity-agent",
           "ai",
@@ -71840,6 +72025,32 @@
             "unity": "2022.3",
             "vpmDependencies": {
               "com.ajisaiflow.unityagent.sdk": ">=0.2.2"
+            }
+          },
+          "0.18.0-alpha.4": {
+            "version": "0.18.0-alpha.4",
+            "name": "com.ajisaiflow.unityagent",
+            "displayName": "UnityAgent",
+            "description": "AI-powered Unity Editor agent for VRChat avatar creation. 400+ tools.",
+            "url": "https://github.com/lighfu/unity-agent/releases/download/editor-v0.18.0-alpha.4/com.ajisaiflow.unityagent-0.18.0-alpha.4.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.ajisaiflow.unityagent.sdk": ">=0.17.0",
+              "net.ajisaiflow.md3sdk": ">=0.8.6"
+            }
+          },
+          "0.18.0-alpha.3": {
+            "version": "0.18.0-alpha.3",
+            "name": "com.ajisaiflow.unityagent",
+            "displayName": "UnityAgent",
+            "description": "AI-powered Unity Editor agent for VRChat avatar creation. 400+ tools.",
+            "url": "https://github.com/lighfu/unity-agent/releases/download/editor-v0.18.0-alpha.3/com.ajisaiflow.unityagent-0.18.0-alpha.3.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.ajisaiflow.unityagent.sdk": ">=0.17.0",
+              "net.ajisaiflow.md3sdk": ">=0.8.6"
             }
           },
           "0.18.0-alpha.2": {
@@ -72333,7 +72544,7 @@
     "id": "com.lightbulb.vpm",
     "author": "Lightbulb",
     "hash": "f808f1c2678a53d268508fb730a7ef1bc44e728a79a622ae5f7f25297897fb57",
-    "last_updated": "2026-12-10T05:44:02.000Z",
+    "last_updated": "2026-12-11T12:02:53.000Z",
     "packageCount": 1,
     "packages": {
       "com.lightbulb.world-tools": {
@@ -76089,7 +76300,7 @@
     "id": "com.mattshark.openflight.repo",
     "author": "Mattshark89, Happyrobot33",
     "hash": "2659e37b23cc128e891c29a39e5bccda5a60665b585cf2406941eca4e5123520",
-    "last_updated": "2026-12-02T02:27:39.000Z",
+    "last_updated": "2026-12-02T02:27:43.000Z",
     "packageCount": 1,
     "packages": {
       "com.mattshark.openflight": {
@@ -80822,7 +81033,7 @@
     "id": "com.natane.toonshader.listing",
     "author": "Natane",
     "hash": "52f1f351d656da2afce5596eb6e8ac183fba63a3c7d3b46842bfd3dd2cc87abb",
-    "last_updated": "2026-11-12T14:27:08.000Z",
+    "last_updated": "2026-11-12T14:27:09.000Z",
     "packageCount": 1,
     "packages": {
       "com.natane.toonshader": {
@@ -81321,7 +81532,7 @@
     "id": "com.nekoare.vpm.bundled",
     "author": "nekoare",
     "hash": "895440e0e852775a2511c0bf8fca4638fcc337bc3ebb4b253c0225d42eed2c03",
-    "last_updated": "2026-12-10T12:26:25.000Z",
+    "last_updated": "2026-12-11T09:51:09.000Z",
     "packageCount": 2,
     "packages": {
       "com.nekoare.chimera-hair-master": {
@@ -82439,7 +82650,7 @@
     "id": "com.nickel-jp.repos.avatar-recovery",
     "author": "Nickel-JP",
     "hash": "b09b4dba0a465549840230d9f14a1bc98ab3ae65d4c4da77622f4908aa29d3ea",
-    "last_updated": "2026-12-10T09:37:57.000Z",
+    "last_updated": "2026-12-10T09:30:54.000Z",
     "packageCount": 1,
     "packages": {
       "com.nickel-jp.avatar-recovery": {
@@ -82931,7 +83142,7 @@
     "id": "com.njsgdd10086.vpm-repo",
     "author": "ATRI_NAIXU",
     "hash": "8eb7ef3d40daad7419a0265faf691b20f3070224ef1502e661bf9162c3b2c517",
-    "last_updated": "2026-12-10T11:20:01.000Z",
+    "last_updated": "2026-12-11T04:35:52.000Z",
     "packageCount": 3,
     "packages": {
       "com.atrinaxu.nontoon.lightlimit": {
@@ -84299,7 +84510,7 @@
     "id": "com.nyaohtech.vpm",
     "author": "nyaohtech",
     "hash": "481b2b3f5a6a6e48a90b46dfe7cd6eded8890066fc774b9fab376d66ee4843b0",
-    "last_updated": "2026-12-08T14:27:28.000Z",
+    "last_updated": "2026-12-10T18:13:03.000Z",
     "packageCount": 5,
     "packages": {
       "com.nyaohtech.avatorperformancechecker": {
@@ -87617,7 +87828,7 @@
     "id": "dev.omelette_ak.vpm",
     "author": "omeletteak",
     "hash": "87cd6506aa825e26b64761abbbe030e0e11ea7ac963a055d927af38e95a30b11",
-    "last_updated": "2026-06-23T11:45:38.000Z",
+    "last_updated": "2026-06-23T11:45:39.000Z",
     "packageCount": 1,
     "packages": {
       "dev.omelette_ak.vrcloth-declipper": {
@@ -89842,8 +90053,8 @@
     "name": "Osaki Shoukai",
     "id": "com.osakishokai.vpm",
     "author": "Osaki Shoukai",
-    "hash": "1534b0494a2efb757071b8477781e092a2a25c0acc9aec56798273a8cf16d560",
-    "last_updated": "2026-12-10T08:38:37.000Z",
+    "hash": "b6f7ccf62da6ee689ca6cce37e4c2c58f1bb32d192fe914058880ffe30c02cf5",
+    "last_updated": "2026-12-11T06:50:34.000Z",
     "packageCount": 23,
     "packages": {
       "com.osakishokai.vpm.lightplayer": {
@@ -90036,7 +90247,7 @@
         "displayName": "Osaki Build",
         "description": "ビルド時の場面の処理(エディタ拡張)",
         "latestVersion": "1.0.0",
-        "versionCount": 1,
+        "versionCount": 4,
         "keywords": [],
         "unity": "2022.3",
         "author": {
@@ -90050,6 +90261,42 @@
             "displayName": "Osaki Build",
             "description": "ビルド時の場面の処理(エディタ拡張)",
             "url": "https://github.com/osakishoukai/vpm/releases/download/build-1.0.0/com.osakishokai.vpm.build-1.0.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": ">=3.10.6"
+            }
+          },
+          "1.0.1": {
+            "version": "1.0.1",
+            "name": "com.osakishokai.vpm.build",
+            "displayName": "Osaki Build",
+            "description": "ビルド時の場面の処理(エディタ拡張)",
+            "url": "https://github.com/osakishoukai/vpm/releases/download/build-1.0.1/com.osakishokai.vpm.build-1.0.1.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": ">=3.10.6"
+            }
+          },
+          "1.0.2": {
+            "version": "1.0.2",
+            "name": "com.osakishokai.vpm.build",
+            "displayName": "Osaki Build",
+            "description": "ビルド時の場面の処理(エディタ拡張)",
+            "url": "https://github.com/osakishoukai/vpm/releases/download/build-1.0.2/com.osakishokai.vpm.build-1.0.2.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": ">=3.10.6"
+            }
+          },
+          "1.1.0": {
+            "version": "1.1.0",
+            "name": "com.osakishokai.vpm.build",
+            "displayName": "Osaki Build",
+            "description": "ビルド時の場面の処理(エディタ拡張)と、意図の印 OsakiIntent(ビルドで消える)",
+            "url": "https://github.com/osakishoukai/vpm/releases/download/build-1.1.0/com.osakishokai.vpm.build-1.1.0.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -90357,7 +90604,7 @@
         "displayName": "Osaki ShadowPickup",
         "description": "影付きの持てる物(U#・エディタ拡張)",
         "latestVersion": "1.0.0",
-        "versionCount": 7,
+        "versionCount": 8,
         "keywords": [],
         "unity": "2022.3",
         "author": {
@@ -90449,6 +90696,19 @@
             "displayName": "Osaki ShadowPickup",
             "description": "影付きの持てる物(U#・エディタ拡張)",
             "url": "https://github.com/osakishoukai/vpm/releases/download/shadowpickup-1.1.6/com.osakishokai.vpm.shadowpickup-1.1.6.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": ">=3.10.6",
+              "com.osakishokai.vpm.build": "^1.0.0"
+            }
+          },
+          "1.1.8": {
+            "version": "1.1.8",
+            "name": "com.osakishokai.vpm.shadowpickup",
+            "displayName": "Osaki ShadowPickup",
+            "description": "影付きの持てる物(U#・エディタ拡張)",
+            "url": "https://github.com/osakishoukai/vpm/releases/download/shadowpickup-1.1.8/com.osakishokai.vpm.shadowpickup-1.1.8.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -90622,7 +90882,7 @@
         "displayName": "Osaki Clock",
         "description": "時計の針を今の時刻に合わせる(U#)",
         "latestVersion": "1.0.0",
-        "versionCount": 1,
+        "versionCount": 2,
         "keywords": [],
         "unity": "2022.3",
         "author": {
@@ -90636,6 +90896,18 @@
             "displayName": "Osaki Clock",
             "description": "時計の針を今の時刻に合わせる(U#)",
             "url": "https://github.com/osakishoukai/vpm/releases/download/clock-1.0.0/com.osakishokai.vpm.clock-1.0.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": ">=3.10.6"
+            }
+          },
+          "1.1.0": {
+            "version": "1.1.0",
+            "name": "com.osakishokai.vpm.clock",
+            "displayName": "Osaki Clock",
+            "description": "時計の針を今の時刻に合わせる(U#・シェーダー)",
+            "url": "https://github.com/osakishoukai/vpm/releases/download/clock-1.1.0/com.osakishokai.vpm.clock-1.1.0.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -90730,7 +91002,7 @@
         "displayName": "DrinkBase",
         "description": "飲み物の土台(U#・シェーダー・エディタ拡張)",
         "latestVersion": "1.0.0",
-        "versionCount": 16,
+        "versionCount": 17,
         "keywords": [],
         "unity": "2022.3",
         "author": {
@@ -90929,6 +91201,18 @@
             "vpmDependencies": {
               "com.vrchat.worlds": ">=3.10.6"
             }
+          },
+          "1.0.16": {
+            "version": "1.0.16",
+            "name": "com.osakishokai.vpm.drinkbase",
+            "displayName": "DrinkBase",
+            "description": "飲み物の土台(U#・シェーダー・エディタ拡張)",
+            "url": "https://github.com/osakishoukai/vpm/releases/download/drinkbase-1.0.16/com.osakishokai.vpm.drinkbase-1.0.16.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": ">=3.10.6"
+            }
           }
         }
       },
@@ -90938,7 +91222,7 @@
         "displayName": "Osaki Stick",
         "description": "放した物がお盆・皿・机にくっつく(U#)",
         "latestVersion": "1.0.0",
-        "versionCount": 7,
+        "versionCount": 9,
         "keywords": [],
         "unity": "2022.3",
         "author": {
@@ -91030,6 +91314,32 @@
             "displayName": "Osaki Stick",
             "description": "放した物がお盆・皿・机にくっつく(U#)",
             "url": "https://github.com/osakishoukai/vpm/releases/download/stick-1.2.3/com.osakishokai.vpm.stick-1.2.3.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": ">=3.10.6",
+              "com.osakishokai.vpm.build": "^1.0.0"
+            }
+          },
+          "1.2.4": {
+            "version": "1.2.4",
+            "name": "com.osakishokai.vpm.stick",
+            "displayName": "Osaki Stick",
+            "description": "放した物がお盆・皿・机にくっつく(U#)",
+            "url": "https://github.com/osakishoukai/vpm/releases/download/stick-1.2.4/com.osakishokai.vpm.stick-1.2.4.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": ">=3.10.6",
+              "com.osakishokai.vpm.build": "^1.0.0"
+            }
+          },
+          "1.2.5": {
+            "version": "1.2.5",
+            "name": "com.osakishokai.vpm.stick",
+            "displayName": "Osaki Stick",
+            "description": "放した物がお盆・皿・机にくっつく(U#)",
+            "url": "https://github.com/osakishoukai/vpm/releases/download/stick-1.2.5/com.osakishokai.vpm.stick-1.2.5.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -92740,8 +93050,8 @@
     "name": "pandanakami Listing",
     "id": "com.pandanakami.listing",
     "author": "pandanakami",
-    "hash": "442343232d0fad01a26bdc20d3864448c16916dc926933d9ce01212e2f2f541d",
-    "last_updated": "2026-12-07T15:14:47.000Z",
+    "hash": "8198f21990b3cfeeace5ac3fdaade44096d1ac9a8896893acbbd6e446ec51ec2",
+    "last_updated": "2026-12-10T13:22:19.000Z",
     "packageCount": 1,
     "packages": {
       "com.pandanakami.udonsharpplus": {
@@ -92749,8 +93059,8 @@
         "name": "com.pandanakami.udonsharpplus",
         "displayName": "UdonSharp Plus",
         "description": "Editor-only extension that lets UdonSharp compile more of C#: interfaces, plain classes, generics, List / Dictionary, lambdas, LINQ (including GroupBy), delegates, local functions, anonymous types, tuples, operator overloading, coroutines, UniTask async/await (including waiting for GPU readback, image and string loading, VRCTween and serialization), and switch patterns and expressions. Applied with Harmony patches; depends on UdonSharp internals of VRChat Worlds SDK 3.10.x.",
-        "latestVersion": "0.1.9",
-        "versionCount": 10,
+        "latestVersion": "0.1.10",
+        "versionCount": 11,
         "keywords": [],
         "unity": "2022.3",
         "author": {
@@ -92758,6 +93068,18 @@
           "url": "https://github.com/pandanakami"
         },
         "versions": {
+          "0.1.10": {
+            "version": "0.1.10",
+            "name": "com.pandanakami.udonsharpplus",
+            "displayName": "UdonSharp Plus",
+            "description": "Editor-only extension that lets UdonSharp compile more of C#: interfaces, plain classes, generics, List / Dictionary, lambdas, LINQ (including GroupBy), delegates, local functions, anonymous types, tuples, operator overloading, coroutines, UniTask async/await (including waiting for GPU readback, image and string loading, VRCTween and serialization), and switch patterns and expressions. Applied with Harmony patches; depends on UdonSharp internals of VRChat Worlds SDK 3.10.x.",
+            "url": "https://github.com/pandanakami/UdonSharpPlus/releases/download/0.1.10/com.pandanakami.udonsharpplus-0.1.10.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": "~3.10.6"
+            }
+          },
           "0.1.9": {
             "version": "0.1.9",
             "name": "com.pandanakami.udonsharpplus",
@@ -100802,8 +101124,8 @@
     "name": "ShapeChange Shader (RadianN_kswg)",
     "id": "net.numbertales-radiann.shapechange.listing",
     "author": "RadianN_kswg",
-    "hash": "c9ea46093b937e6e1364f70a14f7589306a41d952f916713dfa81fd6330c73e2",
-    "last_updated": "2026-12-10T06:05:14.000Z",
+    "hash": "c9f898861cf53fbe1162f273f9c87b53608514959f05d29dabe7d2b2504c6a9e",
+    "last_updated": "2026-12-11T07:01:59.000Z",
     "packageCount": 1,
     "packages": {
       "net.numbertales-radiann.shapechange": {
@@ -100811,8 +101133,8 @@
         "name": "net.numbertales-radiann.shapechange",
         "displayName": "ShapeChange Shader",
         "description": "アバターを箱・球・円柱・平面など 16 種類の形へ変形する、PC 版 VRChat 向けのシェーダーとセットアップツール。Built-in Render Pipeline 用。Standard の Opaque と lilToon の素材に対応。\n\nA shader and setup tool that deforms a humanoid avatar into 16 shapes (box, sphere, cylinder, flat and more) for VRChat on PC. Built-in Render Pipeline. Supports Standard Opaque and lilToon materials.",
-        "latestVersion": "1.3.3",
-        "versionCount": 9,
+        "latestVersion": "1.4.0",
+        "versionCount": 10,
         "keywords": [
           "vrchat",
           "avatar",
@@ -100826,6 +101148,16 @@
           "url": "https://database.numbertales-radiann.net/"
         },
         "versions": {
+          "1.4.0": {
+            "version": "1.4.0",
+            "name": "net.numbertales-radiann.shapechange",
+            "displayName": "ShapeChange Shader",
+            "description": "アバターを箱・球・円柱・平面など 16 種類の形へ変形する、PC 版 VRChat 向けのシェーダーとセットアップツール。Built-in Render Pipeline 用。Standard の Opaque と lilToon の素材に対応。\n\nA shader and setup tool that deforms a humanoid avatar into 16 shapes (box, sphere, cylinder, flat and more) for VRChat on PC. Built-in Render Pipeline. Supports Standard Opaque and lilToon materials.",
+            "url": "https://github.com/radiann-kswg/VRCShader_ShapeChange/releases/download/1.4.0/net.numbertales-radiann.shapechange-1.4.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {}
+          },
           "1.3.3": {
             "version": "1.3.3",
             "name": "net.numbertales-radiann.shapechange",
@@ -104163,6 +104495,97 @@
             "vpmDependencies": {
               "com.vrchat.base": ">=3.4.0"
             }
+          }
+        }
+      }
+    }
+  },
+  {
+    "url": "https://raw.githubusercontent.com/honomin3/Packages/main/index.json",
+    "name": "honomin3's Packages",
+    "id": "dev.honomin3.packages",
+    "author": "honomin3",
+    "hash": "27e5a85ce3050e792543fbe0313ca4521b23b5c9eb2bb5eb01a19e9e1fa659d6",
+    "last_updated": "2026-12-11T13:34:50.421Z",
+    "packageCount": 2,
+    "packages": {
+      "dev.honomin.armature-scale-sync": {
+        "id": "dev.honomin.armature-scale-sync",
+        "name": "dev.honomin.armature-scale-sync",
+        "displayName": "Armature Scale Sync",
+        "description": "Declarative hierarchical bone scale and source-preserving difference sync using Modular Avatar and NDMF public APIs.",
+        "latestVersion": "1.0.0",
+        "versionCount": 3,
+        "keywords": [],
+        "unity": "2022.3",
+        "author": {
+          "name": "honomin3",
+          "email": "honomin3@gmail.com"
+        },
+        "versions": {
+          "1.0.0": {
+            "version": "1.0.0",
+            "name": "dev.honomin.armature-scale-sync",
+            "displayName": "Armature Scale Sync",
+            "description": "Declarative hierarchical bone scale and source-preserving difference sync using Modular Avatar and NDMF public APIs.",
+            "url": "https://github.com/honomin3/armature-scale-sync/releases/download/armature-scale-sync-v1.0.0/dev.honomin.armature-scale-sync-1.0.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.modular-avatar": ">=1.19.1 <1.20.0-0",
+              "nadena.dev.ndmf": ">=1.15.1 <1.16.0-0"
+            }
+          },
+          "1.0.1": {
+            "version": "1.0.1",
+            "name": "dev.honomin.armature-scale-sync",
+            "displayName": "Armature Scale Sync",
+            "description": "Declarative hierarchical bone scale and source-preserving difference sync using Modular Avatar and NDMF public APIs.",
+            "url": "https://github.com/honomin3/armature-scale-sync/releases/download/armature-scale-sync-v1.0.1/dev.honomin.armature-scale-sync-1.0.1.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.modular-avatar": ">=1.19.1 <1.20.0-0",
+              "nadena.dev.ndmf": ">=1.15.1 <1.16.0-0"
+            }
+          },
+          "1.0.2": {
+            "version": "1.0.2",
+            "name": "dev.honomin.armature-scale-sync",
+            "displayName": "Armature Scale Sync",
+            "description": "Declarative hierarchical bone scale and source-preserving difference sync using Modular Avatar and NDMF public APIs.",
+            "url": "https://github.com/honomin3/armature-scale-sync/releases/download/armature-scale-sync-v1.0.2/dev.honomin.armature-scale-sync-1.0.2.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.modular-avatar": ">=1.19.1",
+              "nadena.dev.ndmf": ">=1.15.1"
+            }
+          }
+        }
+      },
+      "dev.honomin.prefab-variant-parent-replacer": {
+        "id": "dev.honomin.prefab-variant-parent-replacer",
+        "name": "dev.honomin.prefab-variant-parent-replacer",
+        "displayName": "Prefab Variant Parent Replacer",
+        "description": "Unity editor tool for replacing Prefab Variant parents with FileID mapping and external reference repair.",
+        "latestVersion": "1.0.0",
+        "versionCount": 1,
+        "keywords": [],
+        "unity": "2022.3",
+        "author": {
+          "name": "honomin3"
+        },
+        "versions": {
+          "1.0.0": {
+            "version": "1.0.0",
+            "name": "dev.honomin.prefab-variant-parent-replacer",
+            "displayName": "Prefab Variant Parent Replacer",
+            "description": "Unity editor tool for replacing Prefab Variant parents with FileID mapping and external reference repair.",
+            "url": "https://github.com/honomin3/PrefabVariantParentReplacer/releases/download/prefab-variant-parent-replacer-v1.0.0/dev.honomin.prefab-variant-parent-replacer-1.0.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {}
           }
         }
       }
@@ -108152,7 +108575,7 @@
     "id": "com.buddyworks.vpm",
     "author": "BUDDYWORKS",
     "hash": "6d017f7461396364cb0db0ffef1d0dbbeb7df171231798af1de112aa57e3ffa6",
-    "last_updated": "2026-12-08T14:44:02.000Z",
+    "last_updated": "2026-12-08T14:44:03.000Z",
     "packageCount": 9,
     "packages": {
       "wtf.buddyworks.framework": {
@@ -114398,7 +114821,7 @@
     "id": "com.mizore-nekoyanagi.vpm-packages",
     "author": "Mizore Nekoyanagi",
     "hash": "df5c206bda4082fc4825f6e0002aea2319d15d80cf9dc71813ef06fb4db812e7",
-    "last_updated": "2026-02-19T08:55:54.000Z",
+    "last_updated": "2026-02-19T08:55:53.000Z",
     "packageCount": 4,
     "packages": {
       "com.mizore-nekoyanagi.utils.apply-prefab-window": {
@@ -114639,7 +115062,7 @@
     "id": "com.neigerium.vpm-repos",
     "author": "Snow1226",
     "hash": "a3fb4d29b40c5596ebb6f0397fcd993aecf6d07a94bea1f8190d27b71410ee00",
-    "last_updated": "2026-12-03T16:19:39.000Z",
+    "last_updated": "2026-12-03T16:19:38.000Z",
     "packageCount": 2,
     "packages": {
       "neigerium.physicsconverter": {
@@ -116839,7 +117262,7 @@
     "id": "com.suzufactory.vpm",
     "author": "suzufactory",
     "hash": "9178493c38cc222f2092a922a12cfae865520e7fa565c4f95ff5d256f8f3d1c1",
-    "last_updated": "2026-12-07T10:12:46.000Z",
+    "last_updated": "2026-12-07T10:12:45.000Z",
     "packageCount": 2,
     "packages": {
       "com.suzufactory.hikari": {
@@ -127501,7 +127924,7 @@
     "id": "jp.toh.package-listing",
     "author": "toh",
     "hash": "cc3967c59f319ff5c3910acb82ddac984aa9ad35b5aaec5e395d6ab2cf0dfd4f",
-    "last_updated": "2025-04-28T14:28:14.000Z",
+    "last_updated": "2025-04-28T14:28:15.000Z",
     "packageCount": 1,
     "packages": {
       "jp.toh.easy-object-switch": {
@@ -129815,7 +130238,7 @@
     "id": "io.github.tumayouzyo.tools",
     "author": "tumayouzyo",
     "hash": "30c3d971761241c4e6f1c5a55b9b6fdb25537668ed0e4871b043c8a9def43f64",
-    "last_updated": "2026-12-10T05:58:11.000Z",
+    "last_updated": "2026-12-11T12:04:09.000Z",
     "packageCount": 3,
     "packages": {
       "io.github.tumayouzyo.fx-facial-assistant": {
@@ -130010,8 +130433,8 @@
     "name": "Udonite",
     "id": "com.udonite.listing",
     "author": "Udonite",
-    "hash": "95b1d738db851f75c25b6a8ea1d7c97a1989e3a9bf9f2a48714c2d9afc59cab4",
-    "last_updated": "2026-12-09T13:07:34.000Z",
+    "hash": "0e358851567112f1b4bd137d6c744a1a602805bfdb8a0ec1aaba15b3a2b422d6",
+    "last_updated": "2026-12-10T13:52:51.000Z",
     "packageCount": 1,
     "packages": {
       "com.udonite.compiler": {
@@ -130019,8 +130442,8 @@
         "name": "com.udonite.compiler",
         "displayName": "Udonite",
         "description": "Ordinary Unity C# for VRChat worlds. Compiles your MonoBehaviours to Udon.",
-        "latestVersion": "2.26.0",
-        "versionCount": 25,
+        "latestVersion": "2.27.1",
+        "versionCount": 27,
         "keywords": [],
         "unity": "2022.3",
         "author": {
@@ -130028,6 +130451,30 @@
           "url": "https://udonite.com"
         },
         "versions": {
+          "2.27.1": {
+            "version": "2.27.1",
+            "name": "com.udonite.compiler",
+            "displayName": "Udonite",
+            "description": "Ordinary Unity C# for VRChat worlds. Compiles your MonoBehaviours to Udon.",
+            "url": "https://udonite.com/vpm/public/zip/860608195/com.udonite.compiler-2.27.1.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": "^3.10.x"
+            }
+          },
+          "2.27.0": {
+            "version": "2.27.0",
+            "name": "com.udonite.compiler",
+            "displayName": "Udonite",
+            "description": "Ordinary Unity C# for VRChat worlds. Compiles your MonoBehaviours to Udon.",
+            "url": "https://udonite.com/vpm/public/zip/855665911/com.udonite.compiler-2.27.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": "^3.10.x"
+            }
+          },
           "2.26.0": {
             "version": "2.26.0",
             "name": "com.udonite.compiler",
@@ -131527,8 +131974,8 @@
     "name": "Pawlygon VCC",
     "id": "net.pawlygon.vcc-packages",
     "author": "Pawlygon",
-    "hash": "0084e5faac62729fc5ec08cd97c35403aae1ef0a8fdf9a7acc4a7469029a8174",
-    "last_updated": "2026-11-27T18:07:51.000Z",
+    "hash": "0ace48cc8c859a60feb3df505e1fd2ffda3f6520c69389210a7757c0d62aabee",
+    "last_updated": "2026-12-11T03:35:27.000Z",
     "packageCount": 2,
     "packages": {
       "net.pawlygon.vrc-facetracking": {
@@ -131537,7 +131984,7 @@
         "displayName": "Pawlygon - VRC Facetracking",
         "description": "Template to be used on models with Unified Expressions Face Tracking",
         "latestVersion": "1.0.0",
-        "versionCount": 50,
+        "versionCount": 52,
         "keywords": [
           "vrchat",
           "facetracking",
@@ -132083,6 +132530,30 @@
             "vpmDependencies": {
               "com.vrchat.avatars": ">=3.10.6"
             }
+          },
+          "2.4.0": {
+            "version": "2.4.0",
+            "name": "net.pawlygon.vrc-facetracking",
+            "displayName": "Pawlygon - VRC Facetracking",
+            "description": "Non-destructive VRChat native face tracking for avatars with Unified Expressions blendshapes.",
+            "url": "https://github.com/PawlygonStudio/VRC-Facetracking/releases/download/2.4.0/net.pawlygon.vrc-facetracking-2.4.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.10.6"
+            }
+          },
+          "2.4.1": {
+            "version": "2.4.1",
+            "name": "net.pawlygon.vrc-facetracking",
+            "displayName": "Pawlygon - VRC Facetracking",
+            "description": "Non-destructive VRChat native face tracking for avatars with Unified Expressions blendshapes.",
+            "url": "https://github.com/PawlygonStudio/VRC-Facetracking/releases/download/2.4.1/net.pawlygon.vrc-facetracking-2.4.1.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.10.6"
+            }
           }
         }
       },
@@ -132287,8 +132758,8 @@
     "name": "VRCFury Repo",
     "id": "com.vrcfury.vcc",
     "author": "VRCFury Developers",
-    "hash": "26d7b8846334b341336a4319201183dd117f896709b18910cbf0ea455b6f1cd8",
-    "last_updated": "2026-12-10T12:51:04.000Z",
+    "hash": "0e69ecce4884c11f1f596460b0f4f17953b1c76f18ac3c677b5cbe6e8f9cfb7e",
+    "last_updated": "2026-12-11T13:34:02.000Z",
     "packageCount": 1,
     "packages": {
       "com.vrcfury.vrcfury": {
@@ -148415,7 +148886,7 @@
     "id": "io.mekabu.vpm-repository",
     "author": "contact@mekabu.io",
     "hash": "afb531d339483772668bf9b0fbe2f91415a0d37733b4adad67544741ae03cb2e",
-    "last_updated": "2026-12-10T12:40:07.000Z",
+    "last_updated": "2026-12-11T13:20:52.000Z",
     "packageCount": 2,
     "packages": {
       "com.mekabu.blendshape-animation-creator": {
@@ -160635,7 +161106,7 @@
     "id": "com.foulfoxhacks.vpm",
     "author": "FoulFoxHacks (Sammy The Femboy Puppy)",
     "hash": "0cb9f83febe1db5cb2df18254da1efa97994e3dc84fd2b6f1f95e3d83ebb81a7",
-    "last_updated": "2026-12-10T03:21:40.000Z",
+    "last_updated": "2026-12-10T23:09:43.000Z",
     "packageCount": 4,
     "packages": {
       "com.foulfoxhacks.betteryts": {
@@ -162464,7 +162935,7 @@
     "name": "Hackebein's VPM Listing",
     "id": "dev.vpmm.public.hackebein",
     "author": "Hackebein",
-    "hash": "db7028aa73d8ac54442b9d0ba88f9a260610b9d601b8a88ef5712c4443e2760e",
+    "hash": "ef2cf44777beb87b7702322322093e984513dd217db09e5d3f0b315b89009a02",
     "last_updated": "2026-12-06T02:31:15.000Z",
     "packageCount": 11,
     "packages": {
@@ -163949,7 +164420,7 @@
             "name": "nadena.dev.ndmf",
             "displayName": "Non-Destructive Modular Framework",
             "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
-            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.15.1/nadena.dev.ndmf-1.15.1.zip",
+            "url": "https://packages.vpm.nadena.dev/repositories/nadena.dev/packages/nadena.dev.ndmf/1.15.1/09a7c0a7bb2d1a938ce1a66d9ac0813c0c89d1f00aec46b10265bdea7f21a905.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -163963,7 +164434,7 @@
             "name": "nadena.dev.ndmf",
             "displayName": "Non-Destructive Modular Framework",
             "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
-            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.15.0/nadena.dev.ndmf-1.15.0.zip",
+            "url": "https://packages.vpm.nadena.dev/repositories/nadena.dev/packages/nadena.dev.ndmf/1.15.0/01b91eb0411cac76d1f882256322527a37ca1073ea2f937f1f4466184a975baf.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -163977,7 +164448,7 @@
             "name": "nadena.dev.ndmf",
             "displayName": "Non-Destructive Modular Framework",
             "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
-            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.15.0-beta.5/nadena.dev.ndmf-1.15.0-beta.5.zip",
+            "url": "https://packages.vpm.nadena.dev/repositories/nadena.dev/packages/nadena.dev.ndmf/1.15.0-beta.5/6b9413fc105d2ff583c15ec3f16f789ecd545065ce0daf6c28fc4d46990c4b23.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -163991,7 +164462,7 @@
             "name": "nadena.dev.ndmf",
             "displayName": "Non-Destructive Modular Framework",
             "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
-            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.15.0-beta.4/nadena.dev.ndmf-1.15.0-beta.4.zip",
+            "url": "https://packages.vpm.nadena.dev/repositories/nadena.dev/packages/nadena.dev.ndmf/1.15.0-beta.4/fd831be9d16f0efa52106588a7c98c64a204bda2be0ba0c3c5ea7bed0e6f22c4.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -164005,7 +164476,7 @@
             "name": "nadena.dev.ndmf",
             "displayName": "Non-Destructive Modular Framework",
             "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
-            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.15.0-beta.3/nadena.dev.ndmf-1.15.0-beta.3.zip",
+            "url": "https://packages.vpm.nadena.dev/repositories/nadena.dev/packages/nadena.dev.ndmf/1.15.0-beta.3/b932c1bc77db4c986077143fb6ebb2bc68e46653cb2fc046072b1b380b04535f.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -164019,7 +164490,7 @@
             "name": "nadena.dev.ndmf",
             "displayName": "Non-Destructive Modular Framework",
             "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
-            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.15.0-beta.2/nadena.dev.ndmf-1.15.0-beta.2.zip",
+            "url": "https://packages.vpm.nadena.dev/repositories/nadena.dev/packages/nadena.dev.ndmf/1.15.0-beta.2/67a76abcf06d6be6c8675282a4edccd1b902f1356fc2c94ab3c0b62186690375.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -164033,7 +164504,7 @@
             "name": "nadena.dev.ndmf",
             "displayName": "Non-Destructive Modular Framework",
             "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
-            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.15.0-beta.1/nadena.dev.ndmf-1.15.0-beta.1.zip",
+            "url": "https://packages.vpm.nadena.dev/repositories/nadena.dev/packages/nadena.dev.ndmf/1.15.0-beta.1/038f8c78e487affc243957931f273cf3455acfcc3ce23e8c782138b15db229ef.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -164047,7 +164518,7 @@
             "name": "nadena.dev.ndmf",
             "displayName": "Non-Destructive Modular Framework",
             "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
-            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.15.0-beta.0/nadena.dev.ndmf-1.15.0-beta.0.zip",
+            "url": "https://packages.vpm.nadena.dev/repositories/nadena.dev/packages/nadena.dev.ndmf/1.15.0-beta.0/adcbd39006973e9b636cbbd6271fc284eb0736816e2c06df3adcfd0f512b5bab.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -164061,7 +164532,7 @@
             "name": "nadena.dev.ndmf",
             "displayName": "Non-Destructive Modular Framework",
             "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
-            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.14.8/nadena.dev.ndmf-1.14.8.zip",
+            "url": "https://vpm.vrczh.org/files/download/nadena.dev.ndmf@1.14.8@nadena.zip?fileId=packages%2Fe1103ea150b9f1d49d415d632ed4da4e46cd8121a1f1f7ea917b155193a1ab83%2Fnadena.dev.ndmf@1.14.8@nadena.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -164075,7 +164546,7 @@
             "name": "nadena.dev.ndmf",
             "displayName": "Non-Destructive Modular Framework",
             "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
-            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.14.7/nadena.dev.ndmf-1.14.7.zip",
+            "url": "https://packages.vpm.nadena.dev/repositories/nadena.dev/packages/nadena.dev.ndmf/1.14.7/82564a9b559239db5be9e351b40357ba8feb6373d3fc4e30dabe3ff76aa06054.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -164089,7 +164560,7 @@
             "name": "nadena.dev.ndmf",
             "displayName": "Non-Destructive Modular Framework",
             "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
-            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.14.6/nadena.dev.ndmf-1.14.6.zip",
+            "url": "https://packages.vpm.nadena.dev/repositories/nadena.dev/packages/nadena.dev.ndmf/1.14.6/9eb5734b50a838aaa6b246526e3f86bc0f881a32e4cbe294d6ff5d1000368e37.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -164103,7 +164574,7 @@
             "name": "nadena.dev.ndmf",
             "displayName": "Non-Destructive Modular Framework",
             "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
-            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.14.4/nadena.dev.ndmf-1.14.4.zip",
+            "url": "https://vpm.vrczh.org/files/download/nadena.dev.ndmf@1.14.4@nadena.zip?fileId=packages%2F2b2ad36097b140e840e5171cacb08937f5848e90d1e09f4c3e1bb164c205a9e5%2Fnadena.dev.ndmf@1.14.4@nadena.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -164503,7 +164974,7 @@
             "name": "nadena.dev.ndmf",
             "displayName": "Non-Destructive Modular Framework",
             "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
-            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.8.0-beta.4/nadena.dev.ndmf-1.8.0-beta.4.zip?",
+            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.8.0-beta.4/nadena.dev.ndmf-1.8.0-beta.4.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {}
@@ -164523,7 +164994,7 @@
             "name": "nadena.dev.ndmf",
             "displayName": "Non-Destructive Modular Framework",
             "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
-            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.8.0-beta.2/nadena.dev.ndmf-1.8.0-beta.2.zip?",
+            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.8.0-beta.2/nadena.dev.ndmf-1.8.0-beta.2.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {}
@@ -164533,7 +165004,7 @@
             "name": "nadena.dev.ndmf",
             "displayName": "Non-Destructive Modular Framework",
             "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
-            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.8.0-beta.1/nadena.dev.ndmf-1.8.0-beta.1.zip?",
+            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.8.0-beta.1/nadena.dev.ndmf-1.8.0-beta.1.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {}
@@ -165732,7 +166203,7 @@
     "id": "jp.hinasense.vpm",
     "author": "HinanoAira",
     "hash": "6101414a61af4480361097ebeaa841db500396ff4f3b1c47e3db8a078521a2fc",
-    "last_updated": "2026-12-10T12:00:01.000Z",
+    "last_updated": "2026-12-11T13:00:01.000Z",
     "packageCount": 2,
     "packages": {
       "jp.hinasense.liltoon.freak": {
@@ -172731,7 +173202,7 @@
     "id": "dev.ladyluh.vpm",
     "author": "luna-gelmini",
     "hash": "23a2379eb7594031a03aa610524cdcb81d77695b905012b6fe893c6be0fdb941",
-    "last_updated": "2026-12-10T04:18:20.000Z",
+    "last_updated": "2026-12-11T10:23:40.000Z",
     "packageCount": 4,
     "packages": {
       "dev.ladyluh.questkit": {
@@ -179142,7 +179613,7 @@
     "id": "jp.mosin.vpm.public",
     "author": "ryoctrl",
     "hash": "05e0f13e58c7820887ef20c062b4157f2a67f9606f44ca754672f995ed626356",
-    "last_updated": "2026-11-24T04:31:09.000Z",
+    "last_updated": "2026-11-24T04:31:08.000Z",
     "packageCount": 2,
     "packages": {
       "jp.mosin.avatar-recolor": {
@@ -194980,7 +195451,7 @@
     "id": "jp.pipipigiken.vpm",
     "author": "orange3134",
     "hash": "fdfcf0227a2be7d6ef7e840800fc48834054e85de4dd49202c7e2154a08fece3",
-    "last_updated": "2026-12-10T06:56:41.000Z",
+    "last_updated": "2026-12-11T00:20:06.000Z",
     "packageCount": 2,
     "packages": {
       "jp.pipipigiken.mpavatar-package": {
@@ -201010,7 +201481,7 @@
     "id": "dev.thry.vpm",
     "author": "Thryrallo",
     "hash": "0189583cd590af92f6337bf072cfea3211c6a3ca90738536d8f30bcd5fab82cb",
-    "last_updated": "2024-08-05T22:13:01.000Z",
+    "last_updated": "2024-08-05T22:13:00.000Z",
     "packageCount": 1,
     "packages": {
       "de.thryrallo.vrc.avatar-performance-tools": {
@@ -201633,7 +202104,7 @@
     "id": "io.vrctools.public-listing",
     "author": "VRCTools",
     "hash": "224dea9213ca45e7075b5a46660f51047259c36ba576519fbd30ed0d965bc0b8",
-    "last_updated": "2026-10-20T17:11:23.000Z",
+    "last_updated": "2026-10-20T17:11:22.000Z",
     "packageCount": 3,
     "packages": {
       "io.vrctools.common": {
@@ -212175,8 +212646,8 @@
     "name": "VR Vlog Packages",
     "id": "com.vrvlog.packages",
     "author": "VR Vlog",
-    "hash": "4efaf168dc738f61627af4968c435ea359f4a8a7103068f554790f4a795ebfcf",
-    "last_updated": "2026-12-03T00:29:41.000Z",
+    "hash": "d65bdc49bd19afc9cbe56796969bd60ad714bee2e2dbe9a7fdfba2e963a9dd46",
+    "last_updated": "2026-12-10T22:20:04.000Z",
     "packageCount": 5,
     "packages": {
       "com.anatawa12.avatar-optimizer": {
@@ -212244,8 +212715,8 @@
         "name": "com.vrvlog.liltoon-vrm-exporter",
         "displayName": "VR Vlog lilToon VRM Exporter",
         "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-        "latestVersion": "2.1.1",
-        "versionCount": 118,
+        "latestVersion": "2.1.2",
+        "versionCount": 119,
         "keywords": [
           "vrm",
           "liltoon",
@@ -212257,6 +212728,18 @@
           "name": "VR Vlog"
         },
         "versions": {
+          "2.1.2": {
+            "version": "2.1.2",
+            "name": "com.vrvlog.liltoon-vrm-exporter",
+            "displayName": "VR Vlog lilToon VRM Exporter",
+            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
+            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v2.1.2/com.vrvlog.liltoon-vrm-exporter-2.1.2.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.anatawa12.avatar-optimizer": ">=1.7.0"
+            }
+          },
           "2.1.1": {
             "version": "2.1.1",
             "name": "com.vrvlog.liltoon-vrm-exporter",
@@ -213823,56 +214306,13 @@
   },
   {
     "url": "https://waya0125.com/vpm",
-    "name": "waya0125 Package List",
-    "id": "com.waya0125",
+    "name": "Waya0125 VPM",
+    "id": "waya0125.com",
     "author": "waya0125@waya0125.com",
-    "hash": "35e4bd158cb01957dee5221de0cc7188cacc11aa43571ef6a972ebc425e10934",
+    "hash": null,
     "last_updated": "2024-07-10T03:49:01.000Z",
-    "packageCount": 1,
-    "packages": {
-      "com.waya0125.screencapture": {
-        "id": "com.waya0125.screencapture",
-        "name": "com.waya0125.screencapture",
-        "displayName": "waya0125 - Screen Capture",
-        "description": "This software is intended to photograph characters.",
-        "latestVersion": "1.0.1",
-        "versionCount": 2,
-        "keywords": [
-          "Screen",
-          "Capture",
-          "Avatar",
-          "waya0125"
-        ],
-        "unity": "2017.1",
-        "author": {
-          "name": "wayamoti2015@waya0125",
-          "email": "wayamoti2015@waya0125.com",
-          "url": "https://misskey.waya0125.com/@waya"
-        },
-        "versions": {
-          "1.0.1": {
-            "version": "1.0.1",
-            "name": "com.waya0125.screencapture",
-            "displayName": "waya0125 - Screen Capture",
-            "description": "This software is intended to photograph characters.",
-            "url": "https://files.waya0125.com/vpm/ScreenCapture/ScreenCapture_1.0.1.zip",
-            "zipSha256": null,
-            "unity": "2017.1",
-            "vpmDependencies": {}
-          },
-          "1.0.0": {
-            "version": "1.0.0",
-            "name": "com.waya0125.screencapture",
-            "displayName": "waya0125 - Screen Capture",
-            "description": "This software is intended to photograph characters.",
-            "url": "https://files.waya0125.com/vpm/ScreenCapture/ScreenCapture_1.0.0.zip",
-            "zipSha256": null,
-            "unity": "2017.1",
-            "vpmDependencies": {}
-          }
-        }
-      }
-    }
+    "packageCount": 0,
+    "packages": {}
   },
   {
     "url": "https://whiteflare.github.io/vpm-repos/vpm.json",
@@ -220928,8 +221368,8 @@
     "name": "QvPalette VPM",
     "id": "com.yakigura.vpm.qvpalette",
     "author": "やきたてぐらふてぃ",
-    "hash": "eaf6b4c7d5a7368e2351563c4021fe87a8213b893c08b84ebf5b5cdb44333ad2",
-    "last_updated": "2026-12-08T22:44:32.000Z",
+    "hash": "37ace51421eaf33a22fe33dedce58a2933e1742a88f05c762eb38b0771abef2a",
+    "last_updated": "2026-12-11T00:08:21.000Z",
     "packageCount": 2,
     "packages": {
       "com.yakigura.qvpalette": {
@@ -220938,7 +221378,7 @@
         "displayName": "QvPalette",
         "description": "QvPen の非公式拡張。ペン 1 本で最大 4096 色・1024 段階の太さを同期するインクパレット。",
         "latestVersion": "0.1.0-beta.6",
-        "versionCount": 6,
+        "versionCount": 7,
         "keywords": [
           "VRChat",
           "UdonSharp",
@@ -221038,6 +221478,18 @@
               "com.vrchat.worlds": "^3.5.0",
               "com.vrchat.base": "^3.5.0",
               "net.ureishi.qvpen": ">=3.3.15 <3.4.0",
+              "com.yakigura.qvinkpreview": "^1.0.0"
+            }
+          },
+          "1.0.3": {
+            "version": "1.0.3",
+            "name": "com.yakigura.qvpalette",
+            "displayName": "QvPalette",
+            "description": "QvPen の非公式拡張。ペン 1 本で最大 4096 のインクを使用できるQvPen拡張ツール / Unofficial QvPen extension: use up to 4096 inks with one pen / QvPen 비공식 확장: 펜 1개로 최대 4096개의 잉크 사용",
+            "url": "https://github.com/Yakigura/QvPalette/releases/download/1.0.3/com.yakigura.qvpalette-1.0.3.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
               "com.yakigura.qvinkpreview": "^1.0.0"
             }
           }
@@ -222682,7 +223134,7 @@
     "id": "io.github.z3y.vpm-package-listing",
     "author": "z3y",
     "hash": "1c8ce20637787da21794da4c1cbe91623cff168b075c6e384a1dd3139b02a594",
-    "last_updated": "2026-12-01T21:18:58.000Z",
+    "last_updated": "2026-12-01T21:18:57.000Z",
     "packageCount": 8,
     "packages": {
       "com.z3y.graphlit": {
