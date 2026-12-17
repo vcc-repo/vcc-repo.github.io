@@ -2629,8 +2629,8 @@
     "name": "An-Labo NailTool",
     "id": "world.anlabo.mdnailtool.vpm",
     "author": "An-Labo",
-    "hash": "5e8de029751082c82d82992c71cf3b8b3de4e217ef4b190a783900d21fc231a0",
-    "last_updated": "2026-12-14T15:06:29.000Z",
+    "hash": "57b4b844b0df5031167755b40b20e6a120a2a1488ce7c2f30eb23e7a327b8b50",
+    "last_updated": "2026-12-16T21:19:41.000Z",
     "packageCount": 1,
     "packages": {
       "world.anlabo.mdnailtool": {
@@ -2639,7 +2639,7 @@
         "displayName": "An-Labo NailTool",
         "description": "An-Labo NailTool",
         "latestVersion": "0.9.141",
-        "versionCount": 517,
+        "versionCount": 518,
         "keywords": [],
         "unity": "2022.3",
         "author": {
@@ -8879,6 +8879,19 @@
               "com.vrchat.avatars": ">=3.5.0",
               "nadena.dev.modular-avatar": ">=1.17.0"
             }
+          },
+          "0.11.29": {
+            "version": "0.11.29",
+            "name": "world.anlabo.mdnailtool",
+            "displayName": "An-Labo NailTool",
+            "description": "An-Labo NailTool",
+            "url": "https://github.com/An-Labo/An-Labo-NailTool/releases/download/0.11.29/world.anlabo.mdnailtool-0.11.29.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.5.0",
+              "nadena.dev.modular-avatar": ">=1.17.0"
+            }
           }
         }
       }
@@ -12383,7 +12396,7 @@
     "id": "com.avistry.toolkit.listing",
     "author": "Avistry contributors",
     "hash": "b569e8f83f52b3c1cda68652569eb3688648262f159cbeb0db043229c9c4e052",
-    "last_updated": "2026-12-16T07:26:13.000Z",
+    "last_updated": "2026-12-17T01:25:19.000Z",
     "packageCount": 1,
     "packages": {
       "com.avistry.toolkit": {
@@ -13572,8 +13585,8 @@
     "name": "Azelrack package's Listing",
     "id": "com.vrchat.azelrack.vpm.listing",
     "author": "Azelrack",
-    "hash": "a16ed42173b604cd6fca4fa2640bccb84a632b3688ead99cf618908f54d54163",
-    "last_updated": "2026-12-14T16:34:50.000Z",
+    "hash": "8e8b99a412a7f93f1206d27df23ab3b0ab6f0e7fa0db6f2f628d54933b9a3a89",
+    "last_updated": "2026-12-17T02:49:35.000Z",
     "packageCount": 3,
     "packages": {
       "com.azelrack.vrchat-udon-avatar-scaler": {
@@ -13737,8 +13750,8 @@
         "name": "com.azelrack.vrchat-udon-player-pickup",
         "displayName": "Udon Player Pickup",
         "description": "Scripts and prefab allowing players to pickup each others, with a extra options and features!",
-        "latestVersion": "0.4.3",
-        "versionCount": 8,
+        "latestVersion": "0.4.4",
+        "versionCount": 9,
         "keywords": [
           "Script",
           "Prefab",
@@ -13752,6 +13765,21 @@
           "url": "https://github.com/Azelrack"
         },
         "versions": {
+          "0.4.4": {
+            "version": "0.4.4",
+            "name": "com.azelrack.vrchat-udon-player-pickup",
+            "displayName": "Udon Player Pickup",
+            "description": "Scripts and prefab allowing players to pickup each others, with a extra options and features!",
+            "url": "https://github.com/Azelrack/VRChat-UdonPlayerPickup/releases/download/0.4.4/VRChat-UdonPlayerPickup-0.4.4.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.base": ">=3.10.6",
+              "com.vrchat.worlds": ">=3.10.6",
+              "com.vrchat.core.vpm-resolver": ">=0.1.29",
+              "com.azelrack.vrchat-udon-common-tools": "^0.2.1"
+            }
+          },
           "0.4.3": {
             "version": "0.4.3",
             "name": "com.azelrack.vrchat-udon-player-pickup",
@@ -15882,8 +15910,8 @@
     "name": "Orbiters VPM",
     "id": "cc.orbiters.vpm",
     "author": "blackorbit",
-    "hash": "e91caa056cbe85f63df7c5bc82b565a611676e375520584d0e1a2a59e04ed525",
-    "last_updated": "2026-12-16T10:21:34.000Z",
+    "hash": "223a2dd3ed7b77f84e764fa1878e3eae8cf7eaea51e6ffca932c98c50be78985",
+    "last_updated": "2026-12-17T04:23:23.000Z",
     "packageCount": 12,
     "packages": {
       "orbiters.mcb": {
@@ -15891,8 +15919,8 @@
         "name": "orbiters.mcb",
         "displayName": "My Custom Base (MCB)",
         "description": "Wizard to apply a custom base with the MCB tool",
-        "latestVersion": "1.15.5",
-        "versionCount": 50,
+        "latestVersion": "1.15.6",
+        "versionCount": 51,
         "keywords": [],
         "unity": "2022.3",
         "author": {
@@ -15901,6 +15929,21 @@
           "email": "blackorbit.eclaire@gmail.com"
         },
         "versions": {
+          "1.15.6": {
+            "version": "1.15.6",
+            "name": "orbiters.mcb",
+            "displayName": "My Custom Base (MCB)",
+            "description": "Wizard to apply a custom base with the MCB tool",
+            "url": "https://github.com/Orbiters-cc/MyCustomBase/releases/download/1.15.6/My.Custom.Base.MCB.-1.15.6.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "orbiters.toolkit": ">=0.5.13 <0.6.0",
+              "com.vrchat.avatars": ">=3.7.0 <4.0.0",
+              "com.vrcfury.vrcfury": ">=1.1241.0",
+              "com.vrchat.core.vpm-resolver": ">=0.1.29 <0.2.0"
+            }
+          },
           "1.15.5": {
             "version": "1.15.5",
             "name": "orbiters.mcb",
@@ -16740,8 +16783,8 @@
         "name": "orbiters.myavatar",
         "displayName": "My Avatar",
         "description": "Apply texture sets to your avatar and optimize them in one click, put on clothes and accessories from their packages and fit them to your custom base (alpha), create its VRChat thumbnail, edit its VRChat menu as it will look in game, pose it with symmetry and a clothing preview, and set who can grab, pose and stretch its hair, tail and toes. Save also records a Mixer Git checkpoint when Mixer is installed.",
-        "latestVersion": "0.11.7",
-        "versionCount": 47,
+        "latestVersion": "0.11.9",
+        "versionCount": 49,
         "keywords": [],
         "unity": "2022.3",
         "author": {
@@ -16750,6 +16793,32 @@
           "email": "blackorbit.eclaire@gmail.com"
         },
         "versions": {
+          "0.11.9": {
+            "version": "0.11.9",
+            "name": "orbiters.myavatar",
+            "displayName": "My Avatar",
+            "description": "Apply texture sets to your avatar and optimize them in one click, put on clothes and accessories from their packages and fit them to your custom base (alpha), create its VRChat thumbnail, edit its VRChat menu as it will look in game, pose it with symmetry and a clothing preview, and set who can grab, pose and stretch its hair, tail and toes. Save also records a Mixer Git checkpoint when Mixer is installed.",
+            "url": "https://github.com/Orbiters-cc/MyAvatar/releases/download/0.11.9/MyAvatar-0.11.9.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "orbiters.toolkit": ">=0.5.22 <0.6.0",
+              "com.vrchat.avatars": ">=3.7.0 <4.0.0"
+            }
+          },
+          "0.11.8": {
+            "version": "0.11.8",
+            "name": "orbiters.myavatar",
+            "displayName": "My Avatar",
+            "description": "Apply texture sets to your avatar and optimize them in one click, put on clothes and accessories from their packages and fit them to your custom base (alpha), create its VRChat thumbnail, edit its VRChat menu as it will look in game, pose it with symmetry and a clothing preview, and set who can grab, pose and stretch its hair, tail and toes. Save also records a Mixer Git checkpoint when Mixer is installed.",
+            "url": "https://github.com/Orbiters-cc/MyAvatar/releases/download/0.11.8/MyAvatar-0.11.8.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "orbiters.toolkit": ">=0.5.22 <0.6.0",
+              "com.vrchat.avatars": ">=3.7.0 <4.0.0"
+            }
+          },
           "0.11.7": {
             "version": "0.11.7",
             "name": "orbiters.myavatar",
@@ -17728,8 +17797,8 @@
         "name": "orbiters.toolkit",
         "displayName": "Orbiters Toolkit",
         "description": "Shared Orbiters account, editor UI, feature flags, VPM dependency prompts, bone matching, accessory attachment and posing preview, blendshape links, custom base refits (records, build-time blendshape links, fit checks), avatar photoshoot, mirror posing, Scene view gizmos (bones, weight paint, mesh edges, avatar budget), mesh editing primitives (BVH, neighbors, FBX writer), background window capture, N4N0 (the Orbiters companion prop), the avatar gun and avatar manifests for Orbiters - N4N0.",
-        "latestVersion": "0.5.23",
-        "versionCount": 67,
+        "latestVersion": "0.5.25",
+        "versionCount": 69,
         "keywords": [],
         "unity": "2022.3",
         "author": {
@@ -17738,6 +17807,36 @@
           "email": "blackorbit.eclaire@gmail.com"
         },
         "versions": {
+          "0.5.25": {
+            "version": "0.5.25",
+            "name": "orbiters.toolkit",
+            "displayName": "Orbiters Toolkit",
+            "description": "Shared Orbiters account, editor UI, feature flags, VPM dependency prompts, bone matching, accessory attachment and posing preview, blendshape links, custom base refits (records, build-time blendshape links, fit checks), avatar photoshoot, mirror posing, Scene view gizmos (bones, weight paint, mesh edges, avatar budget), mesh editing primitives (BVH, neighbors, FBX writer), background window capture, N4N0 (the Orbiters companion prop), the avatar gun and avatar manifests for Orbiters - N4N0.",
+            "url": "https://github.com/Orbiters-cc/Toolkit/releases/download/0.5.25/Toolkit-0.5.25.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.unity.burst": "1.8.7",
+              "com.unity.collections": "2.1.4",
+              "com.unity.mathematics": "1.3.2",
+              "com.unity.nuget.newtonsoft-json": "3.2.1"
+            }
+          },
+          "0.5.24": {
+            "version": "0.5.24",
+            "name": "orbiters.toolkit",
+            "displayName": "Orbiters Toolkit",
+            "description": "Shared Orbiters account, editor UI, feature flags, VPM dependency prompts, bone matching, accessory attachment and posing preview, blendshape links, custom base refits (records, build-time blendshape links, fit checks), avatar photoshoot, mirror posing, Scene view gizmos (bones, weight paint, mesh edges, avatar budget), mesh editing primitives (BVH, neighbors, FBX writer), background window capture, N4N0 (the Orbiters companion prop), the avatar gun and avatar manifests for Orbiters - N4N0.",
+            "url": "https://github.com/Orbiters-cc/Toolkit/releases/download/0.5.24/Toolkit-0.5.24.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.unity.burst": "1.8.7",
+              "com.unity.collections": "2.1.4",
+              "com.unity.mathematics": "1.3.2",
+              "com.unity.nuget.newtonsoft-json": "3.2.1"
+            }
+          },
           "0.5.23": {
             "version": "0.5.23",
             "name": "orbiters.toolkit",
@@ -19629,7 +19728,7 @@
     "id": "com.surarin.vpm",
     "author": "Surarin",
     "hash": "01f63e49ba01b1361e52d2caf566ac678676ad7accb612ed861a8f3a37e444fb",
-    "last_updated": "2026-10-29T09:38:09.000Z",
+    "last_updated": "2026-10-29T09:38:10.000Z",
     "packageCount": 1,
     "packages": {
       "com.surarin.worldtitlegimmick": {
@@ -22221,7 +22320,7 @@
     "id": "com.chikumatateshina.qvpen-avatar-follow-system",
     "author": "ChikumaTateshina",
     "hash": "c002c8b044783a1bc15e74a999e1af8a65dfbb62b0ca97d520515986173bcbb1",
-    "last_updated": "2026-10-06T04:43:27.000Z",
+    "last_updated": "2026-10-06T04:43:26.000Z",
     "packageCount": 1,
     "packages": {
       "com.chikumatateshina.qvpen-avatar-follow-system": {
@@ -22266,7 +22365,7 @@
     "id": "com.chill.vpm",
     "author": "chill",
     "hash": "218dd1fd125e7194ca6c8140e63ca3d013b40ed5b78b42e79e1ff1e1d5cd5b05",
-    "last_updated": "2026-05-21T13:11:01.000Z",
+    "last_updated": "2026-05-21T13:11:02.000Z",
     "packageCount": 1,
     "packages": {
       "com.chill.avatarscope": {
@@ -23766,8 +23865,8 @@
     "name": "CyanTrigger VCC Listing",
     "id": "com.cyan.cyantrigger.vcc-listing",
     "author": "CyanLaser",
-    "hash": "d9b509d1ffc76084f0255b925fa6de6ebc04dab4ea5279f0004487f5efab2dc8",
-    "last_updated": "2026-10-11T19:51:03.000Z",
+    "hash": "3994ef9f5b92a93f03ae276575156c965fc597e548a4cd9f1942b89308d11d1f",
+    "last_updated": "2026-12-16T16:38:47.000Z",
     "packageCount": 2,
     "packages": {
       "com.cyan.cyantrigger": {
@@ -23775,14 +23874,26 @@
         "name": "com.cyan.cyantrigger",
         "displayName": "CyanTrigger",
         "description": "A VRChat Udon compiler that simplifies creating logic while still providing the full power of Udon. Features Event and Action lists with in scene editing. Visually similar to VRCSDK2's VRC_Trigger.",
-        "latestVersion": "4.4.8",
-        "versionCount": 15,
+        "latestVersion": "4.4.9",
+        "versionCount": 16,
         "keywords": [],
         "unity": "2019.4",
         "author": {
           "name": "CyanLaser"
         },
         "versions": {
+          "4.4.9": {
+            "version": "4.4.9",
+            "name": "com.cyan.cyantrigger",
+            "displayName": "CyanTrigger",
+            "description": "A VRChat Udon compiler that simplifies creating logic while still providing the full power of Udon. Features Event and Action lists with in scene editing. Visually similar to VRCSDK2's VRC_Trigger.",
+            "url": "https://github.com/CyanLaser/CyanTrigger/releases/download/4.4.9/com.cyan.cyantrigger-4.4.9.zip",
+            "zipSha256": null,
+            "unity": "2019.4",
+            "vpmDependencies": {
+              "com.vrchat.worlds": "^3.1.x"
+            }
+          },
           "4.4.8": {
             "version": "4.4.8",
             "name": "com.cyan.cyantrigger",
@@ -33500,9 +33611,9 @@
     "name": "TohruTheDragon's VPM Packages",
     "id": "dev.tohruthedragon.vpm-listing",
     "author": "TohruTheDragon",
-    "hash": "21435f258bb2d84d94277d4127279ec05b239c2bae6734061138868fc87d687b",
-    "last_updated": "2026-12-08T00:53:45.000Z",
-    "packageCount": 12,
+    "hash": "d0a3ead395927e2ea45751b0f30b4785f57463ca047c892f0afc702f3ea12f27",
+    "last_updated": "2026-12-16T18:29:46.000Z",
+    "packageCount": 13,
     "packages": {
       "com.tohruthedragon.animator-to-html": {
         "id": "com.tohruthedragon.animator-to-html",
@@ -33756,6 +33867,35 @@
             "url": "https://github.com/fkrisi11/MirrorTransformComponent/releases/download/v1.0.0/com.tohruthedragon.mirrortransformcomponent_v1.0.0.zip",
             "zipSha256": null,
             "vpmDependencies": {}
+          }
+        }
+      },
+      "com.tohruthedragon.nameplate-preview": {
+        "id": "com.tohruthedragon.nameplate-preview",
+        "name": "com.tohruthedragon.nameplate-preview",
+        "displayName": "Nameplate Preview",
+        "description": "Shows where the VRChat nameplate will appear above an avatar, and what pushes it up. Unofficial: not made or endorsed by VRChat.",
+        "latestVersion": "1.0.0",
+        "versionCount": 1,
+        "keywords": [],
+        "unity": "2022.3",
+        "author": {
+          "name": "TohruTheDragon"
+        },
+        "versions": {
+          "1.0.0": {
+            "version": "1.0.0",
+            "name": "com.tohruthedragon.nameplate-preview",
+            "displayName": "Nameplate Preview",
+            "description": "Shows where the VRChat nameplate will appear above an avatar, and what pushes it up. Unofficial: not made or endorsed by VRChat.",
+            "url": "https://github.com/fkrisi11/Nameplate-Preview/releases/download/v1.0.0/com.tohruthedragon.nameplate-preview_v1.0.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.unity.modules.animation": "1.0.0",
+              "com.unity.modules.imgui": "1.0.0",
+              "com.unity.modules.imageconversion": "1.0.0"
+            }
           }
         }
       },
@@ -34469,7 +34609,7 @@
     "id": "com.furality.repos.official",
     "author": "Furality, Inc.",
     "hash": "1f058d849e3d6f8fbf1320164b63cd1f1019b43a7993a1adfa11f274f8288e49",
-    "last_updated": "2026-08-08T02:49:09.000Z",
+    "last_updated": "2026-08-08T02:49:10.000Z",
     "packageCount": 3,
     "packages": {
       "com.furality.sylvashader": {
@@ -38351,8 +38491,8 @@
     "name": "Synthos VRC Packages",
     "id": "com.synthos.packages",
     "author": "Synthos",
-    "hash": "7a912c63b905a4651faf9121ad6c902ab03a31aeb88d98c37b9413137b06e0f7",
-    "last_updated": "2026-12-16T09:14:15.000Z",
+    "hash": "870fa9065b420a047f52b4d8c5baaa322f7daeb91b0167b1715e12470f81886c",
+    "last_updated": "2026-12-17T04:31:13.000Z",
     "packageCount": 10,
     "packages": {
       "com.synthos.scene-optimizer": {
@@ -39160,8 +39300,8 @@
         "name": "com.synthos.avatar-receiver",
         "displayName": "Synthos Avatar Receiver",
         "description": "Get a commissioned avatar without sharing your VRChat login: request it for an avatar on your account with a password, then upload the locked file your maker sends back. Makers build it with the Synthos Batch Uploader.",
-        "latestVersion": "1.3.0",
-        "versionCount": 5,
+        "latestVersion": "1.4.0-beta.2",
+        "versionCount": 7,
         "keywords": [
           "vrchat",
           "avatar",
@@ -39177,6 +39317,30 @@
           "url": "https://github.com/GRIMREAPER35487/VRC-Batch-Uploader"
         },
         "versions": {
+          "1.4.0-beta.2": {
+            "version": "1.4.0-beta.2",
+            "name": "com.synthos.avatar-receiver",
+            "displayName": "Synthos Avatar Receiver",
+            "description": "Get a commissioned avatar without sharing your VRChat login: request it for an avatar on your account with a password, then upload the locked file your maker sends back. Makers build it with the Synthos Batch Uploader.",
+            "url": "https://github.com/GRIMREAPER35487/VRC-Batch-Uploader/releases/download/v1.4.0-beta.2/com.synthos.avatar-receiver-1.4.0-beta.2.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.10.0"
+            }
+          },
+          "1.4.0-beta.1": {
+            "version": "1.4.0-beta.1",
+            "name": "com.synthos.avatar-receiver",
+            "displayName": "Synthos Avatar Receiver",
+            "description": "Get a commissioned avatar without sharing your VRChat login: request it for an avatar on your account with a password, then upload the locked file your maker sends back. Makers build it with the Synthos Batch Uploader.",
+            "url": "https://github.com/GRIMREAPER35487/VRC-Batch-Uploader/releases/download/v1.4.0-beta.1/com.synthos.avatar-receiver-1.4.0-beta.1.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.10.0"
+            }
+          },
           "1.3.0": {
             "version": "1.3.0",
             "name": "com.synthos.avatar-receiver",
@@ -39244,8 +39408,8 @@
         "name": "com.synthos.batch-uploader",
         "displayName": "Synthos Batch Uploader",
         "description": "Automates batch uploading multiple VRChat avatar outfits with multi-platform synchronization (PC, Android, iOS), blendshape offsets, material overrides, and blueprint ID management.",
-        "latestVersion": "1.3.0",
-        "versionCount": 22,
+        "latestVersion": "1.4.0-beta.2",
+        "versionCount": 24,
         "keywords": [
           "vrchat",
           "avatar",
@@ -39264,6 +39428,32 @@
           "url": "https://github.com/GRIMREAPER35487/VRC-Batch-Uploader"
         },
         "versions": {
+          "1.4.0-beta.2": {
+            "version": "1.4.0-beta.2",
+            "name": "com.synthos.batch-uploader",
+            "displayName": "Synthos Batch Uploader",
+            "description": "Automates batch uploading multiple VRChat avatar outfits with multi-platform synchronization (PC, Android, iOS), blendshape offsets, material overrides, and blueprint ID management.",
+            "url": "https://github.com/GRIMREAPER35487/VRC-Batch-Uploader/releases/download/v1.4.0-beta.2/com.synthos.batch-uploader-1.4.0-beta.2.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.5.0",
+              "com.synthos.avatar-receiver": ">=1.4.0-beta.2"
+            }
+          },
+          "1.4.0-beta.1": {
+            "version": "1.4.0-beta.1",
+            "name": "com.synthos.batch-uploader",
+            "displayName": "Synthos Batch Uploader",
+            "description": "Automates batch uploading multiple VRChat avatar outfits with multi-platform synchronization (PC, Android, iOS), blendshape offsets, material overrides, and blueprint ID management.",
+            "url": "https://github.com/GRIMREAPER35487/VRC-Batch-Uploader/releases/download/v1.4.0-beta.1/com.synthos.batch-uploader-1.4.0-beta.1.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.5.0",
+              "com.synthos.avatar-receiver": ">=1.4.0-beta.1"
+            }
+          },
           "1.3.0": {
             "version": "1.3.0",
             "name": "com.synthos.batch-uploader",
@@ -40606,7 +40796,7 @@
     "id": "dev.gryphprime.fpv-drone.listing",
     "author": "gryphprime",
     "hash": "5342bbc3873ccaf5a95234c80b8e870f1b3e9f6bc9e6a1e06ad02a4512f8bd05",
-    "last_updated": "2026-11-23T01:43:13.000Z",
+    "last_updated": "2026-11-23T01:43:12.000Z",
     "packageCount": 1,
     "packages": {
       "dev.gryphprime.fpv-drone": {
@@ -42628,7 +42818,7 @@
     "name": "Hackebein's VPM Listing",
     "id": "dev.vpmm.public.hackebein",
     "author": "Hackebein",
-    "hash": "0ae6cb04a7d025586045177a021cbe35dd5cda3e1e6857c5796806409220eec9",
+    "hash": "2ab5d336df18f39c660db7be2f23f34bc63f59db754ab1a6883afbb6881293df",
     "last_updated": "2026-12-06T02:31:15.000Z",
     "packageCount": 14,
     "packages": {
@@ -44178,8 +44368,8 @@
         "name": "nadena.dev.modular-avatar",
         "displayName": "Modular Avatar",
         "description": "A suite of tools for assembling your avatar out of reusable components",
-        "latestVersion": "1.20.0-rc.0",
-        "versionCount": 3,
+        "latestVersion": "1.20.0",
+        "versionCount": 4,
         "keywords": [],
         "unity": "2022.3",
         "author": {
@@ -44188,6 +44378,18 @@
           "url": "https://github.com/bdunderscore/modular-avatar"
         },
         "versions": {
+          "1.20.0": {
+            "version": "1.20.0",
+            "name": "nadena.dev.modular-avatar",
+            "displayName": "Modular Avatar",
+            "description": "A suite of tools for assembling your avatar out of reusable components",
+            "url": "https://packages.vpm.nadena.dev/repositories/nadena.dev/packages/nadena.dev.modular-avatar/1.20.0/09dd6544f1c56f0e441c2ca2836e6ac227246c7303d57eaa301c9d3b3c10971b.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.15.0-beta.1 <2.0.0-a"
+            }
+          },
           "1.20.0-rc.0": {
             "version": "1.20.0-rc.0",
             "name": "nadena.dev.modular-avatar",
@@ -52168,7 +52370,7 @@
     "id": "cat.hisa.vpm",
     "author": "HisaCat",
     "hash": "164e0ed610f0a593fb9eb5867230becff0831ebe47d88f25397692d3bbae92c4",
-    "last_updated": "2026-07-03T05:26:12.000Z",
+    "last_updated": "2026-07-03T05:26:13.000Z",
     "packageCount": 3,
     "packages": {
       "cat.hisa.asset-patcher": {
@@ -53080,7 +53282,7 @@
     "id": "com.horicraft.vpm",
     "author": "HoriCraft",
     "hash": "dc975d1397ce107372949311ebff9c87b2475ea8a0827d7b3c6c9caa9a314034",
-    "last_updated": "2026-12-15T23:19:21.000Z",
+    "last_updated": "2026-12-16T14:30:30.000Z",
     "packageCount": 1,
     "packages": {
       "com.horicraft.texslim": {
@@ -54908,7 +55110,7 @@
     "id": "dev.jetees.vpm-listing",
     "author": "JeTeeS",
     "hash": "c43d1d46596697e66705b99d7740a062daf269bacdf077d0810963cb05d466da",
-    "last_updated": "2024-05-22T15:17:52.000Z",
+    "last_updated": "2024-05-22T15:17:51.000Z",
     "packageCount": 1,
     "packages": {
       "dev.jetees.memoryoptimizer": {
@@ -63565,7 +63767,7 @@
     "id": "com.kie.vpm",
     "author": "Kie",
     "hash": "4ccb84262d60be8073140e207870f6d3b387af5f75a663d21cdc91b2dd18fc90",
-    "last_updated": "2026-12-16T07:19:42.000Z",
+    "last_updated": "2026-12-16T22:32:12.000Z",
     "packageCount": 4,
     "packages": {
       "com.kie.kie-mergeable-toggle": {
@@ -64731,8 +64933,8 @@
     "name": "Kohchaaa",
     "id": "jp.kohchaaa.vpm",
     "author": "Kohchaaa",
-    "hash": "af3f0581473bcb226a6af3faa05aef7b83648311d84ec637aec354709bce319d",
-    "last_updated": "2026-06-24T23:04:55.000Z",
+    "hash": "ec1a959d3a76227c3c97aea4f57bceeda8cf7c96d2d4b63e653bb7592d88c638",
+    "last_updated": "2026-12-16T17:05:53.000Z",
     "packageCount": 3,
     "packages": {
       "jp.kohchaaa.window-locker": {
@@ -64826,8 +65028,8 @@
         "name": "jp.kohchaaa.avatar-hierarchy-formatter",
         "displayName": "Avatar Hierarchy Formatter",
         "description": "Avatar Hierarchy Formatter",
-        "latestVersion": "0.0.3",
-        "versionCount": 4,
+        "latestVersion": "0.1.0",
+        "versionCount": 5,
         "keywords": [
           "VRChat",
           "Avatar",
@@ -64839,6 +65041,19 @@
           "url": "https://github.com/Kohchaaa"
         },
         "versions": {
+          "0.1.0": {
+            "version": "0.1.0",
+            "name": "jp.kohchaaa.avatar-hierarchy-formatter",
+            "displayName": "Avatar Hierarchy Formatter",
+            "description": "Avatar Hierarchy Formatter",
+            "url": "https://github.com/Kohchaaa/avatar-hierarchy-formatter/releases/download/0.1.0/jp.kohchaaa.avatar-hierarchy-formatter-0.1.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": "^3.10.2",
+              "jp.kohchaaa.kohcha-ui": ">=0.0.0"
+            }
+          },
           "0.0.3": {
             "version": "0.0.3",
             "name": "jp.kohchaaa.avatar-hierarchy-formatter",
@@ -73421,7 +73636,7 @@
     "id": "com.lightbulb.vpm",
     "author": "Lightbulb",
     "hash": "f808f1c2678a53d268508fb730a7ef1bc44e728a79a622ae5f7f25297897fb57",
-    "last_updated": "2026-12-16T06:59:24.000Z",
+    "last_updated": "2026-12-17T00:04:15.000Z",
     "packageCount": 1,
     "packages": {
       "com.lightbulb.world-tools": {
@@ -78238,13 +78453,68 @@
   },
   {
     "url": "https://meatwo310.net/vpm/index.json",
-    "name": "Meatwo310 VPM",
-    "id": "meatwo310.net",
+    "name": "Meatwo310 VPM Repository",
+    "id": "net.meatwo310.vpm",
     "author": "Meatwo310",
-    "hash": null,
+    "hash": "b5c61f4e13cae864778480527d886a788f76cea90e0b7431ed5b4be58db08878",
     "last_updated": "2026-05-10T12:45:13.000Z",
-    "packageCount": 0,
-    "packages": {}
+    "packageCount": 1,
+    "packages": {
+      "net.meatwo310.hide-on-upload": {
+        "id": "net.meatwo310.hide-on-upload",
+        "name": "net.meatwo310.hide-on-upload",
+        "displayName": "Hide On Upload",
+        "description": "NDMF component that disables marked GameObjects when building a VRChat avatar.",
+        "latestVersion": "1.0.0",
+        "versionCount": 3,
+        "keywords": [],
+        "unity": "2022.3",
+        "author": {
+          "name": "Meatwo310",
+          "email": "vpm@meatwo310.net"
+        },
+        "versions": {
+          "1.0.0": {
+            "version": "1.0.0",
+            "name": "net.meatwo310.hide-on-upload",
+            "displayName": "Hide On Upload",
+            "description": "NDMF component that disables marked GameObjects when building a VRChat avatar.",
+            "url": "https://github.com/Meatwo310/hide-on-upload/releases/download/v1.0.0/net.meatwo310.hide-on-upload-1.0.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.7.0",
+              "nadena.dev.ndmf": ">=1.6.0"
+            }
+          },
+          "0.1.1": {
+            "version": "0.1.1",
+            "name": "net.meatwo310.hide-on-upload",
+            "displayName": "Hide On Upload",
+            "description": "NDMF component that disables marked GameObjects when building a VRChat avatar.",
+            "url": "https://github.com/Meatwo310/hide-on-upload/releases/download/v0.1.1/net.meatwo310.hide-on-upload-0.1.1.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.7.0",
+              "nadena.dev.ndmf": ">=1.6.0"
+            }
+          },
+          "0.1.0": {
+            "version": "0.1.0",
+            "name": "net.meatwo310.hide-on-upload",
+            "displayName": "Hide On Upload",
+            "description": "NDMF component that disables marked GameObjects when building a VRChat avatar.",
+            "url": "https://github.com/Meatwo310/hide-on-upload/releases/download/v0.1.0/net.meatwo310.hide-on-upload-0.1.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.6.0"
+            }
+          }
+        }
+      }
+    }
   },
   {
     "url": "https://merciagrimauge.github.io/vpm-repository/index.json",
@@ -81942,7 +82212,7 @@
     "id": "com.natane.toonshader.listing",
     "author": "Natane",
     "hash": "52f1f351d656da2afce5596eb6e8ac183fba63a3c7d3b46842bfd3dd2cc87abb",
-    "last_updated": "2026-11-12T14:27:08.000Z",
+    "last_updated": "2026-11-12T14:27:09.000Z",
     "packageCount": 1,
     "packages": {
       "com.natane.toonshader": {
@@ -82441,7 +82711,7 @@
     "id": "com.nekoare.vpm.bundled",
     "author": "nekoare",
     "hash": "9d90e3b5742f13f4648563a8d7aa3bdbb2c32e4b61c3119cb629ad64810d3899",
-    "last_updated": "2026-12-16T05:13:32.000Z",
+    "last_updated": "2026-12-16T17:29:23.000Z",
     "packageCount": 2,
     "packages": {
       "com.nekoare.chimera-hair-master": {
@@ -83595,7 +83865,7 @@
     "id": "com.nickel-jp.repos.avatar-recovery",
     "author": "Nickel-JP",
     "hash": "7d817f0a3381db34cabb2990ebbdb54dd022fbeffc84332c139065d79d554434",
-    "last_updated": "2026-12-14T00:40:00.000Z",
+    "last_updated": "2026-12-14T00:35:00.000Z",
     "packageCount": 1,
     "packages": {
       "com.nickel-jp.avatar-recovery": {
@@ -84087,7 +84357,7 @@
     "id": "com.njsgdd10086.vpm-repo",
     "author": "ATRI_NAIXU",
     "hash": "8eb7ef3d40daad7419a0265faf691b20f3070224ef1502e661bf9162c3b2c517",
-    "last_updated": "2026-12-15T23:51:22.000Z",
+    "last_updated": "2026-12-17T01:30:53.000Z",
     "packageCount": 3,
     "packages": {
       "com.atrinaxu.nontoon.lightlimit": {
@@ -84970,7 +85240,7 @@
     "id": "com.puddingkc.vpm-listing",
     "author": "PuddingKC",
     "hash": "f240f36289d0cc5747481bc9b789e2732c1ec1f494a82fe81e90c798c0fde67c",
-    "last_updated": "2026-07-04T04:18:32.000Z",
+    "last_updated": "2026-07-04T04:18:33.000Z",
     "packageCount": 3,
     "packages": {
       "com.puddingkc.ma-radial-control": {
@@ -85455,7 +85725,7 @@
     "id": "com.nyaohtech.vpm",
     "author": "nyaohtech",
     "hash": "0a6fca8bd08ff1a6e59b1d420feaf259a9cf913096dff3a67302704db2882377",
-    "last_updated": "2026-12-14T19:17:48.000Z",
+    "last_updated": "2026-12-16T14:24:36.000Z",
     "packageCount": 5,
     "packages": {
       "com.nyaohtech.avatorperformancechecker": {
@@ -88783,7 +89053,7 @@
     "id": "dev.omelette_ak.vpm",
     "author": "omeletteak",
     "hash": "87cd6506aa825e26b64761abbbe030e0e11ea7ac963a055d927af38e95a30b11",
-    "last_updated": "2026-06-23T11:45:38.000Z",
+    "last_updated": "2026-06-23T11:45:39.000Z",
     "packageCount": 1,
     "packages": {
       "dev.omelette_ak.vrcloth-declipper": {
@@ -102364,7 +102634,7 @@
     "id": "com.fracfloor.vpm-listing",
     "author": "raii",
     "hash": "bb8a1fb4b6497e28d58d8f4ed220692da23d2202d1dad6f3725f0921d2c66b57",
-    "last_updated": "2026-07-03T11:55:04.000Z",
+    "last_updated": "2026-07-03T11:55:03.000Z",
     "packageCount": 1,
     "packages": {
       "com.fracfloor.timeline-beat-marker": {
@@ -109719,7 +109989,7 @@
     "id": "com.buddyworks.vpm",
     "author": "BUDDYWORKS",
     "hash": "6d017f7461396364cb0db0ffef1d0dbbeb7df171231798af1de112aa57e3ffa6",
-    "last_updated": "2026-12-08T14:44:02.000Z",
+    "last_updated": "2026-12-08T14:44:03.000Z",
     "packageCount": 9,
     "packages": {
       "wtf.buddyworks.framework": {
@@ -116149,8 +116419,8 @@
     "name": "Neigerium VPM Repository",
     "id": "com.neigerium.vpm-repos",
     "author": "Snow1226",
-    "hash": "a3fb4d29b40c5596ebb6f0397fcd993aecf6d07a94bea1f8190d27b71410ee00",
-    "last_updated": "2026-12-03T16:19:38.000Z",
+    "hash": "9d5b2ce8ed0d8c3cf2a8d23c3b485ba5da98a42e258c645eed4a72b6ff70c87d",
+    "last_updated": "2026-12-16T11:17:07.000Z",
     "packageCount": 2,
     "packages": {
       "neigerium.physicsconverter": {
@@ -116158,8 +116428,8 @@
         "name": "neigerium.physicsconverter",
         "displayName": "PhysicsConverter",
         "description": "Convert VRC Physbone to MagicaCloth2 and Avatar export for VMCMod",
-        "latestVersion": "1.1.1",
-        "versionCount": 17,
+        "latestVersion": "1.1.2",
+        "versionCount": 18,
         "keywords": [],
         "unity": "2022.3",
         "author": {
@@ -116167,6 +116437,19 @@
           "url": "https://github.com/Snow1226/PhysicsConverter"
         },
         "versions": {
+          "1.1.2": {
+            "version": "1.1.2",
+            "name": "neigerium.physicsconverter",
+            "displayName": "PhysicsConverter",
+            "description": "Convert VRC Physbone to MagicaCloth2 and Avatar export for VMCMod",
+            "url": "https://github.com/Snow1226/PhysicsConverter/releases/download/1.1.2/neigerium.physicsconverter.1.1.2.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": "^3.10.1",
+              "neigerium.imitatedphysics": ">=0.0.1"
+            }
+          },
           "1.1.1": {
             "version": "1.1.1",
             "name": "neigerium.physicsconverter",
@@ -119225,8 +119508,8 @@
     "name": "yukiyosanako's VPM Repository",
     "id": "io.github.ykysnk.vpm",
     "author": "yukiyosanako / ゆきよさなこ",
-    "hash": "669ddb6176b4685f2e6da029053c4e7b07686e9a1b6e4a968d2c8dcfad22f42a",
-    "last_updated": "2026-12-05T07:06:09.000Z",
+    "hash": "28b658d6c53a050b5a180853b39b5cced03fb545c18cf461be0909a2d90589fe",
+    "last_updated": "2026-12-16T18:28:46.000Z",
     "packageCount": 17,
     "packages": {
       "io.github.ykysnk.utils": {
@@ -123860,8 +124143,8 @@
         "name": "io.github.ykysnk.yky-toolkit",
         "displayName": "YKY Toolkit",
         "description": "Editor toolkit for Unity: a UPM package installer, import watcher, delete history, resource monitor, cache cleanup and an enhanced transform inspector.",
-        "latestVersion": "1.3.2",
-        "versionCount": 54,
+        "latestVersion": "1.4.0",
+        "versionCount": 55,
         "keywords": [
           "unity",
           "vpm",
@@ -123879,6 +124162,19 @@
           "url": "https://github.com/T2PeNBiX99wcoxKv3A4g"
         },
         "versions": {
+          "1.4.0": {
+            "version": "1.4.0",
+            "name": "io.github.ykysnk.yky-toolkit",
+            "displayName": "YKY Toolkit",
+            "description": "Editor toolkit for Unity: a UPM package installer, import watcher, delete history, resource monitor, cache cleanup and an enhanced transform inspector.",
+            "url": "https://github.com/T2PeNBiX99wcoxKv3A4g/VPM.YKYToolKit/releases/download/1.4.0/io.github.ykysnk.yky-toolkit-1.4.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "io.github.ykysnk.utils": ">=1.11.1",
+              "io.github.ykysnk.localization": ">=1.1.0"
+            }
+          },
           "1.3.2": {
             "version": "1.3.2",
             "name": "io.github.ykysnk.yky-toolkit",
@@ -125185,8 +125481,8 @@
     "name": "TenteEEEE VPM Packages",
     "id": "com.tentee.vpm-repos",
     "author": "TenteEEEE",
-    "hash": "c7a01020ae77363fa0f17b77895bc3461389f5aecf49185fe14b12689c0bd74b",
-    "last_updated": "2026-12-16T10:55:49.000Z",
+    "hash": "187ec57aacfaddffad5c2f5e233e5bdb6c282e111e5a5634d3eaa9bd14c4b25e",
+    "last_updated": "2026-12-16T16:50:43.000Z",
     "packageCount": 10,
     "packages": {
       "com.tentee.vrc-rotation-timer": {
@@ -125686,8 +125982,8 @@
         "name": "com.tentee.vrc-utsushi",
         "displayName": "Utsushi",
         "description": "Utsushi mirrors a Google Sheets range onto boards in a VRChat world and updates them without re-uploading the world (Apps Script -> GitHub Gist -> String Loading).",
-        "latestVersion": "0.7.0-beta.1",
-        "versionCount": 4,
+        "latestVersion": "0.7.0-beta.3",
+        "versionCount": 6,
         "keywords": [
           "vrchat",
           "worlds",
@@ -125702,6 +125998,30 @@
           "url": "https://github.com/TenteEEEE"
         },
         "versions": {
+          "0.7.0-beta.3": {
+            "version": "0.7.0-beta.3",
+            "name": "com.tentee.vrc-utsushi",
+            "displayName": "Utsushi",
+            "description": "Utsushi mirrors a Google Sheets range onto boards in a VRChat world and updates them without re-uploading the world (Apps Script -> GitHub Gist -> String Loading).",
+            "url": "https://github.com/TenteEEEE/vrchat-world-utsushi/releases/download/0.7.0-beta.3/com.tentee.vrc-utsushi-0.7.0-beta.3.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": "^3.10.0"
+            }
+          },
+          "0.7.0-beta.2": {
+            "version": "0.7.0-beta.2",
+            "name": "com.tentee.vrc-utsushi",
+            "displayName": "Utsushi",
+            "description": "Utsushi mirrors a Google Sheets range onto boards in a VRChat world and updates them without re-uploading the world (Apps Script -> GitHub Gist -> String Loading).",
+            "url": "https://github.com/TenteEEEE/vrchat-world-utsushi/releases/download/0.7.0-beta.2/com.tentee.vrc-utsushi-0.7.0-beta.2.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": "^3.10.0"
+            }
+          },
           "0.7.0-beta.1": {
             "version": "0.7.0-beta.1",
             "name": "com.tentee.vrc-utsushi",
@@ -130303,7 +130623,7 @@
     "id": "com.triturbo.blendshare.listing",
     "author": "Triturbo",
     "hash": "8d43fe402736de6cd2621406d3b850107d5fa9a6bc801a1a5857547ed262526d",
-    "last_updated": "2026-07-05T12:32:46.000Z",
+    "last_updated": "2026-07-05T12:32:45.000Z",
     "packageCount": 1,
     "packages": {
       "com.triturbo.blendshare": {
@@ -131338,7 +131658,7 @@
     "id": "io.github.tumayouzyo.tools",
     "author": "tumayouzyo",
     "hash": "30c3d971761241c4e6f1c5a55b9b6fdb25537668ed0e4871b043c8a9def43f64",
-    "last_updated": "2026-12-16T06:35:54.000Z",
+    "last_updated": "2026-12-17T03:33:52.000Z",
     "packageCount": 3,
     "packages": {
       "io.github.tumayouzyo.fx-facial-assistant": {
@@ -133870,8 +134190,8 @@
     "name": "VRCFury Repo",
     "id": "com.vrcfury.vcc",
     "author": "VRCFury Developers",
-    "hash": "97e0a17f6c6c63611916d8aab2adf12ad2d46512b6429f83582de8d6cff476c6",
-    "last_updated": "2026-12-16T10:56:02.000Z",
+    "hash": "77684e779c51e1622884e4c76e99d5bccf6e0cfee1eb481638f95a6a72982b63",
+    "last_updated": "2026-12-17T04:34:01.000Z",
     "packageCount": 1,
     "packages": {
       "com.vrcfury.vrcfury": {
@@ -133879,14 +134199,44 @@
         "name": "com.vrcfury.vrcfury",
         "displayName": "VRCFury",
         "description": "Non-Destructive Tools for VRChat Avatars",
-        "latestVersion": "1.1554.0",
-        "versionCount": 1596,
+        "latestVersion": "1.1557.0",
+        "versionCount": 1599,
         "keywords": [],
         "unity": "2022.3",
         "author": {
           "name": "VRCFury"
         },
         "versions": {
+          "1.1557.0": {
+            "version": "1.1557.0",
+            "name": "com.vrcfury.vrcfury",
+            "displayName": "VRCFury",
+            "description": "Non-Destructive Tools for VRChat Avatars",
+            "url": "https://vcc.vrcfury.com/download/1.1557.0",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {}
+          },
+          "1.1556.0": {
+            "version": "1.1556.0",
+            "name": "com.vrcfury.vrcfury",
+            "displayName": "VRCFury",
+            "description": "Non-Destructive Tools for VRChat Avatars",
+            "url": "https://vcc.vrcfury.com/download/1.1556.0",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {}
+          },
+          "1.1555.0": {
+            "version": "1.1555.0",
+            "name": "com.vrcfury.vrcfury",
+            "displayName": "VRCFury",
+            "description": "Non-Destructive Tools for VRChat Avatars",
+            "url": "https://vcc.vrcfury.com/download/1.1555.0",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {}
+          },
           "1.1554.0": {
             "version": "1.1554.0",
             "name": "com.vrcfury.vrcfury",
@@ -150130,7 +150480,7 @@
     "id": "io.mekabu.vpm-repository",
     "author": "contact@mekabu.io",
     "hash": "afb531d339483772668bf9b0fbe2f91415a0d37733b4adad67544741ae03cb2e",
-    "last_updated": "2026-12-16T10:52:18.000Z",
+    "last_updated": "2026-12-17T04:33:12.000Z",
     "packageCount": 2,
     "packages": {
       "com.mekabu.blendshape-animation-creator": {
@@ -159472,8 +159822,8 @@
     "name": "bHaptics",
     "id": "com.bhaptics.vpm",
     "author": "bHaptics Inc.",
-    "hash": "00c4fa0e0591b54bec41915438dd94de88f13ffc9ebae6ffe166bc7b6953f6e2",
-    "last_updated": "2026-12-04T11:00:03.000Z",
+    "hash": "92690010a258337df2a87ea42e6438d791a288399b48f777b3f1cccae8438026",
+    "last_updated": "2026-12-16T15:03:51.000Z",
     "packageCount": 3,
     "packages": {
       "com.bhaptics.vrchat-avatar": {
@@ -159481,8 +159831,8 @@
         "name": "com.bhaptics.vrchat-avatar",
         "displayName": "bHaptics Avatar",
         "description": "Adds bHaptics haptic devices to VRChat avatars.",
-        "latestVersion": "3.0.0-preview.2",
-        "versionCount": 2,
+        "latestVersion": "3.0.0-preview.3",
+        "versionCount": 3,
         "keywords": [],
         "unity": "2022.3",
         "author": {
@@ -159491,6 +159841,20 @@
           "url": ""
         },
         "versions": {
+          "3.0.0-preview.3": {
+            "version": "3.0.0-preview.3",
+            "name": "com.bhaptics.vrchat-avatar",
+            "displayName": "bHaptics Avatar",
+            "description": "Adds bHaptics haptic devices to VRChat avatars.",
+            "url": "https://github.com/bhaptics/vrchat-avatar/releases/download/3.0.0-preview.3/com.bhaptics.vrchat-avatar-3.0.0-preview.3.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.10.0",
+              "dev.hai-vr.animator-as-code.v1": ">=1.2.0",
+              "dev.hai-vr.animator-as-code.v1.vrchat": ">=1.1.2"
+            }
+          },
           "3.0.0-preview.2": {
             "version": "3.0.0-preview.2",
             "name": "com.bhaptics.vrchat-avatar",
@@ -162391,7 +162755,7 @@
     "id": "com.foulfoxhacks.vpm",
     "author": "FoulFoxHacks (Sammy The Femboy Puppy)",
     "hash": "0cb9f83febe1db5cb2df18254da1efa97994e3dc84fd2b6f1f95e3d83ebb81a7",
-    "last_updated": "2026-12-16T08:43:08.000Z",
+    "last_updated": "2026-12-16T21:15:10.000Z",
     "packageCount": 4,
     "packages": {
       "com.foulfoxhacks.betteryts": {
@@ -162831,7 +163195,7 @@
     "id": "com.gokoukotori.vpm",
     "author": "GokouKotori",
     "hash": "d14100744809b29c3a506cb3902efea4e24ae813037d5850748c0bdacaef91d9",
-    "last_updated": "2026-12-16T02:16:44.000Z",
+    "last_updated": "2026-12-16T02:16:45.000Z",
     "packageCount": 11,
     "packages": {
       "com.gokoukotori.posetune": {
@@ -164276,7 +164640,7 @@
     "name": "Hackebein's VPM Listing",
     "id": "dev.vpmm.public.hackebein",
     "author": "Hackebein",
-    "hash": "0ae6cb04a7d025586045177a021cbe35dd5cda3e1e6857c5796806409220eec9",
+    "hash": "2ab5d336df18f39c660db7be2f23f34bc63f59db754ab1a6883afbb6881293df",
     "last_updated": "2026-12-06T02:31:15.000Z",
     "packageCount": 14,
     "packages": {
@@ -165826,8 +166190,8 @@
         "name": "nadena.dev.modular-avatar",
         "displayName": "Modular Avatar",
         "description": "A suite of tools for assembling your avatar out of reusable components",
-        "latestVersion": "1.20.0-rc.0",
-        "versionCount": 3,
+        "latestVersion": "1.20.0",
+        "versionCount": 4,
         "keywords": [],
         "unity": "2022.3",
         "author": {
@@ -165836,6 +166200,18 @@
           "url": "https://github.com/bdunderscore/modular-avatar"
         },
         "versions": {
+          "1.20.0": {
+            "version": "1.20.0",
+            "name": "nadena.dev.modular-avatar",
+            "displayName": "Modular Avatar",
+            "description": "A suite of tools for assembling your avatar out of reusable components",
+            "url": "https://packages.vpm.nadena.dev/repositories/nadena.dev/packages/nadena.dev.modular-avatar/1.20.0/09dd6544f1c56f0e441c2ca2836e6ac227246c7303d57eaa301c9d3b3c10971b.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.15.0-beta.1 <2.0.0-a"
+            }
+          },
           "1.20.0-rc.0": {
             "version": "1.20.0-rc.0",
             "name": "nadena.dev.modular-avatar",
@@ -167677,7 +168053,7 @@
     "id": "jp.hinasense.vpm",
     "author": "HinanoAira",
     "hash": "6101414a61af4480361097ebeaa841db500396ff4f3b1c47e3db8a078521a2fc",
-    "last_updated": "2026-12-16T10:00:02.000Z",
+    "last_updated": "2026-12-17T04:00:02.000Z",
     "packageCount": 2,
     "packages": {
       "jp.hinasense.liltoon.freak": {
@@ -175525,8 +175901,8 @@
     "name": "LogicCuteGuy VPM Listing",
     "id": "com.logiccuteguy.vpm",
     "author": "LogicCuteGuy",
-    "hash": "c16c46b23f240e3cb3c6cbf8da02354f02fdd0081af449f4873bc3f25a4033a9",
-    "last_updated": "2026-12-10T01:56:07.000Z",
+    "hash": "b5e229f19d999e131091bd6990a479fadf3c4fcf61fb6477c4803bf9ea73c12a",
+    "last_updated": "2026-12-17T01:15:46.000Z",
     "packageCount": 13,
     "packages": {
       "com.logiccuteguy.blendproperty": {
@@ -175560,36 +175936,12 @@
               "com.unity.ugui": "1.0.0"
             }
           },
-          "0.2.0": {
-            "version": "0.2.0",
+          "0.3.0": {
+            "version": "0.3.0",
             "name": "com.logiccuteguy.blendproperty",
             "displayName": "Blend Property",
             "description": "Blender-style mesh modifiers and GPU physics for standalone Unity games and VRChat worlds. Bake meshes or run live modifiers, cloth, fluids, hair, particles and paint. Optional ProBuilder and UdonSharp integration.",
-            "url": "https://github.com/LogicCuteGuy/BlendProperty/releases/download/v0.2.0/com.logiccuteguy.blendproperty-0.2.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.unity.ugui": "1.0.0"
-            }
-          },
-          "0.2.1": {
-            "version": "0.2.1",
-            "name": "com.logiccuteguy.blendproperty",
-            "displayName": "Blend Property",
-            "description": "Blender-style mesh modifiers and GPU physics for standalone Unity games and VRChat worlds. Bake meshes or run live modifiers, cloth, fluids, hair, particles and paint. Optional ProBuilder and UdonSharp integration.",
-            "url": "https://github.com/LogicCuteGuy/BlendProperty/releases/download/v0.2.1/com.logiccuteguy.blendproperty-0.2.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.unity.ugui": "1.0.0"
-            }
-          },
-          "0.2.2": {
-            "version": "0.2.2",
-            "name": "com.logiccuteguy.blendproperty",
-            "displayName": "Blend Property",
-            "description": "Blender-style mesh modifiers and GPU physics for standalone Unity games and VRChat worlds. Bake meshes or run live modifiers, cloth, fluids, hair, particles and paint. Optional ProBuilder and UdonSharp integration.",
-            "url": "https://github.com/LogicCuteGuy/BlendProperty/releases/download/v0.2.2/com.logiccuteguy.blendproperty-0.2.2.zip",
+            "url": "https://github.com/LogicCuteGuy/BlendProperty/releases/download/v0.3.0/com.logiccuteguy.blendproperty-0.3.0.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -175608,12 +175960,24 @@
               "com.unity.ugui": "1.0.0"
             }
           },
-          "0.3.0": {
-            "version": "0.3.0",
+          "0.2.0": {
+            "version": "0.2.0",
             "name": "com.logiccuteguy.blendproperty",
             "displayName": "Blend Property",
             "description": "Blender-style mesh modifiers and GPU physics for standalone Unity games and VRChat worlds. Bake meshes or run live modifiers, cloth, fluids, hair, particles and paint. Optional ProBuilder and UdonSharp integration.",
-            "url": "https://github.com/LogicCuteGuy/BlendProperty/releases/download/v0.3.0/com.logiccuteguy.blendproperty-0.3.0.zip",
+            "url": "https://github.com/LogicCuteGuy/BlendProperty/releases/download/v0.2.0/com.logiccuteguy.blendproperty-0.2.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.unity.ugui": "1.0.0"
+            }
+          },
+          "0.2.2": {
+            "version": "0.2.2",
+            "name": "com.logiccuteguy.blendproperty",
+            "displayName": "Blend Property",
+            "description": "Blender-style mesh modifiers and GPU physics for standalone Unity games and VRChat worlds. Bake meshes or run live modifiers, cloth, fluids, hair, particles and paint. Optional ProBuilder and UdonSharp integration.",
+            "url": "https://github.com/LogicCuteGuy/BlendProperty/releases/download/v0.2.2/com.logiccuteguy.blendproperty-0.2.2.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -175629,6 +175993,18 @@
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {}
+          },
+          "0.2.1": {
+            "version": "0.2.1",
+            "name": "com.logiccuteguy.blendproperty",
+            "displayName": "Blend Property",
+            "description": "Blender-style mesh modifiers and GPU physics for standalone Unity games and VRChat worlds. Bake meshes or run live modifiers, cloth, fluids, hair, particles and paint. Optional ProBuilder and UdonSharp integration.",
+            "url": "https://github.com/LogicCuteGuy/BlendProperty/releases/download/v0.2.1/com.logiccuteguy.blendproperty-0.2.1.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.unity.ugui": "1.0.0"
+            }
           }
         }
       },
@@ -175637,18 +176013,18 @@
         "name": "com.logiccuteguy.clientnetsim",
         "displayName": "ClientSim Net",
         "description": "Multiplayer network simulator for VRChat ClientSim: remote puppet players, latency/jitter/loss, real RequestSerialization/OnDeserialization, network event targets and rate limits, ownership, late join, pickups with ObjectSync. Menu: VRChat SDK/ClientSim Net.",
-        "latestVersion": "0.1.3",
-        "versionCount": 4,
+        "latestVersion": "0.1.5",
+        "versionCount": 6,
         "keywords": [],
         "unity": "2022.3",
         "author": "LogicCuteGuy",
         "versions": {
-          "0.1.3": {
-            "version": "0.1.3",
+          "0.1.5": {
+            "version": "0.1.5",
             "name": "com.logiccuteguy.clientnetsim",
             "displayName": "ClientSim Net",
             "description": "Multiplayer network simulator for VRChat ClientSim: remote puppet players, latency/jitter/loss, real RequestSerialization/OnDeserialization, network event targets and rate limits, ownership, late join, pickups with ObjectSync. Menu: VRChat SDK/ClientSim Net.",
-            "url": "https://github.com/LogicCuteGuy/ClientSimNet/releases/download/0.1.3/com.logiccuteguy.clientnetsim-0.1.3.zip",
+            "url": "https://github.com/LogicCuteGuy/ClientSimNet/releases/download/0.1.5/com.logiccuteguy.clientnetsim-0.1.5.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -175661,6 +176037,30 @@
             "displayName": "ClientSim Net",
             "description": "Multiplayer network simulator for VRChat ClientSim: remote puppet players, latency/jitter/loss, real RequestSerialization/OnDeserialization, network event targets and rate limits, ownership, late join, pickups with ObjectSync. Menu: VRChat SDK/ClientSim Net.",
             "url": "https://github.com/LogicCuteGuy/ClientSimNet/releases/download/0.1.1/com.logiccuteguy.clientnetsim-0.1.1.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": ">=3.10.0"
+            }
+          },
+          "0.1.4": {
+            "version": "0.1.4",
+            "name": "com.logiccuteguy.clientnetsim",
+            "displayName": "ClientSim Net",
+            "description": "Multiplayer network simulator for VRChat ClientSim: remote puppet players, latency/jitter/loss, real RequestSerialization/OnDeserialization, network event targets and rate limits, ownership, late join, pickups with ObjectSync. Menu: VRChat SDK/ClientSim Net.",
+            "url": "https://github.com/LogicCuteGuy/ClientSimNet/releases/download/0.1.4/com.logiccuteguy.clientnetsim-0.1.4.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": ">=3.10.0"
+            }
+          },
+          "0.1.3": {
+            "version": "0.1.3",
+            "name": "com.logiccuteguy.clientnetsim",
+            "displayName": "ClientSim Net",
+            "description": "Multiplayer network simulator for VRChat ClientSim: remote puppet players, latency/jitter/loss, real RequestSerialization/OnDeserialization, network event targets and rate limits, ownership, late join, pickups with ObjectSync. Menu: VRChat SDK/ClientSim Net.",
+            "url": "https://github.com/LogicCuteGuy/ClientSimNet/releases/download/0.1.3/com.logiccuteguy.clientnetsim-0.1.3.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -175727,119 +176127,6 @@
           }
         }
       },
-      "com.logiccuteguy.digholeit": {
-        "id": "com.logiccuteguy.digholeit",
-        "name": "com.logiccuteguy.digholeit",
-        "displayName": "DigHoleIt - Diggable Voxel Terrain",
-        "description": "Digger-style diggable terrain. Bakes Dig Zones over Unity Terrain into a quantized SDF grid and meshes it with Surface Nets. Dig, add and paint terrain layers at runtime or with Terrain-style brushes in the editor. Ships a VRChat (UdonSharp) runtime with networked edits and late-joiner replay, plus a plain C# runtime for standalone games.",
-        "latestVersion": "0.7.2",
-        "versionCount": 7,
-        "keywords": [
-          "terrain",
-          "voxel",
-          "dig",
-          "digger",
-          "surface nets",
-          "vrchat",
-          "udonsharp"
-        ],
-        "unity": "2022.3",
-        "author": {
-          "name": "LogicCuteGuy",
-          "url": "https://github.com/LogicCuteGuy"
-        },
-        "versions": {
-          "0.7.2": {
-            "version": "0.7.2",
-            "name": "com.logiccuteguy.digholeit",
-            "displayName": "DigHoleIt - Diggable Voxel Terrain",
-            "description": "Digger-style diggable terrain. Bakes Dig Zones over Unity Terrain into a quantized SDF grid and meshes it with Surface Nets. Dig, add and paint terrain layers at runtime or with Terrain-style brushes in the editor. Ships a VRChat (UdonSharp) runtime with networked edits and late-joiner replay, plus a plain C# runtime for standalone games.",
-            "url": "https://github.com/LogicCuteGuy/DigHoleIt/releases/download/v0.7.2/com.logiccuteguy.digholeit-0.7.2.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.worlds": "3.x.x >=3.10.5"
-            }
-          },
-          "0.5.0": {
-            "version": "0.5.0",
-            "name": "com.logiccuteguy.digholeit",
-            "displayName": "DigHoleIt - Diggable Voxel Terrain",
-            "description": "Digger-style diggable terrain. Bakes Dig Zones over Unity Terrain into a quantized SDF grid and meshes it with Surface Nets. Dig, add and paint terrain layers at runtime or with Terrain-style brushes in the editor. Ships a VRChat (UdonSharp) runtime with networked edits and late-joiner replay, plus a plain C# runtime for standalone games.",
-            "url": "https://github.com/LogicCuteGuy/DigHoleIt/releases/download/v0.5.0/com.logiccuteguy.digholeit-0.5.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.worlds": "3.10.5",
-              "com.logiccuteguy.lcgudonsharp": ">=0.3.4"
-            }
-          },
-          "0.4.0": {
-            "version": "0.4.0",
-            "name": "com.logiccuteguy.digholeit",
-            "displayName": "DigHoleIt - Diggable Voxel Terrain",
-            "description": "Digger-style diggable terrain. Bakes Dig Zones over Unity Terrain into a quantized SDF grid and meshes it with Surface Nets. Dig, add and paint terrain layers at runtime or with Terrain-style brushes in the editor. Ships a VRChat (UdonSharp) runtime with networked edits and late-joiner replay, plus a plain C# runtime for standalone games.",
-            "url": "https://github.com/LogicCuteGuy/DigHoleIt/releases/download/v0.4.0/com.logiccuteguy.digholeit-0.4.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.worlds": "3.10.5",
-              "com.logiccuteguy.lcgudonsharp": ">=0.3.4"
-            }
-          },
-          "0.6.1": {
-            "version": "0.6.1",
-            "name": "com.logiccuteguy.digholeit",
-            "displayName": "DigHoleIt - Diggable Voxel Terrain",
-            "description": "Digger-style diggable terrain. Bakes Dig Zones over Unity Terrain into a quantized SDF grid and meshes it with Surface Nets. Dig, add and paint terrain layers at runtime or with Terrain-style brushes in the editor. Ships a VRChat (UdonSharp) runtime with networked edits and late-joiner replay, plus a plain C# runtime for standalone games.",
-            "url": "https://github.com/LogicCuteGuy/DigHoleIt/releases/download/v0.6.1/com.logiccuteguy.digholeit-0.6.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.worlds": "3.10.5",
-              "com.logiccuteguy.lcgudonsharp": ">=0.3.4"
-            }
-          },
-          "0.7.1": {
-            "version": "0.7.1",
-            "name": "com.logiccuteguy.digholeit",
-            "displayName": "DigHoleIt - Diggable Voxel Terrain",
-            "description": "Digger-style diggable terrain. Bakes Dig Zones over Unity Terrain into a quantized SDF grid and meshes it with Surface Nets. Dig, add and paint terrain layers at runtime or with Terrain-style brushes in the editor. Ships a VRChat (UdonSharp) runtime with networked edits and late-joiner replay, plus a plain C# runtime for standalone games.",
-            "url": "https://github.com/LogicCuteGuy/DigHoleIt/releases/download/v0.7.1/com.logiccuteguy.digholeit-0.7.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.worlds": "3.10.5"
-            }
-          },
-          "0.7.0": {
-            "version": "0.7.0",
-            "name": "com.logiccuteguy.digholeit",
-            "displayName": "DigHoleIt - Diggable Voxel Terrain",
-            "description": "Digger-style diggable terrain. Bakes Dig Zones over Unity Terrain into a quantized SDF grid and meshes it with Surface Nets. Dig, add and paint terrain layers at runtime or with Terrain-style brushes in the editor. Ships a VRChat (UdonSharp) runtime with networked edits and late-joiner replay, plus a plain C# runtime for standalone games.",
-            "url": "https://github.com/LogicCuteGuy/DigHoleIt/releases/download/v0.7.0/com.logiccuteguy.digholeit-0.7.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.worlds": "3.10.5",
-              "com.logiccuteguy.lcgudonsharp": ">=0.3.4"
-            }
-          },
-          "0.6.0": {
-            "version": "0.6.0",
-            "name": "com.logiccuteguy.digholeit",
-            "displayName": "DigHoleIt - Diggable Voxel Terrain",
-            "description": "Digger-style diggable terrain. Bakes Dig Zones over Unity Terrain into a quantized SDF grid and meshes it with Surface Nets. Dig, add and paint terrain layers at runtime or with Terrain-style brushes in the editor. Ships a VRChat (UdonSharp) runtime with networked edits and late-joiner replay, plus a plain C# runtime for standalone games.",
-            "url": "https://github.com/LogicCuteGuy/DigHoleIt/releases/download/v0.6.0/com.logiccuteguy.digholeit-0.6.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.worlds": "3.10.5",
-              "com.logiccuteguy.lcgudonsharp": ">=0.3.4"
-            }
-          }
-        }
-      },
       "com.logiccuteguy.lcgnetwork": {
         "id": "com.logiccuteguy.lcgnetwork",
         "name": "com.logiccuteguy.lcgnetwork",
@@ -175871,6 +176158,119 @@
             "unity": "2022.3",
             "vpmDependencies": {
               "com.vrchat.worlds": "3.x.x >=3.8.1"
+            }
+          }
+        }
+      },
+      "com.logiccuteguy.digholeit": {
+        "id": "com.logiccuteguy.digholeit",
+        "name": "com.logiccuteguy.digholeit",
+        "displayName": "DigHoleIt - Diggable Voxel Terrain",
+        "description": "Digger-style diggable terrain. Bakes Dig Zones over Unity Terrain into a quantized SDF grid and meshes it with Surface Nets. Dig, add and paint terrain layers at runtime or with Terrain-style brushes in the editor. Ships a VRChat (UdonSharp) runtime with networked edits and late-joiner replay, plus a plain C# runtime for standalone games.",
+        "latestVersion": "0.6.0",
+        "versionCount": 7,
+        "keywords": [
+          "terrain",
+          "voxel",
+          "dig",
+          "digger",
+          "surface nets",
+          "vrchat",
+          "udonsharp"
+        ],
+        "unity": "2022.3",
+        "author": {
+          "name": "LogicCuteGuy",
+          "url": "https://github.com/LogicCuteGuy"
+        },
+        "versions": {
+          "0.6.0": {
+            "version": "0.6.0",
+            "name": "com.logiccuteguy.digholeit",
+            "displayName": "DigHoleIt - Diggable Voxel Terrain",
+            "description": "Digger-style diggable terrain. Bakes Dig Zones over Unity Terrain into a quantized SDF grid and meshes it with Surface Nets. Dig, add and paint terrain layers at runtime or with Terrain-style brushes in the editor. Ships a VRChat (UdonSharp) runtime with networked edits and late-joiner replay, plus a plain C# runtime for standalone games.",
+            "url": "https://github.com/LogicCuteGuy/DigHoleIt/releases/download/v0.6.0/com.logiccuteguy.digholeit-0.6.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": "3.10.5",
+              "com.logiccuteguy.lcgudonsharp": ">=0.3.4"
+            }
+          },
+          "0.7.1": {
+            "version": "0.7.1",
+            "name": "com.logiccuteguy.digholeit",
+            "displayName": "DigHoleIt - Diggable Voxel Terrain",
+            "description": "Digger-style diggable terrain. Bakes Dig Zones over Unity Terrain into a quantized SDF grid and meshes it with Surface Nets. Dig, add and paint terrain layers at runtime or with Terrain-style brushes in the editor. Ships a VRChat (UdonSharp) runtime with networked edits and late-joiner replay, plus a plain C# runtime for standalone games.",
+            "url": "https://github.com/LogicCuteGuy/DigHoleIt/releases/download/v0.7.1/com.logiccuteguy.digholeit-0.7.1.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": "3.10.5"
+            }
+          },
+          "0.7.2": {
+            "version": "0.7.2",
+            "name": "com.logiccuteguy.digholeit",
+            "displayName": "DigHoleIt - Diggable Voxel Terrain",
+            "description": "Digger-style diggable terrain. Bakes Dig Zones over Unity Terrain into a quantized SDF grid and meshes it with Surface Nets. Dig, add and paint terrain layers at runtime or with Terrain-style brushes in the editor. Ships a VRChat (UdonSharp) runtime with networked edits and late-joiner replay, plus a plain C# runtime for standalone games.",
+            "url": "https://github.com/LogicCuteGuy/DigHoleIt/releases/download/v0.7.2/com.logiccuteguy.digholeit-0.7.2.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": "3.x.x >=3.10.5"
+            }
+          },
+          "0.4.0": {
+            "version": "0.4.0",
+            "name": "com.logiccuteguy.digholeit",
+            "displayName": "DigHoleIt - Diggable Voxel Terrain",
+            "description": "Digger-style diggable terrain. Bakes Dig Zones over Unity Terrain into a quantized SDF grid and meshes it with Surface Nets. Dig, add and paint terrain layers at runtime or with Terrain-style brushes in the editor. Ships a VRChat (UdonSharp) runtime with networked edits and late-joiner replay, plus a plain C# runtime for standalone games.",
+            "url": "https://github.com/LogicCuteGuy/DigHoleIt/releases/download/v0.4.0/com.logiccuteguy.digholeit-0.4.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": "3.10.5",
+              "com.logiccuteguy.lcgudonsharp": ">=0.3.4"
+            }
+          },
+          "0.6.1": {
+            "version": "0.6.1",
+            "name": "com.logiccuteguy.digholeit",
+            "displayName": "DigHoleIt - Diggable Voxel Terrain",
+            "description": "Digger-style diggable terrain. Bakes Dig Zones over Unity Terrain into a quantized SDF grid and meshes it with Surface Nets. Dig, add and paint terrain layers at runtime or with Terrain-style brushes in the editor. Ships a VRChat (UdonSharp) runtime with networked edits and late-joiner replay, plus a plain C# runtime for standalone games.",
+            "url": "https://github.com/LogicCuteGuy/DigHoleIt/releases/download/v0.6.1/com.logiccuteguy.digholeit-0.6.1.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": "3.10.5",
+              "com.logiccuteguy.lcgudonsharp": ">=0.3.4"
+            }
+          },
+          "0.5.0": {
+            "version": "0.5.0",
+            "name": "com.logiccuteguy.digholeit",
+            "displayName": "DigHoleIt - Diggable Voxel Terrain",
+            "description": "Digger-style diggable terrain. Bakes Dig Zones over Unity Terrain into a quantized SDF grid and meshes it with Surface Nets. Dig, add and paint terrain layers at runtime or with Terrain-style brushes in the editor. Ships a VRChat (UdonSharp) runtime with networked edits and late-joiner replay, plus a plain C# runtime for standalone games.",
+            "url": "https://github.com/LogicCuteGuy/DigHoleIt/releases/download/v0.5.0/com.logiccuteguy.digholeit-0.5.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": "3.10.5",
+              "com.logiccuteguy.lcgudonsharp": ">=0.3.4"
+            }
+          },
+          "0.7.0": {
+            "version": "0.7.0",
+            "name": "com.logiccuteguy.digholeit",
+            "displayName": "DigHoleIt - Diggable Voxel Terrain",
+            "description": "Digger-style diggable terrain. Bakes Dig Zones over Unity Terrain into a quantized SDF grid and meshes it with Surface Nets. Dig, add and paint terrain layers at runtime or with Terrain-style brushes in the editor. Ships a VRChat (UdonSharp) runtime with networked edits and late-joiner replay, plus a plain C# runtime for standalone games.",
+            "url": "https://github.com/LogicCuteGuy/DigHoleIt/releases/download/v0.7.0/com.logiccuteguy.digholeit-0.7.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": "3.10.5",
+              "com.logiccuteguy.lcgudonsharp": ">=0.3.4"
             }
           }
         }
@@ -175907,6 +176307,40 @@
             "vpmDependencies": {
               "com.vrchat.worlds": "3.x.x >=3.10.5",
               "com.logiccuteguy.streamdata": ">=0.0.1"
+            }
+          }
+        }
+      },
+      "com.logiccuteguy.streamdata": {
+        "id": "com.logiccuteguy.streamdata",
+        "name": "com.logiccuteguy.streamdata",
+        "displayName": "StreamData - Web Texture Streaming",
+        "description": "Streams a VRChat world's textures and lightmaps from the web after it loads, so the world ships only small fallbacks. Packs small textures into atlas pages (one download per page), loads nearest first, unloads far ones, and publishes the data to GitHub Pages or your own host on build. Extensible: other packages stream their own data through it (OpenWorld's Block layout).",
+        "latestVersion": "0.0.1",
+        "versionCount": 1,
+        "keywords": [
+          "streaming",
+          "textures",
+          "vrchat",
+          "udonsharp",
+          "web"
+        ],
+        "unity": "2022.3",
+        "author": {
+          "name": "LogicCuteGuy",
+          "url": "https://github.com/LogicCuteGuy"
+        },
+        "versions": {
+          "0.0.1": {
+            "version": "0.0.1",
+            "name": "com.logiccuteguy.streamdata",
+            "displayName": "StreamData - Web Texture Streaming",
+            "description": "Streams a VRChat world's textures and lightmaps from the web after it loads, so the world ships only small fallbacks. Packs small textures into atlas pages (one download per page), loads nearest first, unloads far ones, and publishes the data to GitHub Pages or your own host on build. Extensible: other packages stream their own data through it (OpenWorld's Block layout).",
+            "url": "https://github.com/LogicCuteGuy/StreamData/releases/download/0.0.1/com.logiccuteguy.streamdata-0.0.1.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": "3.x.x >=3.10.5"
             }
           }
         }
@@ -175970,16 +176404,17 @@
               "com.unity.scriptablebuildpipeline": "1.21.26"
             }
           },
-          "0.3.7": {
-            "version": "0.3.7",
+          "0.3.11": {
+            "version": "0.3.11",
             "name": "com.logiccuteguy.lcgudonsharp",
             "displayName": "LCGUdonSharp",
             "description": "Adds source-interface support to UdonSharp and installs the compiler inside LCGUdonSharp instead of VRChat Worlds.",
-            "url": "https://github.com/LogicCuteGuy/LCGUdonSharp/releases/download/0.3.7/com.logiccuteguy.lcgudonsharp-0.3.7.zip",
+            "url": "https://github.com/LogicCuteGuy/LCGUdonSharp/releases/download/0.3.11/com.logiccuteguy.lcgudonsharp-0.3.11.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
-              "com.vrchat.worlds": "3.10.5"
+              "com.vrchat.worlds": "3.10.5",
+              "com.unity.scriptablebuildpipeline": "1.21.26"
             }
           },
           "0.3.9": {
@@ -175994,29 +176429,16 @@
               "com.vrchat.worlds": "3.10.5"
             }
           },
-          "0.3.5": {
-            "version": "0.3.5",
+          "0.3.7": {
+            "version": "0.3.7",
             "name": "com.logiccuteguy.lcgudonsharp",
             "displayName": "LCGUdonSharp",
             "description": "Adds source-interface support to UdonSharp and installs the compiler inside LCGUdonSharp instead of VRChat Worlds.",
-            "url": "https://github.com/LogicCuteGuy/LCGUdonSharp/releases/download/0.3.5/com.logiccuteguy.lcgudonsharp-0.3.5.zip",
+            "url": "https://github.com/LogicCuteGuy/LCGUdonSharp/releases/download/0.3.7/com.logiccuteguy.lcgudonsharp-0.3.7.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
               "com.vrchat.worlds": "3.10.5"
-            }
-          },
-          "0.3.11": {
-            "version": "0.3.11",
-            "name": "com.logiccuteguy.lcgudonsharp",
-            "displayName": "LCGUdonSharp",
-            "description": "Adds source-interface support to UdonSharp and installs the compiler inside LCGUdonSharp instead of VRChat Worlds.",
-            "url": "https://github.com/LogicCuteGuy/LCGUdonSharp/releases/download/0.3.11/com.logiccuteguy.lcgudonsharp-0.3.11.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.worlds": "3.10.5",
-              "com.unity.scriptablebuildpipeline": "1.21.26"
             }
           },
           "0.3.8": {
@@ -176025,6 +176447,18 @@
             "displayName": "LCGUdonSharp",
             "description": "Adds source-interface support to UdonSharp and installs the compiler inside LCGUdonSharp instead of VRChat Worlds.",
             "url": "https://github.com/LogicCuteGuy/LCGUdonSharp/releases/download/0.3.8/com.logiccuteguy.lcgudonsharp-0.3.8.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": "3.10.5"
+            }
+          },
+          "0.2.0": {
+            "version": "0.2.0",
+            "name": "com.logiccuteguy.lcgudonsharp",
+            "displayName": "LCGUdonSharp",
+            "description": "Adds source-interface support to UdonSharp and installs the compiler inside LCGUdonSharp instead of VRChat Worlds.",
+            "url": "https://github.com/LogicCuteGuy/LCGUdonSharp/releases/download/0.2.0/com.logiccuteguy.lcgudonsharp-0.2.0.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -176067,24 +176501,24 @@
               "com.vrchat.worlds": "3.10.5"
             }
           },
-          "0.2.0": {
-            "version": "0.2.0",
-            "name": "com.logiccuteguy.lcgudonsharp",
-            "displayName": "LCGUdonSharp",
-            "description": "Adds source-interface support to UdonSharp and installs the compiler inside LCGUdonSharp instead of VRChat Worlds.",
-            "url": "https://github.com/LogicCuteGuy/LCGUdonSharp/releases/download/0.2.0/com.logiccuteguy.lcgudonsharp-0.2.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.worlds": "3.10.5"
-            }
-          },
           "0.3.2": {
             "version": "0.3.2",
             "name": "com.logiccuteguy.lcgudonsharp",
             "displayName": "LCGUdonSharp",
             "description": "Adds source-interface support to UdonSharp and installs the compiler inside LCGUdonSharp instead of VRChat Worlds.",
             "url": "https://github.com/LogicCuteGuy/LCGUdonSharp/releases/download/0.3.2/com.logiccuteguy.lcgudonsharp-0.3.2.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": "3.10.5"
+            }
+          },
+          "0.3.5": {
+            "version": "0.3.5",
+            "name": "com.logiccuteguy.lcgudonsharp",
+            "displayName": "LCGUdonSharp",
+            "description": "Adds source-interface support to UdonSharp and installs the compiler inside LCGUdonSharp instead of VRChat Worlds.",
+            "url": "https://github.com/LogicCuteGuy/LCGUdonSharp/releases/download/0.3.5/com.logiccuteguy.lcgudonsharp-0.3.5.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -176120,110 +176554,6 @@
             "zipSha256": null,
             "unity": "2019.4",
             "vpmDependencies": {}
-          }
-        }
-      },
-      "com.logiccuteguy.streamdata": {
-        "id": "com.logiccuteguy.streamdata",
-        "name": "com.logiccuteguy.streamdata",
-        "displayName": "StreamData - Web Texture Streaming",
-        "description": "Streams a VRChat world's textures and lightmaps from the web after it loads, so the world ships only small fallbacks. Packs small textures into atlas pages (one download per page), loads nearest first, unloads far ones, and publishes the data to GitHub Pages or your own host on build. Extensible: other packages stream their own data through it (OpenWorld's Block layout).",
-        "latestVersion": "0.0.1",
-        "versionCount": 1,
-        "keywords": [
-          "streaming",
-          "textures",
-          "vrchat",
-          "udonsharp",
-          "web"
-        ],
-        "unity": "2022.3",
-        "author": {
-          "name": "LogicCuteGuy",
-          "url": "https://github.com/LogicCuteGuy"
-        },
-        "versions": {
-          "0.0.1": {
-            "version": "0.0.1",
-            "name": "com.logiccuteguy.streamdata",
-            "displayName": "StreamData - Web Texture Streaming",
-            "description": "Streams a VRChat world's textures and lightmaps from the web after it loads, so the world ships only small fallbacks. Packs small textures into atlas pages (one download per page), loads nearest first, unloads far ones, and publishes the data to GitHub Pages or your own host on build. Extensible: other packages stream their own data through it (OpenWorld's Block layout).",
-            "url": "https://github.com/LogicCuteGuy/StreamData/releases/download/0.0.1/com.logiccuteguy.streamdata-0.0.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.worlds": "3.x.x >=3.10.5"
-            }
-          }
-        }
-      },
-      "com.logiccuteguy.uihud": {
-        "id": "com.logiccuteguy.uihud",
-        "name": "com.logiccuteguy.uihud",
-        "displayName": "UIHUD",
-        "description": "HUD + slide-in menus and UI widgets for VRChat worlds and standalone Unity games. Works on VR, desktop and mobile.",
-        "latestVersion": "0.2.0",
-        "versionCount": 4,
-        "keywords": [
-          "vrchat",
-          "udonsharp",
-          "ui",
-          "hud",
-          "menu",
-          "game"
-        ],
-        "unity": "2022.3",
-        "author": {
-          "name": "LogicCuteGuy"
-        },
-        "versions": {
-          "0.2.0": {
-            "version": "0.2.0",
-            "name": "com.logiccuteguy.uihud",
-            "displayName": "UIHUD",
-            "description": "HUD + slide-in menus and UI widgets for VRChat worlds and standalone Unity games. Works on VR, desktop and mobile.",
-            "url": "https://github.com/LogicCuteGuy/UIHUD/releases/download/0.2.0/com.logiccuteguy.uihud-0.2.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.worlds": "3.x.x >=3.10.5"
-            }
-          },
-          "0.1.2": {
-            "version": "0.1.2",
-            "name": "com.logiccuteguy.uihud",
-            "displayName": "UIHUD",
-            "description": "HUD + slide-in menus and UI widgets for VRChat worlds and standalone Unity games. Works on VR, desktop and mobile.",
-            "url": "https://github.com/LogicCuteGuy/UIHUD/releases/download/0.1.2/com.logiccuteguy.uihud-0.1.2.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.worlds": "3.x.x >=3.10.5"
-            }
-          },
-          "0.1.1": {
-            "version": "0.1.1",
-            "name": "com.logiccuteguy.uihud",
-            "displayName": "UIHUD",
-            "description": "HUD + slide-in menus and UI widgets for VRChat worlds and standalone Unity games. Works on VR, desktop and mobile.",
-            "url": "https://github.com/LogicCuteGuy/UIHUD/releases/download/0.1.1/com.logiccuteguy.uihud-0.1.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.worlds": "3.10.5"
-            }
-          },
-          "0.1.0": {
-            "version": "0.1.0",
-            "name": "com.logiccuteguy.uihud",
-            "displayName": "UIHUD",
-            "description": "HUD + slide-in menus and UI widgets for VRChat worlds and standalone Unity games. Works on VR, desktop and mobile.",
-            "url": "https://github.com/LogicCuteGuy/UIHUD/releases/download/0.1.0/com.logiccuteguy.uihud-0.1.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.worlds": "3.10.5"
-            }
           }
         }
       },
@@ -176268,111 +176598,72 @@
           }
         }
       },
-      "com.logiccuteguy.wasm2hlsl": {
-        "id": "com.logiccuteguy.wasm2hlsl",
-        "name": "com.logiccuteguy.wasm2hlsl",
-        "displayName": "WASM2HLSL for UdonSharp",
-        "description": "Converts WebAssembly modules into HLSL shaders and runs them on the GPU from UdonSharp via Blit + async GPU readback.",
-        "latestVersion": "0.2.3",
-        "versionCount": 7,
+      "com.logiccuteguy.uihud": {
+        "id": "com.logiccuteguy.uihud",
+        "name": "com.logiccuteguy.uihud",
+        "displayName": "UIHUD",
+        "description": "HUD + slide-in menus and UI widgets for VRChat worlds and standalone Unity games. Works on VR, desktop and mobile.",
+        "latestVersion": "0.1.2",
+        "versionCount": 4,
         "keywords": [
-          "wasm",
-          "webassembly",
-          "hlsl",
-          "shader",
-          "gpgpu",
+          "vrchat",
           "udonsharp",
-          "vrchat"
+          "ui",
+          "hud",
+          "menu",
+          "game"
         ],
         "unity": "2022.3",
         "author": {
           "name": "LogicCuteGuy"
         },
         "versions": {
-          "0.2.3": {
-            "version": "0.2.3",
-            "name": "com.logiccuteguy.wasm2hlsl",
-            "displayName": "WASM2HLSL for UdonSharp",
-            "description": "Converts WebAssembly modules into HLSL shaders and runs them on the GPU from UdonSharp via Blit + async GPU readback.",
-            "url": "https://github.com/LogicCuteGuy/WASM2HLSL/releases/download/0.2.3/com.logiccuteguy.wasm2hlsl-0.2.3.zip",
+          "0.1.2": {
+            "version": "0.1.2",
+            "name": "com.logiccuteguy.uihud",
+            "displayName": "UIHUD",
+            "description": "HUD + slide-in menus and UI widgets for VRChat worlds and standalone Unity games. Works on VR, desktop and mobile.",
+            "url": "https://github.com/LogicCuteGuy/UIHUD/releases/download/0.1.2/com.logiccuteguy.uihud-0.1.2.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
               "com.vrchat.worlds": "3.x.x >=3.10.5"
             }
           },
-          "0.2.1": {
-            "version": "0.2.1",
-            "name": "com.logiccuteguy.wasm2hlsl",
-            "displayName": "WASM2HLSL for UdonSharp",
-            "description": "Converts WebAssembly modules into HLSL shaders and runs them on the GPU from UdonSharp via Blit + async GPU readback.",
-            "url": "https://github.com/LogicCuteGuy/WASM2HLSL/releases/download/0.2.1/com.logiccuteguy.wasm2hlsl-0.2.1.zip",
+          "0.1.0": {
+            "version": "0.1.0",
+            "name": "com.logiccuteguy.uihud",
+            "displayName": "UIHUD",
+            "description": "HUD + slide-in menus and UI widgets for VRChat worlds and standalone Unity games. Works on VR, desktop and mobile.",
+            "url": "https://github.com/LogicCuteGuy/UIHUD/releases/download/0.1.0/com.logiccuteguy.uihud-0.1.0.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
               "com.vrchat.worlds": "3.10.5"
             }
           },
-          "0.2.2": {
-            "version": "0.2.2",
-            "name": "com.logiccuteguy.wasm2hlsl",
-            "displayName": "WASM2HLSL for UdonSharp",
-            "description": "Converts WebAssembly modules into HLSL shaders and runs them on the GPU from UdonSharp via Blit + async GPU readback.",
-            "url": "https://github.com/LogicCuteGuy/WASM2HLSL/releases/download/0.2.2/com.logiccuteguy.wasm2hlsl-0.2.2.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.worlds": "3.x.x >=3.10.5"
-            }
-          },
-          "0.2.4": {
-            "version": "0.2.4",
-            "name": "com.logiccuteguy.wasm2hlsl",
-            "displayName": "WASM2HLSL for UdonSharp",
-            "description": "Converts WebAssembly modules into HLSL shaders and runs them on the GPU from UdonSharp via Blit + async GPU readback.",
-            "url": "https://github.com/LogicCuteGuy/WASM2HLSL/releases/download/0.2.4/com.logiccuteguy.wasm2hlsl-0.2.4.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.worlds": "3.x.x >=3.10.5"
-            }
-          },
-          "0.2.5": {
-            "version": "0.2.5",
-            "name": "com.logiccuteguy.wasm2hlsl",
-            "displayName": "WASM2HLSL for UdonSharp",
-            "description": "Converts WebAssembly modules into HLSL shaders and runs them on the GPU from UdonSharp via Blit + async GPU readback.",
-            "url": "https://github.com/LogicCuteGuy/WASM2HLSL/releases/download/0.2.5/com.logiccuteguy.wasm2hlsl-0.2.5.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.worlds": "3.x.x >=3.10.5"
-            }
-          },
           "0.2.0": {
             "version": "0.2.0",
-            "name": "com.logiccuteguy.wasm2hlsl",
-            "displayName": "WASM2HLSL for LCGUdonSharp",
-            "description": "Converts WebAssembly modules into HLSL shaders and runs them on the GPU from UdonSharp (LCGUdonSharp) via Blit + async GPU readback.",
-            "url": "https://github.com/LogicCuteGuy/WASM2HLSL/releases/download/0.2.0/com.logiccuteguy.wasm2hlsl-0.2.0.zip",
+            "name": "com.logiccuteguy.uihud",
+            "displayName": "UIHUD",
+            "description": "HUD + slide-in menus and UI widgets for VRChat worlds and standalone Unity games. Works on VR, desktop and mobile.",
+            "url": "https://github.com/LogicCuteGuy/UIHUD/releases/download/0.2.0/com.logiccuteguy.uihud-0.2.0.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
-              "com.vrchat.worlds": "3.10.5",
-              "com.logiccuteguy.lcgudonsharp": ">=0.3.10"
+              "com.vrchat.worlds": "3.x.x >=3.10.5"
             }
           },
-          "0.1.0": {
-            "version": "0.1.0",
-            "name": "com.logiccuteguy.wasm2hlsl",
-            "displayName": "WASM2HLSL for LCGUdonSharp",
-            "description": "Converts WebAssembly modules into HLSL shaders and runs them on the GPU from UdonSharp (LCGUdonSharp) via Blit + async GPU readback.",
-            "url": "https://github.com/LogicCuteGuy/WASM2HLSL/releases/download/0.1.0/com.logiccuteguy.wasm2hlsl-0.1.0.zip",
+          "0.1.1": {
+            "version": "0.1.1",
+            "name": "com.logiccuteguy.uihud",
+            "displayName": "UIHUD",
+            "description": "HUD + slide-in menus and UI widgets for VRChat worlds and standalone Unity games. Works on VR, desktop and mobile.",
+            "url": "https://github.com/LogicCuteGuy/UIHUD/releases/download/0.1.1/com.logiccuteguy.uihud-0.1.1.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
-              "com.vrchat.worlds": "3.10.5",
-              "com.logiccuteguy.lcgudonsharp": ">=0.3.10"
+              "com.vrchat.worlds": "3.10.5"
             }
           }
         }
@@ -176408,6 +176699,115 @@
             "unity": "2022.3",
             "vpmDependencies": {
               "com.vrchat.worlds": "3.x.x >=3.10.5"
+            }
+          }
+        }
+      },
+      "com.logiccuteguy.wasm2hlsl": {
+        "id": "com.logiccuteguy.wasm2hlsl",
+        "name": "com.logiccuteguy.wasm2hlsl",
+        "displayName": "WASM2HLSL for UdonSharp",
+        "description": "Converts WebAssembly modules into HLSL shaders and runs them on the GPU from UdonSharp via Blit + async GPU readback.",
+        "latestVersion": "0.2.4",
+        "versionCount": 7,
+        "keywords": [
+          "wasm",
+          "webassembly",
+          "hlsl",
+          "shader",
+          "gpgpu",
+          "udonsharp",
+          "vrchat"
+        ],
+        "unity": "2022.3",
+        "author": {
+          "name": "LogicCuteGuy"
+        },
+        "versions": {
+          "0.2.4": {
+            "version": "0.2.4",
+            "name": "com.logiccuteguy.wasm2hlsl",
+            "displayName": "WASM2HLSL for UdonSharp",
+            "description": "Converts WebAssembly modules into HLSL shaders and runs them on the GPU from UdonSharp via Blit + async GPU readback.",
+            "url": "https://github.com/LogicCuteGuy/WASM2HLSL/releases/download/0.2.4/com.logiccuteguy.wasm2hlsl-0.2.4.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": "3.x.x >=3.10.5"
+            }
+          },
+          "0.2.3": {
+            "version": "0.2.3",
+            "name": "com.logiccuteguy.wasm2hlsl",
+            "displayName": "WASM2HLSL for UdonSharp",
+            "description": "Converts WebAssembly modules into HLSL shaders and runs them on the GPU from UdonSharp via Blit + async GPU readback.",
+            "url": "https://github.com/LogicCuteGuy/WASM2HLSL/releases/download/0.2.3/com.logiccuteguy.wasm2hlsl-0.2.3.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": "3.x.x >=3.10.5"
+            }
+          },
+          "0.2.2": {
+            "version": "0.2.2",
+            "name": "com.logiccuteguy.wasm2hlsl",
+            "displayName": "WASM2HLSL for UdonSharp",
+            "description": "Converts WebAssembly modules into HLSL shaders and runs them on the GPU from UdonSharp via Blit + async GPU readback.",
+            "url": "https://github.com/LogicCuteGuy/WASM2HLSL/releases/download/0.2.2/com.logiccuteguy.wasm2hlsl-0.2.2.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": "3.x.x >=3.10.5"
+            }
+          },
+          "0.2.5": {
+            "version": "0.2.5",
+            "name": "com.logiccuteguy.wasm2hlsl",
+            "displayName": "WASM2HLSL for UdonSharp",
+            "description": "Converts WebAssembly modules into HLSL shaders and runs them on the GPU from UdonSharp via Blit + async GPU readback.",
+            "url": "https://github.com/LogicCuteGuy/WASM2HLSL/releases/download/0.2.5/com.logiccuteguy.wasm2hlsl-0.2.5.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": "3.x.x >=3.10.5"
+            }
+          },
+          "0.2.1": {
+            "version": "0.2.1",
+            "name": "com.logiccuteguy.wasm2hlsl",
+            "displayName": "WASM2HLSL for UdonSharp",
+            "description": "Converts WebAssembly modules into HLSL shaders and runs them on the GPU from UdonSharp via Blit + async GPU readback.",
+            "url": "https://github.com/LogicCuteGuy/WASM2HLSL/releases/download/0.2.1/com.logiccuteguy.wasm2hlsl-0.2.1.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": "3.10.5"
+            }
+          },
+          "0.1.0": {
+            "version": "0.1.0",
+            "name": "com.logiccuteguy.wasm2hlsl",
+            "displayName": "WASM2HLSL for LCGUdonSharp",
+            "description": "Converts WebAssembly modules into HLSL shaders and runs them on the GPU from UdonSharp (LCGUdonSharp) via Blit + async GPU readback.",
+            "url": "https://github.com/LogicCuteGuy/WASM2HLSL/releases/download/0.1.0/com.logiccuteguy.wasm2hlsl-0.1.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": "3.10.5",
+              "com.logiccuteguy.lcgudonsharp": ">=0.3.10"
+            }
+          },
+          "0.2.0": {
+            "version": "0.2.0",
+            "name": "com.logiccuteguy.wasm2hlsl",
+            "displayName": "WASM2HLSL for LCGUdonSharp",
+            "description": "Converts WebAssembly modules into HLSL shaders and runs them on the GPU from UdonSharp (LCGUdonSharp) via Blit + async GPU readback.",
+            "url": "https://github.com/LogicCuteGuy/WASM2HLSL/releases/download/0.2.0/com.logiccuteguy.wasm2hlsl-0.2.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": "3.10.5",
+              "com.logiccuteguy.lcgudonsharp": ">=0.3.10"
             }
           }
         }
@@ -176733,7 +177133,7 @@
     "id": "net.maaaaa.vpm",
     "author": "Poyotoron",
     "hash": "45159b02bfc61b7a1b2c42cf8572e94112a34e893ad9642c4e2c72a854a7ed95",
-    "last_updated": "2026-12-07T12:02:20.000Z",
+    "last_updated": "2026-12-17T04:06:48.000Z",
     "packageCount": 6,
     "packages": {
       "net.maaaaa.asset-cleaner": {
@@ -181111,7 +181511,7 @@
     "id": "jp.mosin.vpm.public",
     "author": "ryoctrl",
     "hash": "05e0f13e58c7820887ef20c062b4157f2a67f9606f44ca754672f995ed626356",
-    "last_updated": "2026-11-24T04:31:09.000Z",
+    "last_updated": "2026-11-24T04:31:08.000Z",
     "packageCount": 2,
     "packages": {
       "jp.mosin.avatar-recolor": {
@@ -181211,8 +181611,8 @@
     "name": "bd_",
     "id": "dev.nadena.vpm",
     "author": "bd_",
-    "hash": "f5422f6f6b00d92431fe05848b6486c9cab33860b9197bc06fcbc2cb5dfb336f",
-    "last_updated": "2026-12-13T23:52:19.000Z",
+    "hash": "27b73f6bf419e33ab5ca3f47493419f03cf81df10ea62675bd4185e2dcf293c7",
+    "last_updated": "2026-12-17T01:38:40.000Z",
     "packageCount": 4,
     "packages": {
       "nadena.dev.misc-vrc-tools": {
@@ -181248,7 +181648,7 @@
         "displayName": "Modular Avatar",
         "description": null,
         "latestVersion": "0.8.0",
-        "versionCount": 211,
+        "versionCount": 212,
         "keywords": [],
         "unity": "2019.4",
         "author": {
@@ -183035,6 +183435,18 @@
             "unity": "2019.4",
             "vpmDependencies": {
               "com.vrchat.avatars": ">=3.1.9"
+            }
+          },
+          "1.20.0": {
+            "version": "1.20.0",
+            "name": "nadena.dev.modular-avatar",
+            "displayName": "Modular Avatar",
+            "description": "A suite of tools for assembling your avatar out of reusable components",
+            "url": "https://packages.vpm.nadena.dev/repositories/nadena.dev/packages/nadena.dev.modular-avatar/1.20.0/09dd6544f1c56f0e441c2ca2836e6ac227246c7303d57eaa301c9d3b3c10971b.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.15.0-beta.1 <2.0.0-a"
             }
           },
           "1.20.0-alpha.0": {
@@ -196988,8 +197400,8 @@
     "name": "pipipigiken Packages",
     "id": "jp.pipipigiken.vpm",
     "author": "orange3134",
-    "hash": "b6f403a0c14074a097993289172c46da4bb289f8ae3509fc561701bbbdc50f2c",
-    "last_updated": "2026-12-16T10:54:42.000Z",
+    "hash": "9a7161d8e766a936f6fcd72dc53db1da2cba653ec23a31baf9156c4f49c27d3c",
+    "last_updated": "2026-12-17T02:31:12.000Z",
     "packageCount": 3,
     "packages": {
       "jp.pipipigiken.mpavatar-package": {
@@ -197150,15 +197562,39 @@
         "id": "jp.pipipigiken.resopon",
         "name": "jp.pipipigiken.resopon",
         "displayName": "ResoPon",
-        "description": "Convert VRChat avatars to Resonite packages using the matching ResoPon.exe on Windows.",
-        "latestVersion": "1.0.0-alpha.1",
-        "versionCount": 1,
+        "description": "Convert VRChat avatars to Resonite packages on Windows. Includes ResoPon.exe.",
+        "latestVersion": "1.0.0-alpha.3",
+        "versionCount": 3,
         "keywords": [],
         "unity": "2022.3",
         "author": {
           "name": "orange3134"
         },
         "versions": {
+          "1.0.0-alpha.3": {
+            "version": "1.0.0-alpha.3",
+            "name": "jp.pipipigiken.resopon",
+            "displayName": "ResoPon",
+            "description": "Convert VRChat avatars to Resonite packages on Windows. Includes ResoPon.exe.",
+            "url": "https://github.com/orange3134/VRMtoResonitePackage/releases/download/v1.0.0-alpha.3/ResoPon.Unity-1.0.0-alpha.3.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.0.0"
+            }
+          },
+          "1.0.0-alpha.2": {
+            "version": "1.0.0-alpha.2",
+            "name": "jp.pipipigiken.resopon",
+            "displayName": "ResoPon",
+            "description": "Convert VRChat avatars to Resonite packages on Windows. Includes ResoPon.exe.",
+            "url": "https://github.com/orange3134/VRMtoResonitePackage/releases/download/v1.0.0-alpha.2/ResoPon.Unity-1.0.0-alpha.2.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.0.0"
+            }
+          },
           "1.0.0-alpha.1": {
             "version": "1.0.0-alpha.1",
             "name": "jp.pipipigiken.resopon",
@@ -197177,13 +197613,1993 @@
   },
   {
     "url": "https://vpm.pukosrv.net/",
-    "name": "Pukosrv VPM",
-    "id": "vpm.pukosrv.net",
+    "name": "Pukorufu Packages",
+    "id": "net.puk06.vpm",
     "author": "Pukorufu",
-    "hash": null,
+    "hash": "690690b4a4f491bb19a7d439dadfa9e5095058a4b87eda178a02443601f77ddf",
     "last_updated": "2026-08-01T16:09:53.410Z",
-    "packageCount": 0,
-    "packages": {}
+    "packageCount": 13,
+    "packages": {
+      "net.puk06.smiley-clip": {
+        "id": "net.puk06.smiley-clip",
+        "name": "net.puk06.smiley-clip",
+        "displayName": "SmileyClip",
+        "description": "シーン上で簡単にBlendShapeアニメーションを作成、編集することが出来るUnityの拡張エディター",
+        "latestVersion": "1.0.1",
+        "versionCount": 3,
+        "keywords": [],
+        "unity": "2022.3",
+        "author": {
+          "name": "Pukorufu",
+          "url": "https://github.com/puk06",
+          "email": "pukorufu@pukosrv.net"
+        },
+        "versions": {
+          "1.0.1": {
+            "version": "1.0.1",
+            "name": "net.puk06.smiley-clip",
+            "displayName": "SmileyClip",
+            "description": "シーン上で簡単にBlendShapeアニメーションを作成、編集することが出来るUnityの拡張エディター",
+            "url": "https://github.com/puk06/SmileyClip/releases/download/v1.0.1/net.puk06.smiley-clip-v1.0.1.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.2.0"
+            }
+          },
+          "1.0.2": {
+            "version": "1.0.2",
+            "name": "net.puk06.smiley-clip",
+            "displayName": "SmileyClip",
+            "description": "シーン上で簡単にBlendShapeアニメーションを作成、編集することが出来るUnityの拡張エディター",
+            "url": "https://github.com/puk06/SmileyClip/releases/download/v1.0.2/net.puk06.smiley-clip-v1.0.2.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.2.0"
+            }
+          },
+          "1.0.3": {
+            "version": "1.0.3",
+            "name": "net.puk06.smiley-clip",
+            "displayName": "SmileyClip",
+            "description": "シーン上で簡単にBlendShapeアニメーションを作成、編集することが出来るUnityの拡張エディター",
+            "url": "https://github.com/puk06/SmileyClip/releases/download/v1.0.3/net.puk06.smiley-clip-v1.0.3.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.2.0"
+            }
+          }
+        }
+      },
+      "net.puk06.material_cloner": {
+        "id": "net.puk06.material_cloner",
+        "name": "net.puk06.material_cloner",
+        "displayName": "MaterialCloner",
+        "description": "マテリアルがクローンされたオブジェクトを作成する拡張エディタ",
+        "latestVersion": "1.0.0",
+        "versionCount": 2,
+        "keywords": [],
+        "unity": "2022.3",
+        "author": {
+          "name": "Pukorufu",
+          "url": "https://github.com/puk06",
+          "email": "pukorufu@pukosrv.net"
+        },
+        "versions": {
+          "1.0.0": {
+            "version": "1.0.0",
+            "name": "net.puk06.material_cloner",
+            "displayName": "MaterialCloner",
+            "description": "マテリアルがクローンされたオブジェクトを作成する拡張エディタ",
+            "url": "https://github.com/puk06/MaterialCloner/releases/download/v1.0.0/net.puk06.material_cloner-v1.0.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {}
+          },
+          "1.0.1": {
+            "version": "1.0.1",
+            "name": "net.puk06.material_cloner",
+            "displayName": "MaterialCloner",
+            "description": "マテリアルがクローンされたオブジェクトを作成する拡張エディタ",
+            "url": "https://github.com/puk06/MaterialCloner/releases/download/v1.0.1/net.puk06.material_cloner-v1.0.1.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {}
+          }
+        }
+      },
+      "net.puk06.color-changer": {
+        "id": "net.puk06.color-changer",
+        "name": "net.puk06.color-changer",
+        "displayName": "Color Changer For Unity",
+        "description": "VRC Color Changer For Unity!",
+        "latestVersion": "1.0.0",
+        "versionCount": 53,
+        "keywords": [],
+        "unity": "2022.3",
+        "author": {
+          "name": "Pukorufu",
+          "url": "https://github.com/puk06",
+          "email": "pukorufu@pukosrv.net"
+        },
+        "versions": {
+          "1.0.0": {
+            "version": "1.0.0",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "VRC Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v1.0.0/net.puk06.color-changer-v1.0.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {}
+          },
+          "1.0.1": {
+            "version": "1.0.1",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "VRC Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v1.0.1/net.puk06.color-changer-v1.0.1.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {}
+          },
+          "1.0.2": {
+            "version": "1.0.2",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "VRC Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v1.0.2/net.puk06.color-changer-v1.0.2.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {}
+          },
+          "1.0.3": {
+            "version": "1.0.3",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "VRC Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v1.0.3/net.puk06.color-changer-v1.0.3.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {}
+          },
+          "1.1.0": {
+            "version": "1.1.0",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non Destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v1.1.0/net.puk06.color-changer-v1.1.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.1.1": {
+            "version": "1.1.1",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v1.1.1/net.puk06.color-changer-v1.1.1.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.2.0": {
+            "version": "1.2.0",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v1.2.0/net.puk06.color-changer-v1.2.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.2.1": {
+            "version": "1.2.1",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v1.2.1/net.puk06.color-changer-v1.2.1.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.3.0": {
+            "version": "1.3.0",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v1.3.0/net.puk06.color-changer-v1.3.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.4.0": {
+            "version": "1.4.0",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v1.4.0/net.puk06.color-changer-v1.4.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.5.0": {
+            "version": "1.5.0",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v1.5.0/net.puk06.color-changer-v1.5.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.5.1": {
+            "version": "1.5.1",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v1.5.1/net.puk06.color-changer-v1.5.1.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.5.2": {
+            "version": "1.5.2",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v1.5.2/net.puk06.color-changer-v1.5.2.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.5.3": {
+            "version": "1.5.3",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v1.5.3/net.puk06.color-changer-v1.5.3.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.6.0": {
+            "version": "1.6.0",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v1.6.0/net.puk06.color-changer-v1.6.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.0"
+            }
+          },
+          "1.7.0": {
+            "version": "1.7.0",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v1.7.0/net.puk06.color-changer-v1.7.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.0"
+            }
+          },
+          "1.8.0": {
+            "version": "1.8.0",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v1.8.0/net.puk06.color-changer-v1.8.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.0"
+            }
+          },
+          "1.9.0": {
+            "version": "1.9.0",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v1.9.0/net.puk06.color-changer-v1.9.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.0"
+            }
+          },
+          "1.10.0": {
+            "version": "1.10.0",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v1.10.0/net.puk06.color-changer-v1.10.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.0"
+            }
+          },
+          "1.10.1": {
+            "version": "1.10.1",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v1.10.1/net.puk06.color-changer-v1.10.1.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.0"
+            }
+          },
+          "1.10.2": {
+            "version": "1.10.2",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v1.10.2/net.puk06.color-changer-v1.10.2.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.0"
+            }
+          },
+          "1.10.3": {
+            "version": "1.10.3",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v1.10.3/net.puk06.color-changer-v1.10.3.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.0"
+            }
+          },
+          "1.10.4": {
+            "version": "1.10.4",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v1.10.4/net.puk06.color-changer-v1.10.4.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.0"
+            }
+          },
+          "1.10.5": {
+            "version": "1.10.5",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v1.10.5/net.puk06.color-changer-v1.10.5.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.0"
+            }
+          },
+          "1.10.6": {
+            "version": "1.10.6",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v1.10.6/net.puk06.color-changer-v1.10.6.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.0"
+            }
+          },
+          "1.10.7": {
+            "version": "1.10.7",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v1.10.7/net.puk06.color-changer-v1.10.7.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.0"
+            }
+          },
+          "1.10.8": {
+            "version": "1.10.8",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v1.10.8/net.puk06.color-changer-v1.10.8.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.0"
+            }
+          },
+          "1.10.9": {
+            "version": "1.10.9",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v1.10.9/net.puk06.color-changer-v1.10.9.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.0"
+            }
+          },
+          "1.10.10": {
+            "version": "1.10.10",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v1.10.10/net.puk06.color-changer-v1.10.10.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.1"
+            }
+          },
+          "1.10.11": {
+            "version": "1.10.11",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v1.10.11/net.puk06.color-changer-v1.10.11.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.1"
+            }
+          },
+          "1.10.12": {
+            "version": "1.10.12",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v1.10.12/net.puk06.color-changer-v1.10.12.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.1"
+            }
+          },
+          "1.10.13": {
+            "version": "1.10.13",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v1.10.13/net.puk06.color-changer-v1.10.13.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.1"
+            }
+          },
+          "2.0.0": {
+            "version": "2.0.0",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v2.0.0/net.puk06.color-changer-v2.0.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "2.0.1": {
+            "version": "2.0.1",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v2.0.1/net.puk06.color-changer-v2.0.1.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.1"
+            }
+          },
+          "2.0.2": {
+            "version": "2.0.2",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v2.0.2/net.puk06.color-changer-v2.0.2.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.1"
+            }
+          },
+          "2.0.3": {
+            "version": "2.0.3",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v2.0.3/net.puk06.color-changer-v2.0.3.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.1"
+            }
+          },
+          "2.0.4": {
+            "version": "2.0.4",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v2.0.4/net.puk06.color-changer-v2.0.4.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.1"
+            }
+          },
+          "2.0.5": {
+            "version": "2.0.5",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v2.0.5/net.puk06.color-changer-v2.0.5.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.1"
+            }
+          },
+          "2.0.6": {
+            "version": "2.0.6",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v2.0.6/net.puk06.color-changer-v2.0.6.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.1"
+            }
+          },
+          "2.0.7": {
+            "version": "2.0.7",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v2.0.7/net.puk06.color-changer-v2.0.7.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.1"
+            }
+          },
+          "2.0.8": {
+            "version": "2.0.8",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v2.0.8/net.puk06.color-changer-v2.0.8.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.1"
+            }
+          },
+          "2.0.9": {
+            "version": "2.0.9",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v2.0.9/net.puk06.color-changer-v2.0.9.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.1"
+            }
+          },
+          "2.0.10": {
+            "version": "2.0.10",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v2.0.10/net.puk06.color-changer-v2.0.10.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.1"
+            }
+          },
+          "2.0.11": {
+            "version": "2.0.11",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v2.0.11/net.puk06.color-changer-v2.0.11.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.1"
+            }
+          },
+          "2.0.12": {
+            "version": "2.0.12",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v2.0.12/net.puk06.color-changer-v2.0.12.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.1"
+            }
+          },
+          "2.0.13": {
+            "version": "2.0.13",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v2.0.13/net.puk06.color-changer-v2.0.13.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.1"
+            }
+          },
+          "2.1.0": {
+            "version": "2.1.0",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v2.1.0/net.puk06.color-changer-v2.1.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.1"
+            }
+          },
+          "2.1.1": {
+            "version": "2.1.1",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v2.1.1/net.puk06.color-changer-v2.1.1.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.1"
+            }
+          },
+          "2.1.2": {
+            "version": "2.1.2",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v2.1.2/net.puk06.color-changer-v2.1.2.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.1"
+            }
+          },
+          "2.1.3": {
+            "version": "2.1.3",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v2.1.3/net.puk06.color-changer-v2.1.3.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.1"
+            }
+          },
+          "2.1.4-beta.1": {
+            "version": "2.1.4-beta.1",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v2.1.4-beta.1/net.puk06.color-changer-v2.1.4-beta.1.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.1"
+            }
+          },
+          "2.1.4": {
+            "version": "2.1.4",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v2.1.4/net.puk06.color-changer-v2.1.4.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.1"
+            }
+          },
+          "2.2.0": {
+            "version": "2.2.0",
+            "name": "net.puk06.color-changer",
+            "displayName": "Color Changer For Unity",
+            "description": "Non-destructive Color Changer For Unity!",
+            "url": "https://github.com/puk06/Color-Changer-For-Unity/releases/download/v2.2.0/net.puk06.color-changer-v2.2.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0",
+              "net.puk06.texture-replacer": ">=1.0.1"
+            }
+          }
+        }
+      },
+      "net.puk06.tex-stack-editor": {
+        "id": "net.puk06.tex-stack-editor",
+        "name": "net.puk06.tex-stack-editor",
+        "displayName": "TexStackEditor",
+        "description": "An advanced layer-based texture editing and baking tool for VRChat avatars in Unity.",
+        "latestVersion": "1.0.0",
+        "versionCount": 21,
+        "keywords": [],
+        "unity": "2022.3",
+        "author": {
+          "name": "Pukorufu",
+          "url": "https://github.com/puk06",
+          "email": "pukorufu@pukosrv.net"
+        },
+        "versions": {
+          "1.0.0": {
+            "version": "1.0.0",
+            "name": "net.puk06.tex-stack-editor",
+            "displayName": "TexStackEditor",
+            "description": "An advanced layer-based texture editing and baking tool for VRChat avatars in Unity.",
+            "url": "https://github.com/puk06/TexStackEditor/releases/download/v1.0.0/net.puk06.tex-stack-editor-v1.0.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.0.1": {
+            "version": "1.0.1",
+            "name": "net.puk06.tex-stack-editor",
+            "displayName": "TexStackEditor",
+            "description": "An advanced layer-based texture editing and baking tool for VRChat avatars in Unity.",
+            "url": "https://github.com/puk06/TexStackEditor/releases/download/v1.0.1/net.puk06.tex-stack-editor-v1.0.1.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.0.2": {
+            "version": "1.0.2",
+            "name": "net.puk06.tex-stack-editor",
+            "displayName": "TexStackEditor",
+            "description": "An advanced layer-based texture editing and baking tool for VRChat avatars in Unity.",
+            "url": "https://github.com/puk06/TexStackEditor/releases/download/v1.0.2/net.puk06.tex-stack-editor-v1.0.2.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.0.3": {
+            "version": "1.0.3",
+            "name": "net.puk06.tex-stack-editor",
+            "displayName": "TexStackEditor",
+            "description": "An advanced layer-based texture editing and baking tool for VRChat avatars in Unity.",
+            "url": "https://github.com/puk06/TexStackEditor/releases/download/v1.0.3/net.puk06.tex-stack-editor-v1.0.3.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.0.4": {
+            "version": "1.0.4",
+            "name": "net.puk06.tex-stack-editor",
+            "displayName": "TexStackEditor",
+            "description": "An advanced layer-based texture editing and baking tool for VRChat avatars in Unity.",
+            "url": "https://github.com/puk06/TexStackEditor/releases/download/v1.0.4/net.puk06.tex-stack-editor-v1.0.4.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.0.5": {
+            "version": "1.0.5",
+            "name": "net.puk06.tex-stack-editor",
+            "displayName": "TexStackEditor",
+            "description": "An advanced layer-based texture editing and baking tool for VRChat avatars in Unity.",
+            "url": "https://github.com/puk06/TexStackEditor/releases/download/v1.0.5/net.puk06.tex-stack-editor-v1.0.5.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.1.0": {
+            "version": "1.1.0",
+            "name": "net.puk06.tex-stack-editor",
+            "displayName": "TexStackEditor",
+            "description": "An advanced layer-based texture editing and baking tool for VRChat avatars in Unity.",
+            "url": "https://github.com/puk06/TexStackEditor/releases/download/v1.1.0/net.puk06.tex-stack-editor-v1.1.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.1.1": {
+            "version": "1.1.1",
+            "name": "net.puk06.tex-stack-editor",
+            "displayName": "TexStackEditor",
+            "description": "An advanced layer-based texture editing and baking tool for VRChat avatars in Unity.",
+            "url": "https://github.com/puk06/TexStackEditor/releases/download/v1.1.1/net.puk06.tex-stack-editor-v1.1.1.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.1.2": {
+            "version": "1.1.2",
+            "name": "net.puk06.tex-stack-editor",
+            "displayName": "TexStackEditor",
+            "description": "An advanced layer-based texture editing and baking tool for VRChat avatars in Unity.",
+            "url": "https://github.com/puk06/TexStackEditor/releases/download/v1.1.2/net.puk06.tex-stack-editor-v1.1.2.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.2.0": {
+            "version": "1.2.0",
+            "name": "net.puk06.tex-stack-editor",
+            "displayName": "TexStackEditor",
+            "description": "An advanced layer-based texture editing and baking tool for VRChat avatars in Unity.",
+            "url": "https://github.com/puk06/TexStackEditor/releases/download/v1.2.0/net.puk06.tex-stack-editor-v1.2.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.2.1": {
+            "version": "1.2.1",
+            "name": "net.puk06.tex-stack-editor",
+            "displayName": "TexStackEditor",
+            "description": "An advanced layer-based texture editing and baking tool for VRChat avatars in Unity.",
+            "url": "https://github.com/puk06/TexStackEditor/releases/download/v1.2.1/net.puk06.tex-stack-editor-v1.2.1.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.2.2": {
+            "version": "1.2.2",
+            "name": "net.puk06.tex-stack-editor",
+            "displayName": "TexStackEditor",
+            "description": "An advanced layer-based texture editing and baking tool for VRChat avatars in Unity.",
+            "url": "https://github.com/puk06/TexStackEditor/releases/download/v1.2.2/net.puk06.tex-stack-editor-v1.2.2.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.3.0": {
+            "version": "1.3.0",
+            "name": "net.puk06.tex-stack-editor",
+            "displayName": "TexStackEditor",
+            "description": "An advanced layer-based texture editing and baking tool for VRChat avatars in Unity.",
+            "url": "https://github.com/puk06/TexStackEditor/releases/download/v1.3.0/net.puk06.tex-stack-editor-v1.3.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.3.1": {
+            "version": "1.3.1",
+            "name": "net.puk06.tex-stack-editor",
+            "displayName": "TexStackEditor",
+            "description": "An advanced layer-based texture editing and baking tool for VRChat avatars in Unity.",
+            "url": "https://github.com/puk06/TexStackEditor/releases/download/v1.3.1/net.puk06.tex-stack-editor-v1.3.1.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.3.2": {
+            "version": "1.3.2",
+            "name": "net.puk06.tex-stack-editor",
+            "displayName": "TexStackEditor",
+            "description": "An advanced layer-based texture editing and baking tool for VRChat avatars in Unity.",
+            "url": "https://github.com/puk06/TexStackEditor/releases/download/v1.3.2/net.puk06.tex-stack-editor-v1.3.2.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.3.3": {
+            "version": "1.3.3",
+            "name": "net.puk06.tex-stack-editor",
+            "displayName": "TexStackEditor",
+            "description": "An advanced layer-based texture editing and baking tool for VRChat avatars in Unity.",
+            "url": "https://github.com/puk06/TexStackEditor/releases/download/v1.3.3/net.puk06.tex-stack-editor-v1.3.3.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.3.4": {
+            "version": "1.3.4",
+            "name": "net.puk06.tex-stack-editor",
+            "displayName": "TexStackEditor",
+            "description": "An advanced layer-based texture editing and baking tool for VRChat avatars in Unity.",
+            "url": "https://github.com/puk06/TexStackEditor/releases/download/v1.3.4/net.puk06.tex-stack-editor-v1.3.4.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.3.5-beta.1": {
+            "version": "1.3.5-beta.1",
+            "name": "net.puk06.tex-stack-editor",
+            "displayName": "TexStackEditor",
+            "description": "An advanced layer-based texture editing and baking tool for VRChat avatars in Unity.",
+            "url": "https://github.com/puk06/TexStackEditor/releases/download/v1.3.5-beta.1/net.puk06.tex-stack-editor-v1.3.5-beta.1.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.3.5": {
+            "version": "1.3.5",
+            "name": "net.puk06.tex-stack-editor",
+            "displayName": "TexStackEditor",
+            "description": "An advanced layer-based texture editing and baking tool for VRChat avatars in Unity.",
+            "url": "https://github.com/puk06/TexStackEditor/releases/download/v1.3.5/net.puk06.tex-stack-editor-v1.3.5.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.4.0": {
+            "version": "1.4.0",
+            "name": "net.puk06.tex-stack-editor",
+            "displayName": "TexStackEditor",
+            "description": "An advanced layer-based texture editing and baking tool for VRChat avatars in Unity.",
+            "url": "https://github.com/puk06/TexStackEditor/releases/download/v1.4.0/net.puk06.tex-stack-editor-v1.4.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.5.0": {
+            "version": "1.5.0",
+            "name": "net.puk06.tex-stack-editor",
+            "displayName": "TexStackEditor",
+            "description": "An advanced layer-based texture editing and baking tool for VRChat avatars in Unity.",
+            "url": "https://github.com/puk06/TexStackEditor/releases/download/v1.5.0/net.puk06.tex-stack-editor-v1.5.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          }
+        }
+      },
+      "net.puk06.udon-utils": {
+        "id": "net.puk06.udon-utils",
+        "name": "net.puk06.udon-utils",
+        "displayName": "UdonUtils",
+        "description": "Common Utility Functions for UdonSharp",
+        "latestVersion": "1.0.0",
+        "versionCount": 1,
+        "keywords": [],
+        "unity": "2022.3",
+        "author": {
+          "name": "Pukorufu",
+          "url": "https://github.com/puk06",
+          "email": "pukorufu@pukosrv.net"
+        },
+        "versions": {
+          "1.0.0": {
+            "version": "1.0.0",
+            "name": "net.puk06.udon-utils",
+            "displayName": "UdonUtils",
+            "description": "Common Utility Functions for UdonSharp",
+            "url": "https://github.com/puk06/UdonUtils/releases/download/v1.0.0/net.puk06.udon-utils-v1.0.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": ">=3.5.0"
+            }
+          }
+        }
+      },
+      "net.puk06.canvas-animation-system": {
+        "id": "net.puk06.canvas-animation-system",
+        "name": "net.puk06.canvas-animation-system",
+        "displayName": "Canvas Animation System",
+        "description": "Easy-to-use animation system for Unity Canvas with UdonSharp.",
+        "latestVersion": "0.0.1",
+        "versionCount": 6,
+        "keywords": [],
+        "unity": "2022.3",
+        "author": {
+          "name": "Pukorufu",
+          "url": "https://github.com/puk06",
+          "email": "pukorufu@pukosrv.net"
+        },
+        "versions": {
+          "0.0.1": {
+            "version": "0.0.1",
+            "name": "net.puk06.canvas-animation-system",
+            "displayName": "Canvas Animation System",
+            "description": "Easy-to-use animation system for Unity Canvas with UdonSharp.",
+            "url": "https://github.com/puk06/CanvasAnimationSystem/releases/download/v0.0.1/net.puk06.canvas-animation-system-v0.0.1.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": ">=3.5.0",
+              "net.puk06.udon-utils": ">=1.0.0"
+            }
+          },
+          "0.1.0": {
+            "version": "0.1.0",
+            "name": "net.puk06.canvas-animation-system",
+            "displayName": "Canvas Animation System",
+            "description": "Easy-to-use animation system for Unity Canvas with UdonSharp.",
+            "url": "https://github.com/puk06/CanvasAnimationSystem/releases/download/v0.1.0/net.puk06.canvas-animation-system-v0.1.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": ">=3.5.0",
+              "net.puk06.udon-utils": ">=1.0.0"
+            }
+          },
+          "0.1.1": {
+            "version": "0.1.1",
+            "name": "net.puk06.canvas-animation-system",
+            "displayName": "Canvas Animation System",
+            "description": "Easy-to-use animation system for Unity Canvas with UdonSharp.",
+            "url": "https://github.com/puk06/CanvasAnimationSystem/releases/download/v0.1.1/net.puk06.canvas-animation-system-v0.1.1.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": ">=3.5.0",
+              "net.puk06.udon-utils": ">=1.0.0"
+            }
+          },
+          "0.1.2": {
+            "version": "0.1.2",
+            "name": "net.puk06.canvas-animation-system",
+            "displayName": "Canvas Animation System",
+            "description": "Easy-to-use animation system for Unity Canvas with UdonSharp.",
+            "url": "https://github.com/puk06/CanvasAnimationSystem/releases/download/v0.1.2/net.puk06.canvas-animation-system-v0.1.2.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": ">=3.5.0",
+              "net.puk06.udon-utils": ">=1.0.0"
+            }
+          },
+          "0.2.0": {
+            "version": "0.2.0",
+            "name": "net.puk06.canvas-animation-system",
+            "displayName": "Canvas Animation System",
+            "description": "Easy-to-use animation system for Unity Canvas with UdonSharp.",
+            "url": "https://github.com/puk06/CanvasAnimationSystem/releases/download/v0.2.0/net.puk06.canvas-animation-system-v0.2.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": ">=3.5.0",
+              "net.puk06.udon-utils": ">=1.0.0"
+            }
+          },
+          "0.3.1": {
+            "version": "0.3.1",
+            "name": "net.puk06.canvas-animation-system",
+            "displayName": "Canvas Animation System",
+            "description": "Easy-to-use animation system for Unity Canvas with UdonSharp.",
+            "url": "https://github.com/puk06/CanvasAnimationSystem/releases/download/v0.3.1/net.puk06.canvas-animation-system-v0.3.1.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": ">=3.5.0",
+              "net.puk06.udon-utils": ">=1.0.0"
+            }
+          }
+        }
+      },
+      "net.puk06.texture-replacer": {
+        "id": "net.puk06.texture-replacer",
+        "name": "net.puk06.texture-replacer",
+        "displayName": "Puko's Texture Replacer",
+        "description": "Puko's Non-Destructive Texture Replacer",
+        "latestVersion": "1.0.0",
+        "versionCount": 13,
+        "keywords": [],
+        "unity": "2022.3",
+        "author": {
+          "name": "Pukorufu",
+          "url": "https://github.com/puk06",
+          "email": "pukorufu@pukosrv.net"
+        },
+        "versions": {
+          "1.0.0": {
+            "version": "1.0.0",
+            "name": "net.puk06.texture-replacer",
+            "displayName": "Puko's Texture Replacer",
+            "description": "Puko's Non-Destructive Texture Replacer",
+            "url": "https://github.com/puk06/Texture-Replacer/releases/download/v1.0.0/net.puk06.texture-replacer-v1.0.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.0.1": {
+            "version": "1.0.1",
+            "name": "net.puk06.texture-replacer",
+            "displayName": "Puko's Texture Replacer",
+            "description": "Puko's Non-Destructive Texture Replacer",
+            "url": "https://github.com/puk06/Texture-Replacer/releases/download/v1.0.1/net.puk06.texture-replacer-v1.0.1.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "2.0.0": {
+            "version": "2.0.0",
+            "name": "net.puk06.texture-replacer",
+            "displayName": "Puko's Texture Replacer",
+            "description": "Puko's Non-Destructive Texture Replacer",
+            "url": "https://github.com/puk06/Texture-Replacer/releases/download/v2.0.0/net.puk06.texture-replacer-v2.0.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "2.0.1": {
+            "version": "2.0.1",
+            "name": "net.puk06.texture-replacer",
+            "displayName": "Puko's Texture Replacer",
+            "description": "Puko's Non-Destructive Texture Replacer",
+            "url": "https://github.com/puk06/Texture-Replacer/releases/download/v2.0.1/net.puk06.texture-replacer-v2.0.1.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "2.0.2": {
+            "version": "2.0.2",
+            "name": "net.puk06.texture-replacer",
+            "displayName": "Puko's Texture Replacer",
+            "description": "Puko's Non-Destructive Texture Replacer",
+            "url": "https://github.com/puk06/Texture-Replacer/releases/download/v2.0.2/net.puk06.texture-replacer-v2.0.2.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "2.0.3": {
+            "version": "2.0.3",
+            "name": "net.puk06.texture-replacer",
+            "displayName": "Puko's Texture Replacer",
+            "description": "Puko's Non-Destructive Texture Replacer",
+            "url": "https://github.com/puk06/Texture-Replacer/releases/download/v2.0.3/net.puk06.texture-replacer-v2.0.3.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "2.0.4": {
+            "version": "2.0.4",
+            "name": "net.puk06.texture-replacer",
+            "displayName": "Puko's Texture Replacer",
+            "description": "Puko's Non-Destructive Texture Replacer",
+            "url": "https://github.com/puk06/Texture-Replacer/releases/download/v2.0.4/net.puk06.texture-replacer-v2.0.4.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "2.0.5": {
+            "version": "2.0.5",
+            "name": "net.puk06.texture-replacer",
+            "displayName": "Puko's Texture Replacer",
+            "description": "Puko's Non-Destructive Texture Replacer",
+            "url": "https://github.com/puk06/Texture-Replacer/releases/download/v2.0.5/net.puk06.texture-replacer-v2.0.5.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "2.0.6": {
+            "version": "2.0.6",
+            "name": "net.puk06.texture-replacer",
+            "displayName": "Puko's Texture Replacer",
+            "description": "Puko's Non-Destructive Texture Replacer",
+            "url": "https://github.com/puk06/Texture-Replacer/releases/download/v2.0.6/net.puk06.texture-replacer-v2.0.6.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "2.0.7": {
+            "version": "2.0.7",
+            "name": "net.puk06.texture-replacer",
+            "displayName": "Puko's Texture Replacer",
+            "description": "Puko's Non-Destructive Texture Replacer",
+            "url": "https://github.com/puk06/Texture-Replacer/releases/download/v2.0.7/net.puk06.texture-replacer-v2.0.7.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "2.0.8": {
+            "version": "2.0.8",
+            "name": "net.puk06.texture-replacer",
+            "displayName": "Puko's Texture Replacer",
+            "description": "Puko's Non-Destructive Texture Replacer",
+            "url": "https://github.com/puk06/Texture-Replacer/releases/download/v2.0.8/net.puk06.texture-replacer-v2.0.8.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "2.0.9-beta.1": {
+            "version": "2.0.9-beta.1",
+            "name": "net.puk06.texture-replacer",
+            "displayName": "Puko's Texture Replacer",
+            "description": "Puko's Non-Destructive Texture Replacer",
+            "url": "https://github.com/puk06/Texture-Replacer/releases/download/v2.0.9-beta.1/net.puk06.texture-replacer-v2.0.9-beta.1.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "2.0.9": {
+            "version": "2.0.9",
+            "name": "net.puk06.texture-replacer",
+            "displayName": "Puko's Texture Replacer",
+            "description": "Puko's Non-Destructive Texture Replacer",
+            "url": "https://github.com/puk06/Texture-Replacer/releases/download/v2.0.9/net.puk06.texture-replacer-v2.0.9.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          }
+        }
+      },
+      "net.puk06.material-shadow-sync": {
+        "id": "net.puk06.material-shadow-sync",
+        "name": "net.puk06.material-shadow-sync",
+        "displayName": "Material Shadow Sync",
+        "description": "A tool for non-destructively synchronizing a material's shader shadow settings with other materials.",
+        "latestVersion": "1.0.0",
+        "versionCount": 5,
+        "keywords": [],
+        "unity": "2022.3",
+        "author": {
+          "name": "Pukorufu",
+          "url": "https://github.com/puk06",
+          "email": "pukorufu@pukosrv.net"
+        },
+        "versions": {
+          "1.0.0": {
+            "version": "1.0.0",
+            "name": "net.puk06.material-shadow-sync",
+            "displayName": "Material Shadow Sync",
+            "description": "A tool for non-destructively synchronizing a material's shader shadow settings with other materials.",
+            "url": "https://github.com/puk06/MaterialShadowSync/releases/download/v1.0.0/net.puk06.material-shadow-sync-v1.0.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.0.1": {
+            "version": "1.0.1",
+            "name": "net.puk06.material-shadow-sync",
+            "displayName": "Material Shadow Sync",
+            "description": "A tool for non-destructively synchronizing a material's shader shadow settings with other materials.",
+            "url": "https://github.com/puk06/MaterialShadowSync/releases/download/v1.0.1/net.puk06.material-shadow-sync-v1.0.1.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.0.2": {
+            "version": "1.0.2",
+            "name": "net.puk06.material-shadow-sync",
+            "displayName": "Material Shadow Sync",
+            "description": "A tool for non-destructively synchronizing a material's shader shadow settings with other materials.",
+            "url": "https://github.com/puk06/MaterialShadowSync/releases/download/v1.0.2/net.puk06.material-shadow-sync-v1.0.2.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.0.3": {
+            "version": "1.0.3",
+            "name": "net.puk06.material-shadow-sync",
+            "displayName": "Material Shadow Sync",
+            "description": "A tool for non-destructively synchronizing a material's shader shadow settings with other materials.",
+            "url": "https://github.com/puk06/MaterialShadowSync/releases/download/v1.0.3/net.puk06.material-shadow-sync-v1.0.3.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "net.puk06.material-property-sync-core": ">=1.0.0"
+            }
+          },
+          "1.0.4": {
+            "version": "1.0.4",
+            "name": "net.puk06.material-shadow-sync",
+            "displayName": "Material Shadow Sync",
+            "description": "A tool for non-destructively synchronizing a material's shader shadow settings with other materials.",
+            "url": "https://github.com/puk06/MaterialShadowSync/releases/download/v1.0.4/net.puk06.material-shadow-sync-v1.0.4.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "net.puk06.material-property-sync-core": ">=1.0.0"
+            }
+          }
+        }
+      },
+      "net.puk06.material-property-sync-core": {
+        "id": "net.puk06.material-property-sync-core",
+        "name": "net.puk06.material-property-sync-core",
+        "displayName": "Material Property Sync Core",
+        "description": "A abstract component for non-destructively synchronizing a material's property with other materials.",
+        "latestVersion": "1.0.0",
+        "versionCount": 11,
+        "keywords": [],
+        "unity": "2022.3",
+        "author": {
+          "name": "Pukorufu",
+          "url": "https://github.com/puk06",
+          "email": "pukorufu@pukosrv.net"
+        },
+        "versions": {
+          "1.0.0": {
+            "version": "1.0.0",
+            "name": "net.puk06.material-property-sync-core",
+            "displayName": "Material Property Sync Core",
+            "description": "A abstract component for non-destructively synchronizing a material's property with other materials.",
+            "url": "https://github.com/puk06/MaterialPropertySyncCore/releases/download/v1.0.0/net.puk06.material-property-sync-core-v1.0.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.0.1": {
+            "version": "1.0.1",
+            "name": "net.puk06.material-property-sync-core",
+            "displayName": "Material Property Sync Core",
+            "description": "A abstract component for non-destructively synchronizing a material's property with other materials.",
+            "url": "https://github.com/puk06/MaterialPropertySyncCore/releases/download/v1.0.1/net.puk06.material-property-sync-core-v1.0.1.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.0.2": {
+            "version": "1.0.2",
+            "name": "net.puk06.material-property-sync-core",
+            "displayName": "Material Property Sync Core",
+            "description": "A abstract component for non-destructively synchronizing a material's property with other materials.",
+            "url": "https://github.com/puk06/MaterialPropertySyncCore/releases/download/v1.0.2/net.puk06.material-property-sync-core-v1.0.2.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.0.3": {
+            "version": "1.0.3",
+            "name": "net.puk06.material-property-sync-core",
+            "displayName": "Material Property Sync Core",
+            "description": "A abstract component for non-destructively synchronizing a material's property with other materials.",
+            "url": "https://github.com/puk06/MaterialPropertySyncCore/releases/download/v1.0.3/net.puk06.material-property-sync-core-v1.0.3.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.1.0": {
+            "version": "1.1.0",
+            "name": "net.puk06.material-property-sync-core",
+            "displayName": "Material Property Sync Core",
+            "description": "A abstract component for non-destructively synchronizing a material's property with other materials.",
+            "url": "https://github.com/puk06/MaterialPropertySyncCore/releases/download/v1.1.0/net.puk06.material-property-sync-core-v1.1.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.1.1": {
+            "version": "1.1.1",
+            "name": "net.puk06.material-property-sync-core",
+            "displayName": "Material Property Sync Core",
+            "description": "A abstract component for non-destructively synchronizing a material's property with other materials.",
+            "url": "https://github.com/puk06/MaterialPropertySyncCore/releases/download/v1.1.1/net.puk06.material-property-sync-core-v1.1.1.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.1.2": {
+            "version": "1.1.2",
+            "name": "net.puk06.material-property-sync-core",
+            "displayName": "Material Property Sync Core",
+            "description": "A abstract component for non-destructively synchronizing a material's property with other materials.",
+            "url": "https://github.com/puk06/MaterialPropertySyncCore/releases/download/v1.1.2/net.puk06.material-property-sync-core-v1.1.2.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.1.3": {
+            "version": "1.1.3",
+            "name": "net.puk06.material-property-sync-core",
+            "displayName": "Material Property Sync Core",
+            "description": "A abstract component for non-destructively synchronizing a material's property with other materials.",
+            "url": "https://github.com/puk06/MaterialPropertySyncCore/releases/download/v1.1.3/net.puk06.material-property-sync-core-v1.1.3.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.1.4-beta.1": {
+            "version": "1.1.4-beta.1",
+            "name": "net.puk06.material-property-sync-core",
+            "displayName": "Material Property Sync Core",
+            "description": "A abstract component for non-destructively synchronizing a material's property with other materials.",
+            "url": "https://github.com/puk06/MaterialPropertySyncCore/releases/download/v1.1.4-beta.1/net.puk06.material-property-sync-core-v1.1.4-beta.1.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.1.4": {
+            "version": "1.1.4",
+            "name": "net.puk06.material-property-sync-core",
+            "displayName": "Material Property Sync Core",
+            "description": "A abstract component for non-destructively synchronizing a material's property with other materials.",
+            "url": "https://github.com/puk06/MaterialPropertySyncCore/releases/download/v1.1.4/net.puk06.material-property-sync-core-v1.1.4.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
+          "1.1.5": {
+            "version": "1.1.5",
+            "name": "net.puk06.material-property-sync-core",
+            "displayName": "Material Property Sync Core",
+            "description": "A abstract component for non-destructively synchronizing a material's property with other materials.",
+            "url": "https://github.com/puk06/MaterialPropertySyncCore/releases/download/v1.1.5/net.puk06.material-property-sync-core-v1.1.5.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.5.0",
+              "com.vrchat.base": ">=3.5.0"
+            }
+          }
+        }
+      },
+      "net.puk06.hierarchy-markdown-divider": {
+        "id": "net.puk06.hierarchy-markdown-divider",
+        "name": "net.puk06.hierarchy-markdown-divider",
+        "displayName": "Hierarchy Markdown Divider",
+        "description": "HierarchyをMarkdownのタイトルのようにカテゴリ分けするエディタ拡張です。",
+        "latestVersion": "1.0.0",
+        "versionCount": 3,
+        "keywords": [],
+        "unity": "2022.3",
+        "author": {
+          "name": "Pukorufu",
+          "url": "https://github.com/puk06",
+          "email": "pukorufu@pukosrv.net"
+        },
+        "versions": {
+          "1.0.0": {
+            "version": "1.0.0",
+            "name": "net.puk06.hierarchy-markdown-divider",
+            "displayName": "Hierarchy Markdown Divider",
+            "description": "HierarchyをMarkdownのタイトルのようにカテゴリ分けするエディタ拡張です。",
+            "url": "https://github.com/puk06/HierarchyMarkdownDivider/releases/download/v1.0.0/net.puk06.hierarchy-markdown-divider-v1.0.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {}
+          },
+          "1.1.0": {
+            "version": "1.1.0",
+            "name": "net.puk06.hierarchy-markdown-divider",
+            "displayName": "Hierarchy Markdown Divider",
+            "description": "HierarchyをMarkdownのタイトルのようにカテゴリ分けするエディタ拡張です。",
+            "url": "https://github.com/puk06/HierarchyMarkdownDivider/releases/download/v1.1.0/net.puk06.hierarchy-markdown-divider-v1.1.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {}
+          },
+          "1.1.1": {
+            "version": "1.1.1",
+            "name": "net.puk06.hierarchy-markdown-divider",
+            "displayName": "Hierarchy Markdown Divider",
+            "description": "HierarchyをMarkdownのタイトルのようにカテゴリ分けするエディタ拡張です。",
+            "url": "https://github.com/puk06/HierarchyMarkdownDivider/releases/download/v1.1.1/net.puk06.hierarchy-markdown-divider-v1.1.1.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {}
+          }
+        }
+      },
+      "net.puk06.skinned-mesh-bone-viewer": {
+        "id": "net.puk06.skinned-mesh-bone-viewer",
+        "name": "net.puk06.skinned-mesh-bone-viewer",
+        "displayName": "Skinned Mesh Bone Viewer",
+        "description": "A tool to view the bones used by a Skinned Mesh Renderer in Unity.",
+        "latestVersion": "1.0.0",
+        "versionCount": 1,
+        "keywords": [],
+        "unity": "2022.3",
+        "author": {
+          "name": "Pukorufu",
+          "url": "https://github.com/puk06",
+          "email": "pukorufu@pukosrv.net"
+        },
+        "versions": {
+          "1.0.0": {
+            "version": "1.0.0",
+            "name": "net.puk06.skinned-mesh-bone-viewer",
+            "displayName": "Skinned Mesh Bone Viewer",
+            "description": "A tool to view the bones used by a Skinned Mesh Renderer in Unity.",
+            "url": "https://github.com/puk06/Skinned-Mesh-Bone-Viewer/releases/download/v1.0.0/net.puk06.skinned-mesh-bone-viewer-v1.0.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {}
+          }
+        }
+      },
+      "net.puk06.animscript": {
+        "id": "net.puk06.animscript",
+        "name": "net.puk06.animscript",
+        "displayName": "AnimScript",
+        "description": "AnimScript is a script language for creating animator controllers. It allows you to create complex animator controllers with simple scripts.",
+        "latestVersion": "0.1.0",
+        "versionCount": 14,
+        "keywords": [],
+        "unity": "2022.3",
+        "author": {
+          "name": "Pukorufu",
+          "url": "https://github.com/puk06",
+          "email": "pukorufu@pukosrv.net"
+        },
+        "versions": {
+          "0.1.0": {
+            "version": "0.1.0",
+            "name": "net.puk06.animscript",
+            "displayName": "AnimScript",
+            "description": "AnimScript is a script language for creating animator controllers. It allows you to create complex animator controllers with simple scripts.",
+            "url": "https://github.com/puk06/AnimScript/releases/download/v0.1.0/net.puk06.animscript-v0.1.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {}
+          },
+          "0.1.1": {
+            "version": "0.1.1",
+            "name": "net.puk06.animscript",
+            "displayName": "AnimScript",
+            "description": "AnimScript is a script language for creating animator controllers. It allows you to create complex animator controllers with simple scripts.",
+            "url": "https://github.com/puk06/AnimScript/releases/download/v0.1.1/net.puk06.animscript-v0.1.1.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {}
+          },
+          "0.1.2": {
+            "version": "0.1.2",
+            "name": "net.puk06.animscript",
+            "displayName": "AnimScript",
+            "description": "AnimScript is a script language for creating animator controllers. It allows you to create complex animator controllers with simple scripts.",
+            "url": "https://github.com/puk06/AnimScript/releases/download/v0.1.2/net.puk06.animscript-v0.1.2.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {}
+          },
+          "0.2.0": {
+            "version": "0.2.0",
+            "name": "net.puk06.animscript",
+            "displayName": "AnimScript",
+            "description": "AnimScript is a script language for creating animator controllers. It allows you to create complex animator controllers with simple scripts.",
+            "url": "https://github.com/puk06/AnimScript/releases/download/v0.2.0/net.puk06.animscript-v0.2.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {}
+          },
+          "0.3.0": {
+            "version": "0.3.0",
+            "name": "net.puk06.animscript",
+            "displayName": "AnimScript",
+            "description": "AnimScript is a script language for creating animator controllers. It allows you to create complex animator controllers with simple scripts.",
+            "url": "https://github.com/puk06/AnimScript/releases/download/v0.3.0/net.puk06.animscript-v0.3.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.11.0",
+              "nadena.dev.modular-avatar": ">=1.13.0"
+            }
+          },
+          "0.4.0": {
+            "version": "0.4.0",
+            "name": "net.puk06.animscript",
+            "displayName": "AnimScript",
+            "description": "AnimScript is a script language for creating animator controllers. It allows you to create complex animator controllers with simple scripts.",
+            "url": "https://github.com/puk06/AnimScript/releases/download/v0.4.0/net.puk06.animscript-v0.4.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.11.0",
+              "nadena.dev.modular-avatar": ">=1.13.0"
+            }
+          },
+          "0.5.0": {
+            "version": "0.5.0",
+            "name": "net.puk06.animscript",
+            "displayName": "AnimScript",
+            "description": "AnimScript is a script language for creating animator controllers. It allows you to create complex animator controllers with simple scripts.",
+            "url": "https://github.com/puk06/AnimScript/releases/download/v0.5.0/net.puk06.animscript-v0.5.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.11.0",
+              "nadena.dev.modular-avatar": ">=1.13.0"
+            }
+          },
+          "0.6.0": {
+            "version": "0.6.0",
+            "name": "net.puk06.animscript",
+            "displayName": "AnimScript",
+            "description": "AnimScript is a script language for creating animator controllers. It allows you to create complex animator controllers with simple scripts.",
+            "url": "https://github.com/puk06/AnimScript/releases/download/v0.6.0/net.puk06.animscript-v0.6.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.11.0",
+              "nadena.dev.modular-avatar": ">=1.13.0"
+            }
+          },
+          "0.7.0": {
+            "version": "0.7.0",
+            "name": "net.puk06.animscript",
+            "displayName": "AnimScript",
+            "description": "AnimScript is a script language for creating animator controllers. It allows you to create complex animator controllers with simple scripts.",
+            "url": "https://github.com/puk06/AnimScript/releases/download/v0.7.0/net.puk06.animscript-v0.7.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.11.0",
+              "nadena.dev.modular-avatar": ">=1.13.0"
+            }
+          },
+          "0.8.0": {
+            "version": "0.8.0",
+            "name": "net.puk06.animscript",
+            "displayName": "AnimScript",
+            "description": "AnimScript is a script language for creating animator controllers. It allows you to create complex animator controllers with simple scripts.",
+            "url": "https://github.com/puk06/AnimScript/releases/download/v0.8.0/net.puk06.animscript-v0.8.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.11.0",
+              "nadena.dev.modular-avatar": ">=1.13.0"
+            }
+          },
+          "0.9.0": {
+            "version": "0.9.0",
+            "name": "net.puk06.animscript",
+            "displayName": "AnimScript",
+            "description": "AnimScript is a script language for creating animator controllers. It allows you to create complex animator controllers with simple scripts.",
+            "url": "https://github.com/puk06/AnimScript/releases/download/v0.9.0/net.puk06.animscript-v0.9.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.11.0",
+              "nadena.dev.modular-avatar": ">=1.13.0"
+            }
+          },
+          "0.10.0": {
+            "version": "0.10.0",
+            "name": "net.puk06.animscript",
+            "displayName": "AnimScript",
+            "description": "AnimScript is a script language for creating animator controllers. It allows you to create complex animator controllers with simple scripts.",
+            "url": "https://github.com/puk06/AnimScript/releases/download/v0.10.0/net.puk06.animscript-v0.10.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.11.0",
+              "nadena.dev.modular-avatar": ">=1.13.0"
+            }
+          },
+          "0.11.0": {
+            "version": "0.11.0",
+            "name": "net.puk06.animscript",
+            "displayName": "AnimScript",
+            "description": "AnimScript is a script language for creating animator controllers. It allows you to create complex animator controllers with simple scripts.",
+            "url": "https://github.com/puk06/AnimScript/releases/download/v0.11.0/net.puk06.animscript-v0.11.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.11.0",
+              "nadena.dev.modular-avatar": ">=1.13.0"
+            }
+          },
+          "0.11.1": {
+            "version": "0.11.1",
+            "name": "net.puk06.animscript",
+            "displayName": "AnimScript",
+            "description": "AnimScript is a script language for creating animator controllers. It allows you to create complex animator controllers with simple scripts.",
+            "url": "https://github.com/puk06/AnimScript/releases/download/v0.11.1/net.puk06.animscript-v0.11.1.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "nadena.dev.ndmf": ">=1.11.0",
+              "nadena.dev.modular-avatar": ">=1.13.0"
+            }
+          }
+        }
+      },
+      "net.puk06.udon-animation-system": {
+        "id": "net.puk06.udon-animation-system",
+        "name": "net.puk06.udon-animation-system",
+        "displayName": "Udon Animation System",
+        "description": "Easy-to-use animation system for Unity Transform (Canvas UI and GameObjects) with UdonSharp.",
+        "latestVersion": "0.1.0",
+        "versionCount": 3,
+        "keywords": [],
+        "unity": "2022.3",
+        "author": {
+          "name": "Pukorufu",
+          "url": "https://github.com/puk06",
+          "email": "pukorufu@pukosrv.net"
+        },
+        "versions": {
+          "0.1.0": {
+            "version": "0.1.0",
+            "name": "net.puk06.udon-animation-system",
+            "displayName": "Udon Animation System",
+            "description": "Easy-to-use animation system for Unity Transform (Canvas UI and GameObjects) with UdonSharp.",
+            "url": "https://github.com/puk06/UdonAnimationSystem/releases/download/v0.1.0/net.puk06.udon-animation-system-v0.1.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": ">=3.5.0",
+              "net.puk06.udon-utils": ">=1.0.0"
+            }
+          },
+          "0.2.0": {
+            "version": "0.2.0",
+            "name": "net.puk06.udon-animation-system",
+            "displayName": "Udon Animation System",
+            "description": "Easy-to-use animation system for Unity Transform (Canvas UI and GameObjects) with UdonSharp.",
+            "url": "https://github.com/puk06/UdonAnimationSystem/releases/download/v0.2.0/net.puk06.udon-animation-system-v0.2.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": ">=3.5.0",
+              "net.puk06.udon-utils": ">=1.0.0"
+            }
+          },
+          "0.3.0": {
+            "version": "0.3.0",
+            "name": "net.puk06.udon-animation-system",
+            "displayName": "Udon Animation System",
+            "description": "Easy-to-use animation system for Unity Transform (Canvas UI and GameObjects) with UdonSharp.",
+            "url": "https://github.com/puk06/UdonAnimationSystem/releases/download/v0.3.0/net.puk06.udon-animation-system-v0.3.0.zip?",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": ">=3.5.0",
+              "net.puk06.udon-utils": ">=1.0.0"
+            }
+          }
+        }
+      }
+    }
   },
   {
     "url": "https://vpm.raitichan.net/vpm.json",
@@ -200290,7 +202706,7 @@
     "id": "dev.sleightly.vpm-listing",
     "author": "JustSleightly",
     "hash": "263ae27864a2063bd3bc8485f328fb428359ed01da756bcbd99d522d153e9c3c",
-    "last_updated": "2026-10-12T04:09:58.000Z",
+    "last_updated": "2026-10-12T04:09:57.000Z",
     "packageCount": 2,
     "packages": {
       "dev.sleightly.clipfocus": {
@@ -201066,7 +203482,7 @@
     "id": "dev.thry.vpm",
     "author": "Thryrallo",
     "hash": "0189583cd590af92f6337bf072cfea3211c6a3ca90738536d8f30bcd5fab82cb",
-    "last_updated": "2024-08-05T22:13:00.000Z",
+    "last_updated": "2024-08-05T22:13:01.000Z",
     "packageCount": 1,
     "packages": {
       "de.thryrallo.vrc.avatar-performance-tools": {
@@ -201689,7 +204105,7 @@
     "id": "io.vrctools.public-listing",
     "author": "VRCTools",
     "hash": "224dea9213ca45e7075b5a46660f51047259c36ba576519fbd30ed0d965bc0b8",
-    "last_updated": "2026-10-20T17:11:23.000Z",
+    "last_updated": "2026-10-20T17:11:22.000Z",
     "packageCount": 3,
     "packages": {
       "io.vrctools.common": {
@@ -202177,7 +204593,7 @@
     "id": "dev.whyknot.vpm",
     "author": "WhyKnot",
     "hash": "f55a664e3a5350e1f2def05a18cb6fc37d603ce465f8e21da2aa6c169d28cf0c",
-    "last_updated": "2026-11-10T00:36:23.000Z",
+    "last_updated": "2026-11-10T00:36:22.000Z",
     "packageCount": 1,
     "packages": {
       "dev.whyknot.wk-vrcfury-qol": {
@@ -210413,17 +212829,17 @@
     "name": "HierarchyDecorator | VRCLearn",
     "id": "io.github.vrclearn.hierarchydecorator",
     "author": "VRCLearn",
-    "hash": "97ef7f1bf98b5a482305864ca2aa3eee0743d778863e733d98e92669f3c262d1",
-    "last_updated": "2026-12-16T01:31:33.000Z",
+    "hash": "3c598fe0134fed58552861f297775a6e8f76701cddb1e4689683d13ca0c928ca",
+    "last_updated": "2026-12-17T00:43:16.000Z",
     "packageCount": 2,
     "packages": {
       "com.vrclearn.hierarchydecorator": {
         "id": "com.vrclearn.hierarchydecorator",
         "name": "com.vrclearn.hierarchydecorator",
         "displayName": "HierarchyDecorator",
-        "description": "Scene and object bookmarks, component controls, colors and branch guides for the Unity Hierarchy.",
-        "latestVersion": "2.1.0",
-        "versionCount": 13,
+        "description": "Enhance the Unity Hierarchy with component icons, object controls, bookmarks, colors and tree guides.",
+        "latestVersion": "2.3.0",
+        "versionCount": 15,
         "keywords": [
           "editor",
           "hierarchy",
@@ -210437,6 +212853,30 @@
           "email": "vpm@vrclearn.com"
         },
         "versions": {
+          "2.3.0": {
+            "version": "2.3.0",
+            "name": "com.vrclearn.hierarchydecorator",
+            "displayName": "HierarchyDecorator",
+            "description": "Enhance the Unity Hierarchy with component icons, object controls, bookmarks, colors and tree guides.",
+            "url": "https://github.com/VRCLearn/HierarchyDecorator/releases/download/2.3.0/com.vrclearn.hierarchydecorator-2.3.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrclearn.vrcicons": ">=1.0.0"
+            }
+          },
+          "2.2.0": {
+            "version": "2.2.0",
+            "name": "com.vrclearn.hierarchydecorator",
+            "displayName": "HierarchyDecorator",
+            "description": "Scene and object bookmarks, component controls, colors and branch guides for the Unity Hierarchy.",
+            "url": "https://github.com/VRCLearn/HierarchyDecorator/releases/download/2.2.0/com.vrclearn.hierarchydecorator-2.2.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrclearn.vrcicons": ">=1.0.0"
+            }
+          },
           "2.1.0": {
             "version": "2.1.0",
             "name": "com.vrclearn.hierarchydecorator",
