@@ -640,8 +640,8 @@
     "name": "VRCFT - Jerry's Templates Listing",
     "id": "adjerry91.vrcft.templates.listing",
     "author": "Adjerry91",
-    "hash": "94959d8e35ca1fcbf9ce303f45b74335f8d8b7d3643fb8d196da5e8a7cd4b968",
-    "last_updated": "2026-12-19T16:44:41.000Z",
+    "hash": "bb058c24b44768ba52ef4a572163270a83d4a6c7a46f98290fea4cfd68a36043",
+    "last_updated": "2026-12-20T18:21:59.000Z",
     "packageCount": 1,
     "packages": {
       "adjerry91.vrcft.templates": {
@@ -649,8 +649,8 @@
         "name": "adjerry91.vrcft.templates",
         "displayName": "VRCFT - Jerry's Templates",
         "description": "Jerry's VRChat Face Tracking Unity templates to be used with VRCFaceTracking",
-        "latestVersion": "8.0.0",
-        "versionCount": 50,
+        "latestVersion": "8.0.2",
+        "versionCount": 52,
         "keywords": [],
         "unity": "2022.3",
         "author": {
@@ -658,6 +658,26 @@
           "url": "https://github.com/adjerry91"
         },
         "versions": {
+          "8.0.2": {
+            "version": "8.0.2",
+            "name": "adjerry91.vrcft.templates",
+            "displayName": "VRCFT - Jerry's Templates",
+            "description": "Jerry's VRChat Face Tracking Unity templates to be used with VRCFaceTracking",
+            "url": "https://github.com/Adjerry91/VRCFaceTracking-Templates/releases/download/8.0.2/adjerry91.vrcft.templates-8.0.2.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {}
+          },
+          "8.0.1": {
+            "version": "8.0.1",
+            "name": "adjerry91.vrcft.templates",
+            "displayName": "VRCFT - Jerry's Templates",
+            "description": "Jerry's VRChat Face Tracking Unity templates to be used with VRCFaceTracking",
+            "url": "https://github.com/Adjerry91/VRCFaceTracking-Templates/releases/download/8.0.1/adjerry91.vrcft.templates-8.0.1.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {}
+          },
           "8.0.0": {
             "version": "8.0.0",
             "name": "adjerry91.vrcft.templates",
@@ -2639,8 +2659,8 @@
     "name": "An-Labo NailTool",
     "id": "world.anlabo.mdnailtool.vpm",
     "author": "An-Labo",
-    "hash": "ce10d0970b6ff95fd081cb640fd2f532f3bdd2d2207dc4a7377701f5de44804e",
-    "last_updated": "2026-12-19T21:46:37.000Z",
+    "hash": "2d48b3880009a7ccea598c8149428a4d8da25686d6d45d4d389ca32a0a24d4f4",
+    "last_updated": "2026-12-21T00:43:36.000Z",
     "packageCount": 1,
     "packages": {
       "world.anlabo.mdnailtool": {
@@ -2649,7 +2669,7 @@
         "displayName": "An-Labo NailTool",
         "description": "An-Labo NailTool",
         "latestVersion": "0.9.141",
-        "versionCount": 520,
+        "versionCount": 521,
         "keywords": [],
         "unity": "2022.3",
         "author": {
@@ -8928,6 +8948,19 @@
               "com.vrchat.avatars": ">=3.5.0",
               "nadena.dev.modular-avatar": ">=1.17.0"
             }
+          },
+          "0.11.32": {
+            "version": "0.11.32",
+            "name": "world.anlabo.mdnailtool",
+            "displayName": "An-Labo NailTool",
+            "description": "An-Labo NailTool",
+            "url": "https://github.com/An-Labo/An-Labo-NailTool/releases/download/0.11.32/world.anlabo.mdnailtool-0.11.32.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.5.0",
+              "nadena.dev.modular-avatar": ">=1.17.0"
+            }
           }
         }
       }
@@ -11588,8 +11621,8 @@
     "name": "あらまあ素敵なショップ",
     "id": "io.github.aramaa.vpm",
     "author": "あらまあ",
-    "hash": "e50f541e4cf9e834c16d25d041c7bab4c00a07a6f4d6b0212f171fcdb1eadff8",
-    "last_updated": "2026-12-05T00:51:43.000Z",
+    "hash": "6950854008701d3d822b4e93b778a5ef5faebf06f5bbe0d336d861244e533b4e",
+    "last_updated": "2026-12-20T15:49:51.000Z",
     "packageCount": 3,
     "packages": {
       "jp.aramaa.ochibi-chans-converter-tool": {
@@ -12016,7 +12049,7 @@
         "displayName": "だこちてギミック【ワールド版】",
         "description": "VRChat Worlds向けのプレイヤー抱っこ・投げギミック。",
         "latestVersion": "0.1.0-beta.1",
-        "versionCount": 14,
+        "versionCount": 15,
         "keywords": [],
         "unity": "2022.3",
         "author": {
@@ -12186,6 +12219,18 @@
             "displayName": "だこちてギミック【ワールド版】",
             "description": "VRChat Worlds向けのプレイヤー抱っこ・投げギミック。",
             "url": "https://github.com/aramaa-vr/player-carry-and-throw/releases/download/0.1.3/jp.aramaa.player-carry-and-throw-0.1.3.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.worlds": ">=3.10.5 <4.0.0"
+            }
+          },
+          "0.1.4-alpha.1": {
+            "version": "0.1.4-alpha.1",
+            "name": "jp.aramaa.player-carry-and-throw",
+            "displayName": "だこちてギミック【ワールド版】",
+            "description": "VRChat Worlds向けのプレイヤー抱っこ・投げギミック。",
+            "url": "https://github.com/aramaa-vr/player-carry-and-throw/releases/download/0.1.4-alpha.1/jp.aramaa.player-carry-and-throw-0.1.4-alpha.1.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -12432,7 +12477,7 @@
     "id": "com.avistry.toolkit.listing",
     "author": "Avistry contributors",
     "hash": "b569e8f83f52b3c1cda68652569eb3688648262f159cbeb0db043229c9c4e052",
-    "last_updated": "2026-12-20T01:20:23.000Z",
+    "last_updated": "2026-12-20T19:06:49.000Z",
     "packageCount": 1,
     "packages": {
       "com.avistry.toolkit": {
@@ -15985,7 +16030,7 @@
     "id": "cc.orbiters.vpm",
     "author": "blackorbit",
     "hash": "71973db0c21fde50f6bddcaced4b4803463cbeb40c844b77a5224791a09d4823",
-    "last_updated": "2026-12-20T03:23:30.000Z",
+    "last_updated": "2026-12-21T03:26:12.000Z",
     "packageCount": 12,
     "packages": {
       "orbiters.mcb": {
@@ -22482,7 +22527,7 @@
     "id": "com.chill.vpm",
     "author": "chill",
     "hash": "218dd1fd125e7194ca6c8140e63ca3d013b40ed5b78b42e79e1ff1e1d5cd5b05",
-    "last_updated": "2026-05-21T13:11:01.000Z",
+    "last_updated": "2026-05-21T13:11:02.000Z",
     "packageCount": 1,
     "packages": {
       "com.chill.avatarscope": {
@@ -25463,8 +25508,8 @@
     "name": "D9speed Unity Tools",
     "id": "io.github.d9speed.unity_tools",
     "author": "d9speed <d09pseed@gmail.com>",
-    "hash": "fb1026ab88dae0f17f2a46e396f89d9a37a92f8d27cc60d66593b48b0971a1dc",
-    "last_updated": "2026-12-08T16:40:29.000Z",
+    "hash": "7f0056bad36ddbe34843993bf6bae97f5f83eee1a260a575a0d65e10b653a58a",
+    "last_updated": "2026-12-20T15:08:27.000Z",
     "packageCount": 11,
     "packages": {
       "io.github.d9speed.editor_core": {
@@ -26174,7 +26219,7 @@
         "displayName": "D9speed NVENC GPU Recorder",
         "description": "Camera and RenderTexture recording on Windows: direct GPU NVENC HEVC/MP4 and alpha ProRes 4444/MOV with PNG export. FFmpeg must be supplied separately.",
         "latestVersion": "0.1.0",
-        "versionCount": 5,
+        "versionCount": 6,
         "keywords": [],
         "unity": "2022.3",
         "author": {
@@ -26231,6 +26276,18 @@
             "displayName": "D9speed NVENC GPU Recorder",
             "description": "Record the Game View, a Camera, or a RenderTexture on Windows as NVENC HEVC/MP4, ProRes 4444/MOV, or a single PNG frame.",
             "url": "https://github.com/d9speed/unity_editor_tools/releases/download/nvenc_gpu_recorder_v0.1.5/io.github.d9speed.nvenc_gpu_recorder-0.1.5.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.unity.modules.screencapture": "1.0.0"
+            }
+          },
+          "0.1.6": {
+            "version": "0.1.6",
+            "name": "io.github.d9speed.nvenc_gpu_recorder",
+            "displayName": "D9speed NVENC GPU Recorder",
+            "description": "Record the Game View, a Camera, or a RenderTexture on Windows as NVENC HEVC/MP4, ProRes 4444/MOV, or a single PNG frame.",
+            "url": "https://github.com/d9speed/unity_editor_tools/releases/download/nvenc_gpu_recorder_v0.1.6/io.github.d9speed.nvenc_gpu_recorder-0.1.6.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -27102,8 +27159,8 @@
     "name": "DocMe Tools",
     "id": "com.docme.listing",
     "author": "DocMe",
-    "hash": "032e82ca845e7be7ff311737bbcddddbe346ea927b8b17e5c183078131a06522",
-    "last_updated": "2026-12-19T10:00:30.000Z",
+    "hash": "a1ef1d147296f723f4236b0644c522f92c985621da3bb8f05a170a68353b9ccc",
+    "last_updated": "2026-12-20T15:43:14.000Z",
     "packageCount": 5,
     "packages": {
       "com.docme.eye-installer": {
@@ -27111,8 +27168,8 @@
         "name": "com.docme.eye-installer",
         "displayName": "DocMe Eye Installer",
         "description": "Puts a procedural eye shader onto any VRChat avatar: finds the eyes, hides or reuses the original eye mesh, places the new eye, and lets you fine tune it with a live preview. Works with the DocMe eye shaders and any other flat eye material.",
-        "latestVersion": "1.6.2",
-        "versionCount": 12,
+        "latestVersion": "1.7.0",
+        "versionCount": 13,
         "keywords": [
           "vrchat",
           "avatar",
@@ -27126,6 +27183,19 @@
           "email": "docme2nd@gmail.com"
         },
         "versions": {
+          "1.7.0": {
+            "version": "1.7.0",
+            "name": "com.docme.eye-installer",
+            "displayName": "DocMe Eye Installer",
+            "description": "Puts a procedural eye shader onto any VRChat avatar: finds the eyes, hides or reuses the original eye mesh, places the new eye, and lets you fine tune it with a live preview. Works with the DocMe eye shaders and any other flat eye material.",
+            "url": "https://github.com/DocMeVR/eye-installer/releases/download/1.7.0/com.docme.eye-installer-1.7.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.base": ">=3.5.0",
+              "com.docme.hide-islands": ">=1.3.0"
+            }
+          },
           "1.6.2": {
             "version": "1.6.2",
             "name": "com.docme.eye-installer",
@@ -27287,8 +27357,8 @@
         "name": "com.docme.hide-islands",
         "displayName": "DocMe Hide Mesh Islands",
         "description": "Hides small parts of an avatar mesh (highlights, stickers, decorations) without editing the model: select them in the Scene view, hide them in one go, bring them back any time. Also the mesh library the DocMe Eye Installer builds on.",
-        "latestVersion": "1.2.0",
-        "versionCount": 4,
+        "latestVersion": "1.3.0",
+        "versionCount": 5,
         "keywords": [
           "vrchat",
           "avatar",
@@ -27301,6 +27371,18 @@
           "email": "docme2nd@gmail.com"
         },
         "versions": {
+          "1.3.0": {
+            "version": "1.3.0",
+            "name": "com.docme.hide-islands",
+            "displayName": "DocMe Hide Mesh Islands",
+            "description": "Hides small parts of an avatar mesh (highlights, stickers, decorations) without editing the model: select them in the Scene view, hide them in one go, bring them back any time. Also the mesh library the DocMe Eye Installer builds on.",
+            "url": "https://github.com/DocMeVR/hide-islands/releases/download/1.3.0/com.docme.hide-islands-1.3.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.base": ">=3.5.0"
+            }
+          },
           "1.2.0": {
             "version": "1.2.0",
             "name": "com.docme.hide-islands",
@@ -38657,8 +38739,8 @@
     "name": "Synthos VRC Packages",
     "id": "com.synthos.packages",
     "author": "Synthos",
-    "hash": "d1f8663d5015ece4cfd43150bff72ead7d7d1131c420812fbe06d140dc4a0bc4",
-    "last_updated": "2026-12-20T03:30:47.000Z",
+    "hash": "229ebe6355a6fbc85a07480c6ba6d164f5e872b9a264cbe6dbe666bc9df5c6dc",
+    "last_updated": "2026-12-21T03:49:27.000Z",
     "packageCount": 10,
     "packages": {
       "com.synthos.scene-optimizer": {
@@ -39466,8 +39548,8 @@
         "name": "com.synthos.avatar-receiver",
         "displayName": "Synthos Avatar Receiver",
         "description": "Get a commissioned avatar without sharing your VRChat login: request it for an avatar on your account with a password, then upload the locked file your maker sends back. Makers build it with the Synthos Batch Uploader.",
-        "latestVersion": "1.4.0-beta.9",
-        "versionCount": 17,
+        "latestVersion": "1.4.0-beta.15",
+        "versionCount": 20,
         "keywords": [
           "vrchat",
           "avatar",
@@ -39483,6 +39565,42 @@
           "url": "https://github.com/GRIMREAPER35487/VRC-Batch-Uploader"
         },
         "versions": {
+          "1.4.0-beta.15": {
+            "version": "1.4.0-beta.15",
+            "name": "com.synthos.avatar-receiver",
+            "displayName": "Synthos Avatar Receiver",
+            "description": "Get a commissioned avatar without sharing your VRChat login: request it for an avatar on your account with a password, then upload the locked file your maker sends back. Makers build it with the Synthos Batch Uploader.",
+            "url": "https://github.com/GRIMREAPER35487/VRC-Batch-Uploader/releases/download/v1.4.0-beta.15/com.synthos.avatar-receiver-1.4.0-beta.15.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.10.0"
+            }
+          },
+          "1.4.0-beta.14": {
+            "version": "1.4.0-beta.14",
+            "name": "com.synthos.avatar-receiver",
+            "displayName": "Synthos Avatar Receiver",
+            "description": "Get a commissioned avatar without sharing your VRChat login: request it for an avatar on your account with a password, then upload the locked file your maker sends back. Makers build it with the Synthos Batch Uploader.",
+            "url": "https://github.com/GRIMREAPER35487/VRC-Batch-Uploader/releases/download/v1.4.0-beta.14/com.synthos.avatar-receiver-1.4.0-beta.14.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.10.0"
+            }
+          },
+          "1.4.0-beta.13": {
+            "version": "1.4.0-beta.13",
+            "name": "com.synthos.avatar-receiver",
+            "displayName": "Synthos Avatar Receiver",
+            "description": "Get a commissioned avatar without sharing your VRChat login: request it for an avatar on your account with a password, then upload the locked file your maker sends back. Makers build it with the Synthos Batch Uploader.",
+            "url": "https://github.com/GRIMREAPER35487/VRC-Batch-Uploader/releases/download/v1.4.0-beta.13/com.synthos.avatar-receiver-1.4.0-beta.13.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.10.0"
+            }
+          },
           "1.4.0-beta.9": {
             "version": "1.4.0-beta.9",
             "name": "com.synthos.avatar-receiver",
@@ -39694,8 +39812,8 @@
         "name": "com.synthos.batch-uploader",
         "displayName": "Synthos Batch Uploader",
         "description": "Automates batch uploading multiple VRChat avatar outfits with multi-platform synchronization (PC, Android, iOS), blendshape offsets, material overrides, and blueprint ID management.",
-        "latestVersion": "1.4.0-beta.9",
-        "versionCount": 34,
+        "latestVersion": "1.4.0-beta.15",
+        "versionCount": 37,
         "keywords": [
           "vrchat",
           "avatar",
@@ -39714,6 +39832,45 @@
           "url": "https://github.com/GRIMREAPER35487/VRC-Batch-Uploader"
         },
         "versions": {
+          "1.4.0-beta.15": {
+            "version": "1.4.0-beta.15",
+            "name": "com.synthos.batch-uploader",
+            "displayName": "Synthos Batch Uploader",
+            "description": "Automates batch uploading multiple VRChat avatar outfits with multi-platform synchronization (PC, Android, iOS), blendshape offsets, material overrides, and blueprint ID management.",
+            "url": "https://github.com/GRIMREAPER35487/VRC-Batch-Uploader/releases/download/v1.4.0-beta.15/com.synthos.batch-uploader-1.4.0-beta.15.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.5.0",
+              "com.synthos.avatar-receiver": ">=1.4.0-beta.15"
+            }
+          },
+          "1.4.0-beta.14": {
+            "version": "1.4.0-beta.14",
+            "name": "com.synthos.batch-uploader",
+            "displayName": "Synthos Batch Uploader",
+            "description": "Automates batch uploading multiple VRChat avatar outfits with multi-platform synchronization (PC, Android, iOS), blendshape offsets, material overrides, and blueprint ID management.",
+            "url": "https://github.com/GRIMREAPER35487/VRC-Batch-Uploader/releases/download/v1.4.0-beta.14/com.synthos.batch-uploader-1.4.0-beta.14.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.5.0",
+              "com.synthos.avatar-receiver": ">=1.4.0-beta.14"
+            }
+          },
+          "1.4.0-beta.13": {
+            "version": "1.4.0-beta.13",
+            "name": "com.synthos.batch-uploader",
+            "displayName": "Synthos Batch Uploader",
+            "description": "Automates batch uploading multiple VRChat avatar outfits with multi-platform synchronization (PC, Android, iOS), blendshape offsets, material overrides, and blueprint ID management.",
+            "url": "https://github.com/GRIMREAPER35487/VRC-Batch-Uploader/releases/download/v1.4.0-beta.13/com.synthos.batch-uploader-1.4.0-beta.13.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.5.0",
+              "com.synthos.avatar-receiver": ">=1.4.0-beta.13"
+            }
+          },
           "1.4.0-beta.9": {
             "version": "1.4.0-beta.9",
             "name": "com.synthos.batch-uploader",
@@ -40146,8 +40303,8 @@
         "name": "com.synthos.avatar-compressor",
         "displayName": "Avatar Compressor (Synthos Edition)",
         "description": "Avatar Compressor: Non-Destructive Avatar Compression Utilities. Runs at VRChat avatar build time and works with VRCFury.",
-        "latestVersion": "1.4.2",
-        "versionCount": 35,
+        "latestVersion": "1.5.0-beta.4",
+        "versionCount": 39,
         "keywords": [
           "lac",
           "avatar",
@@ -40164,6 +40321,66 @@
           "url": "https://github.com/Limitex/avatar-compressor"
         },
         "versions": {
+          "1.5.0-beta.4": {
+            "version": "1.5.0-beta.4",
+            "name": "com.synthos.avatar-compressor",
+            "displayName": "Avatar Compressor (Synthos Edition)",
+            "description": "Avatar Compressor: Non-Destructive Avatar Compression Utilities. Runs at VRChat avatar build time and works with VRCFury.",
+            "url": "https://github.com/GRIMREAPER35487/avatar-compressor-Synthos/releases/download/v1.5.0-beta.4/com.synthos.avatar-compressor-1.5.0-beta.4.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.base": ">=3.10.0",
+              "com.vrchat.avatars": ">=3.10.0",
+              "com.vrcfury.vrcfury": ">=1.1298.0",
+              "com.synthos.texture-analysis": ">=1.5.0-beta.4"
+            }
+          },
+          "1.5.0-beta.3": {
+            "version": "1.5.0-beta.3",
+            "name": "com.synthos.avatar-compressor",
+            "displayName": "Avatar Compressor (Synthos Edition)",
+            "description": "Avatar Compressor: Non-Destructive Avatar Compression Utilities. Runs at VRChat avatar build time and works with VRCFury.",
+            "url": "https://github.com/GRIMREAPER35487/avatar-compressor-Synthos/releases/download/v1.5.0-beta.3/com.synthos.avatar-compressor-1.5.0-beta.3.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.base": ">=3.10.0",
+              "com.vrchat.avatars": ">=3.10.0",
+              "com.vrcfury.vrcfury": ">=1.1298.0",
+              "com.synthos.texture-analysis": ">=1.5.0-beta.3"
+            }
+          },
+          "1.5.0-beta.2": {
+            "version": "1.5.0-beta.2",
+            "name": "com.synthos.avatar-compressor",
+            "displayName": "Avatar Compressor (Synthos Edition)",
+            "description": "Avatar Compressor: Non-Destructive Avatar Compression Utilities. Runs at VRChat avatar build time and works with VRCFury.",
+            "url": "https://github.com/GRIMREAPER35487/avatar-compressor-Synthos/releases/download/v1.5.0-beta.2/com.synthos.avatar-compressor-1.5.0-beta.2.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.base": ">=3.10.0",
+              "com.vrchat.avatars": ">=3.10.0",
+              "com.vrcfury.vrcfury": ">=1.1298.0",
+              "com.synthos.texture-analysis": ">=1.5.0-beta.2"
+            }
+          },
+          "1.5.0-beta.1": {
+            "version": "1.5.0-beta.1",
+            "name": "com.synthos.avatar-compressor",
+            "displayName": "Avatar Compressor (Synthos Edition)",
+            "description": "Avatar Compressor: Non-Destructive Avatar Compression Utilities. Runs at VRChat avatar build time and works with VRCFury.",
+            "url": "https://github.com/GRIMREAPER35487/avatar-compressor-Synthos/releases/download/v1.5.0-beta.1/com.synthos.avatar-compressor-1.5.0-beta.1.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.base": ">=3.10.0",
+              "com.vrchat.avatars": ">=3.10.0",
+              "com.vrcfury.vrcfury": ">=1.1298.0",
+              "com.synthos.texture-analysis": ">=1.5.0-beta.1"
+            }
+          },
           "1.4.2": {
             "version": "1.4.2",
             "name": "com.synthos.avatar-compressor",
@@ -40684,8 +40901,8 @@
         "name": "com.synthos.texture-analysis",
         "displayName": "Synthos Texture Analysis",
         "description": "Shared texture analysis used by Synthos tools: detail scoring, resizing and compression format choice. Installed automatically as a dependency.",
-        "latestVersion": "1.4.2",
-        "versionCount": 25,
+        "latestVersion": "1.5.0-beta.4",
+        "versionCount": 29,
         "keywords": [
           "texture",
           "compression",
@@ -40698,6 +40915,46 @@
           "url": "https://github.com/GRIMREAPER35487"
         },
         "versions": {
+          "1.5.0-beta.4": {
+            "version": "1.5.0-beta.4",
+            "name": "com.synthos.texture-analysis",
+            "displayName": "Synthos Texture Analysis",
+            "description": "Shared texture analysis used by Synthos tools: detail scoring, resizing and compression format choice. Installed automatically as a dependency.",
+            "url": "https://github.com/GRIMREAPER35487/avatar-compressor-Synthos/releases/download/v1.5.0-beta.4/com.synthos.texture-analysis-1.5.0-beta.4.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {}
+          },
+          "1.5.0-beta.3": {
+            "version": "1.5.0-beta.3",
+            "name": "com.synthos.texture-analysis",
+            "displayName": "Synthos Texture Analysis",
+            "description": "Shared texture analysis used by Synthos tools: detail scoring, resizing and compression format choice. Installed automatically as a dependency.",
+            "url": "https://github.com/GRIMREAPER35487/avatar-compressor-Synthos/releases/download/v1.5.0-beta.3/com.synthos.texture-analysis-1.5.0-beta.3.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {}
+          },
+          "1.5.0-beta.2": {
+            "version": "1.5.0-beta.2",
+            "name": "com.synthos.texture-analysis",
+            "displayName": "Synthos Texture Analysis",
+            "description": "Shared texture analysis used by Synthos tools: detail scoring, resizing and compression format choice. Installed automatically as a dependency.",
+            "url": "https://github.com/GRIMREAPER35487/avatar-compressor-Synthos/releases/download/v1.5.0-beta.2/com.synthos.texture-analysis-1.5.0-beta.2.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {}
+          },
+          "1.5.0-beta.1": {
+            "version": "1.5.0-beta.1",
+            "name": "com.synthos.texture-analysis",
+            "displayName": "Synthos Texture Analysis",
+            "description": "Shared texture analysis used by Synthos tools: detail scoring, resizing and compression format choice. Installed automatically as a dependency.",
+            "url": "https://github.com/GRIMREAPER35487/avatar-compressor-Synthos/releases/download/v1.5.0-beta.1/com.synthos.texture-analysis-1.5.0-beta.1.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {}
+          },
           "1.4.2": {
             "version": "1.4.2",
             "name": "com.synthos.texture-analysis",
@@ -41050,14 +41307,26 @@
         "name": "com.synthos.fx-optimizer",
         "displayName": "Synthos FX Optimizer",
         "description": "Merges and cleans up the FX layer of VRChat avatars on upload, plus small extras: unused component removal, phys bone auto disable and same ratio blend shape merging. Trimmed fork of d4rkAvatarOptimizer by d4rkpl4y3r.",
-        "latestVersion": "1.1.0",
-        "versionCount": 12,
+        "latestVersion": "1.1.1-beta.1",
+        "versionCount": 13,
         "keywords": [],
         "unity": "2022.3",
         "author": {
           "name": "Synthos"
         },
         "versions": {
+          "1.1.1-beta.1": {
+            "version": "1.1.1-beta.1",
+            "name": "com.synthos.fx-optimizer",
+            "displayName": "Synthos FX Optimizer",
+            "description": "Merges and cleans up the FX layer of VRChat avatars on upload, plus small extras: unused component removal, phys bone auto disable and same ratio blend shape merging. Trimmed fork of d4rkAvatarOptimizer by d4rkpl4y3r.",
+            "url": "https://github.com/GRIMREAPER35487/Synthos-FX-Optimizer/releases/download/v1.1.1-beta.1/com.synthos.fx-optimizer-1.1.1-beta.1.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.9.0 <4.0.0-a"
+            }
+          },
           "1.1.0": {
             "version": "1.1.0",
             "name": "com.synthos.fx-optimizer",
@@ -41212,7 +41481,7 @@
     "id": "dev.gryphprime.fpv-drone.listing",
     "author": "gryphprime",
     "hash": "5342bbc3873ccaf5a95234c80b8e870f1b3e9f6bc9e6a1e06ad02a4512f8bd05",
-    "last_updated": "2026-11-23T01:43:12.000Z",
+    "last_updated": "2026-11-23T01:43:13.000Z",
     "packageCount": 1,
     "packages": {
       "dev.gryphprime.fpv-drone": {
@@ -43234,7 +43503,7 @@
     "name": "Hackebein's VPM Listing",
     "id": "dev.vpmm.public.hackebein",
     "author": "Hackebein",
-    "hash": "3ea447f60e409b6197def08ea3e24287a04ff855fcdaee4091f5f66f0df07492",
+    "hash": "c71597a2bc8c53d34c6209d7b42ff5ef4e62aec69228df2ae7a7517c4b4cc236",
     "last_updated": "2026-12-06T02:31:15.000Z",
     "packageCount": 14,
     "packages": {
@@ -44685,8 +44954,8 @@
         "name": "hackebein.vpm.packager",
         "displayName": "Hackebein's VPM Packager",
         "description": "Editor tools to edit VRChat VPM package.json files and export VPM zips.",
-        "latestVersion": "0.1.4",
-        "versionCount": 3,
+        "latestVersion": "0.2.0",
+        "versionCount": 4,
         "keywords": [],
         "unity": "2022.3",
         "author": {
@@ -44695,6 +44964,16 @@
           "url": "https://hackebein.dev"
         },
         "versions": {
+          "0.2.0": {
+            "version": "0.2.0",
+            "name": "hackebein.vpm.packager",
+            "displayName": "Hackebein's VPM Packager",
+            "description": "Editor tools to edit VRChat VPM package.json files and export VPM zips.",
+            "url": "https://github.com/Hackebein/hackebein.vpm.packager/releases/download/v0.2.0/hackebein.vpm.packager-0.2.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {}
+          },
           "0.1.4": {
             "version": "0.1.4",
             "name": "hackebein.vpm.packager",
@@ -50757,7 +51036,7 @@
     "id": "com.hfcred.vpm-listing",
     "author": "hfcRed",
     "hash": "d12e93901437ffd021a0e8659a97f25144e5c03433ce16a16232e6aced8db053",
-    "last_updated": "2026-12-11T13:55:13.000Z",
+    "last_updated": "2026-12-11T13:55:12.000Z",
     "packageCount": 2,
     "packages": {
       "com.hfcred.animationrepathing": {
@@ -53791,7 +54070,7 @@
     "id": "com.horicraft.vpm",
     "author": "HoriCraft",
     "hash": "dc975d1397ce107372949311ebff9c87b2475ea8a0827d7b3c6c9caa9a314034",
-    "last_updated": "2026-12-19T11:25:50.000Z",
+    "last_updated": "2026-12-20T14:55:16.000Z",
     "packageCount": 1,
     "packages": {
       "com.horicraft.texslim": {
@@ -55354,7 +55633,7 @@
     "id": "com.itsrenjilabs.vpm",
     "author": "ItsRenji",
     "hash": "7d0ca76d8b531a3fe4f14fd6a8eda9b414fd0fae7ac2b9e8f0412eccf5db3c9c",
-    "last_updated": "2026-12-17T23:02:52.000Z",
+    "last_updated": "2026-12-17T23:02:51.000Z",
     "packageCount": 2,
     "packages": {
       "com.itsrenji.conduit": {
@@ -55629,7 +55908,7 @@
     "id": "dev.jetees.vpm-listing",
     "author": "JeTeeS",
     "hash": "c43d1d46596697e66705b99d7740a062daf269bacdf077d0810963cb05d466da",
-    "last_updated": "2024-05-22T15:17:52.000Z",
+    "last_updated": "2024-05-22T15:17:51.000Z",
     "packageCount": 1,
     "packages": {
       "dev.jetees.memoryoptimizer": {
@@ -64285,9 +64564,9 @@
     "name": "Kie VPM Listing",
     "id": "com.kie.vpm",
     "author": "Kie",
-    "hash": "4ccb84262d60be8073140e207870f6d3b387af5f75a663d21cdc91b2dd18fc90",
-    "last_updated": "2026-12-19T19:01:59.000Z",
-    "packageCount": 4,
+    "hash": "525353943594a9815eb98ac1a78d7fc48c8b50ae4cb8fa8e11e828e3d7ba918d",
+    "last_updated": "2026-12-20T19:39:42.000Z",
+    "packageCount": 5,
     "packages": {
       "com.kie.kie-mergeable-toggle": {
         "id": "com.kie.kie-mergeable-toggle",
@@ -64337,8 +64616,8 @@
         "name": "com.kie.kie-aps-gate",
         "displayName": "kieApsGate",
         "description": "Disables AvatarPoseSystem's clone-skeleton tracking constraints while the pose is not fixed, and keeps PhysBones frozen in their current shape when fixing a pose. Works as an NDMF pass after APS without touching APS itself.",
-        "latestVersion": "1.0.0",
-        "versionCount": 6,
+        "latestVersion": "1.1.0",
+        "versionCount": 7,
         "keywords": [],
         "unity": "2022.3",
         "author": {
@@ -64347,6 +64626,20 @@
           "url": "https://github.com/Kie610"
         },
         "versions": {
+          "1.1.0": {
+            "version": "1.1.0",
+            "name": "com.kie.kie-aps-gate",
+            "displayName": "kieApsGate",
+            "description": "Disables AvatarPoseSystem's clone-skeleton tracking constraints while the pose is not fixed, and keeps PhysBones frozen in their current shape when fixing a pose. Works as an NDMF pass after APS without touching APS itself.",
+            "url": "https://github.com/Kie610/kie-aps-gate/releases/download/1.1.0/com.kie.kie-aps-gate-1.1.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": "^3.7.0",
+              "nadena.dev.ndmf": "^1.14.0",
+              "nadena.dev.modular-avatar": "^1.10.0"
+            }
+          },
           "1.0.0": {
             "version": "1.0.0",
             "name": "com.kie.kie-aps-gate",
@@ -64561,6 +64854,36 @@
               "com.vrchat.avatars": "^3.10.6",
               "nadena.dev.ndmf": "^1.15.0",
               "nadena.dev.modular-avatar": "^1.19.0"
+            }
+          }
+        }
+      },
+      "com.kie.kie-aps-scale-link": {
+        "id": "com.kie.kie-aps-scale-link",
+        "name": "com.kie.kie-aps-scale-link",
+        "displayName": "kieApsScaleLink",
+        "description": "Moves scale animations of humanoid bones separated by AvatarPoseSystem onto the APS Drivers, so child bones (eyes, head, lower legs) follow the parent scale again.",
+        "latestVersion": "0.1.0",
+        "versionCount": 1,
+        "keywords": [],
+        "unity": "2022.3",
+        "author": {
+          "name": "Kie",
+          "email": "64377537+Kie610@users.noreply.github.com",
+          "url": "https://github.com/Kie610"
+        },
+        "versions": {
+          "0.1.0": {
+            "version": "0.1.0",
+            "name": "com.kie.kie-aps-scale-link",
+            "displayName": "kieApsScaleLink",
+            "description": "Moves scale animations of humanoid bones separated by AvatarPoseSystem onto the APS Drivers, so child bones (eyes, head, lower legs) follow the parent scale again.",
+            "url": "https://github.com/Kie610/kie-aps-scale-link/releases/download/0.1.0/com.kie.kie-aps-scale-link-0.1.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": "^3.7.0",
+              "nadena.dev.ndmf": "^1.14.0"
             }
           }
         }
@@ -65022,7 +65345,7 @@
     "id": "dev.kmnk.vpm",
     "author": "kmnk",
     "hash": "9201a91f384f78944fbd021c8d7906cd827b530edb02bd17b9b3b4c354d653f5",
-    "last_updated": "2026-12-19T18:19:36.000Z",
+    "last_updated": "2026-12-20T18:20:44.000Z",
     "packageCount": 2,
     "packages": {
       "dev.kmnk.log-stream": {
@@ -70257,7 +70580,7 @@
     "id": "lereldarion",
     "author": "Lereldarion",
     "hash": "fa9cc79e70fb00eb2aa70863c05e008271c255affd1e14192f26540239c3a213",
-    "last_updated": "2026-06-25T19:36:14.000Z",
+    "last_updated": "2026-06-25T19:36:15.000Z",
     "packageCount": 2,
     "packages": {
       "lereldarion.unity-shaders": {
@@ -71289,7 +71612,7 @@
     "id": "com.ajisaiflow.vpm",
     "author": "AjisaiFlow",
     "hash": "9a1f0432e7a0f5717b17f204871b89051572f5b0b2e3f14551dd2fc302797716",
-    "last_updated": "2026-12-14T19:46:02.000Z",
+    "last_updated": "2026-12-14T19:46:03.000Z",
     "packageCount": 4,
     "packages": {
       "net.ajisaiflow.anti-ripping": {
@@ -74162,7 +74485,7 @@
     "id": "com.lightbulb.vpm",
     "author": "Lightbulb",
     "hash": "f808f1c2678a53d268508fb730a7ef1bc44e728a79a622ae5f7f25297897fb57",
-    "last_updated": "2026-12-20T01:55:51.000Z",
+    "last_updated": "2026-12-20T23:33:50.000Z",
     "packageCount": 1,
     "packages": {
       "com.lightbulb.world-tools": {
@@ -77002,7 +77325,7 @@
     "id": "net.magma-mc.packages",
     "author": "MagmaMc",
     "hash": "d1300df8dc6f8a9c54c16d1723e06d10381ba1633210dea1fdae41388b3a5502",
-    "last_updated": "2026-11-10T20:24:15.000Z",
+    "last_updated": "2026-11-10T20:24:16.000Z",
     "packageCount": 7,
     "packages": {
       "net.magma-mc.shaders": {
@@ -77928,7 +78251,7 @@
     "id": "com.mattshark.openflight.repo",
     "author": "Mattshark89, Happyrobot33",
     "hash": "2659e37b23cc128e891c29a39e5bccda5a60665b585cf2406941eca4e5123520",
-    "last_updated": "2026-12-02T02:27:43.000Z",
+    "last_updated": "2026-12-02T02:27:39.000Z",
     "packageCount": 1,
     "packages": {
       "com.mattshark.openflight": {
@@ -82738,7 +83061,7 @@
     "id": "com.natane.toonshader.listing",
     "author": "Natane",
     "hash": "52f1f351d656da2afce5596eb6e8ac183fba63a3c7d3b46842bfd3dd2cc87abb",
-    "last_updated": "2026-11-12T14:27:08.000Z",
+    "last_updated": "2026-11-12T14:27:09.000Z",
     "packageCount": 1,
     "packages": {
       "com.natane.toonshader": {
@@ -84450,8 +84773,8 @@
     "name": "Avatar Recovery Unity",
     "id": "com.nickel-jp.repos.avatar-recovery",
     "author": "Nickel-JP",
-    "hash": "bf5527a9fe4fcd845f930de02d9b79399edf16bad39a4323d8e52405554819e2",
-    "last_updated": "2026-12-19T16:58:46.000Z",
+    "hash": "cf7f75e38802e5fddf96d9d67271c7afd42337ceaaa2119f1f6a70665d4177b6",
+    "last_updated": "2026-12-21T02:16:16.000Z",
     "packageCount": 1,
     "packages": {
       "com.nickel-jp.avatar-recovery": {
@@ -84459,7 +84782,7 @@
         "name": "com.nickel-jp.avatar-recovery",
         "displayName": "Avatar Recovery",
         "description": "Unity Editor tools for recovering VRChat avatar, world, prop, and avatar part assets from VRCA/VRCW/VRCP/VRCAP files.",
-        "latestVersion": "2.0.7",
+        "latestVersion": "2.0.8",
         "versionCount": 3,
         "keywords": [
           "vrchat",
@@ -84479,6 +84802,18 @@
           "url": "https://github.com/Nickel-JP"
         },
         "versions": {
+          "2.0.8": {
+            "version": "2.0.8",
+            "name": "com.nickel-jp.avatar-recovery",
+            "displayName": "Avatar Recovery",
+            "description": "Unity Editor tools for recovering VRChat avatar, world, prop, and avatar part assets from VRCA/VRCW/VRCP/VRCAP files.",
+            "url": "https://nickel-jp.github.io/avatar-recovery-unity/packages/com.nickel-jp.avatar-recovery-2.0.8.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.base": ">=3.10.5 <3.11.0"
+            }
+          },
           "2.0.7": {
             "version": "2.0.7",
             "name": "com.nickel-jp.avatar-recovery",
@@ -84497,18 +84832,6 @@
             "displayName": "Avatar Recovery",
             "description": "Unity Editor tools for recovering VRChat avatar, world, prop, and avatar part assets from VRCA/VRCW/VRCP/VRCAP files.",
             "url": "https://nickel-jp.github.io/avatar-recovery-unity/packages/com.nickel-jp.avatar-recovery-2.0.6.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.base": ">=3.10.5 <3.11.0"
-            }
-          },
-          "2.0.5": {
-            "version": "2.0.5",
-            "name": "com.nickel-jp.avatar-recovery",
-            "displayName": "Avatar Recovery",
-            "description": "Unity Editor tools for recovering VRChat avatar, world, prop, and avatar part assets from VRCA/VRCW/VRCP/VRCAP files.",
-            "url": "https://nickel-jp.github.io/avatar-recovery-unity/packages/com.nickel-jp.avatar-recovery-2.0.5.zip",
             "zipSha256": null,
             "unity": "2022.3",
             "vpmDependencies": {
@@ -84943,7 +85266,7 @@
     "id": "com.njsgdd10086.vpm-repo",
     "author": "ATRI_NAIXU",
     "hash": "8eb7ef3d40daad7419a0265faf691b20f3070224ef1502e661bf9162c3b2c517",
-    "last_updated": "2026-12-20T00:04:15.000Z",
+    "last_updated": "2026-12-21T02:03:06.000Z",
     "packageCount": 3,
     "packages": {
       "com.atrinaxu.nontoon.lightlimit": {
@@ -85826,7 +86149,7 @@
     "id": "com.puddingkc.vpm-listing",
     "author": "PuddingKC",
     "hash": "f240f36289d0cc5747481bc9b789e2732c1ec1f494a82fe81e90c798c0fde67c",
-    "last_updated": "2026-07-04T04:18:33.000Z",
+    "last_updated": "2026-07-04T04:18:32.000Z",
     "packageCount": 3,
     "packages": {
       "com.puddingkc.ma-radial-control": {
@@ -86311,7 +86634,7 @@
     "id": "com.nyaohtech.vpm",
     "author": "nyaohtech",
     "hash": "0a6fca8bd08ff1a6e59b1d420feaf259a9cf913096dff3a67302704db2882377",
-    "last_updated": "2026-12-19T09:14:07.000Z",
+    "last_updated": "2026-12-20T09:24:15.000Z",
     "packageCount": 5,
     "packages": {
       "com.nyaohtech.avatorperformancechecker": {
@@ -89639,7 +89962,7 @@
     "id": "dev.omelette_ak.vpm",
     "author": "omeletteak",
     "hash": "87cd6506aa825e26b64761abbbe030e0e11ea7ac963a055d927af38e95a30b11",
-    "last_updated": "2026-06-23T11:45:39.000Z",
+    "last_updated": "2026-06-23T11:45:38.000Z",
     "packageCount": 1,
     "packages": {
       "dev.omelette_ak.vrcloth-declipper": {
@@ -113293,7 +113616,7 @@
     "id": "io.github.rurre.vpm",
     "author": "Pumkin",
     "hash": "a521b62454534e8ac91259065780938a307d6c87b5fc436008c7dfc95e5da1f4",
-    "last_updated": "2026-08-27T18:55:06.000Z",
+    "last_updated": "2026-08-27T18:55:05.000Z",
     "packageCount": 3,
     "packages": {
       "io.github.rurre.pumkinsavatartools": {
@@ -117017,8 +117340,8 @@
     "name": "Neigerium VPM Repository",
     "id": "com.neigerium.vpm-repos",
     "author": "Snow1226",
-    "hash": "435a41f9d629dfc36a740c945bdd68708d17858b5f4a061468ce8832836c3b3d",
-    "last_updated": "2026-12-18T14:13:34.000Z",
+    "hash": "f7cd5b8621dd1874922122ad67adb25e3a7b4480f20520b62b764d9197d530d6",
+    "last_updated": "2026-12-20T14:33:53.000Z",
     "packageCount": 2,
     "packages": {
       "neigerium.physicsconverter": {
@@ -117026,8 +117349,8 @@
         "name": "neigerium.physicsconverter",
         "displayName": "PhysicsConverter",
         "description": "Convert VRC Physbone to ImitatedPhysics and Avatar export for VMCMod",
-        "latestVersion": "1.1.3",
-        "versionCount": 19,
+        "latestVersion": "1.1.4",
+        "versionCount": 20,
         "keywords": [],
         "unity": "2022.3",
         "author": {
@@ -117035,6 +117358,19 @@
           "url": "https://github.com/Snow1226/PhysicsConverter"
         },
         "versions": {
+          "1.1.4": {
+            "version": "1.1.4",
+            "name": "neigerium.physicsconverter",
+            "displayName": "PhysicsConverter",
+            "description": "Convert VRC Physbone to ImitatedPhysics and Avatar export for VMCMod",
+            "url": "https://github.com/Snow1226/PhysicsConverter/releases/download/1.1.4/neigerium.physicsconverter.1.1.4.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": "^3.10.1",
+              "neigerium.imitatedphysics": ">=0.0.1"
+            }
+          },
           "1.1.3": {
             "version": "1.1.3",
             "name": "neigerium.physicsconverter",
@@ -117275,8 +117611,8 @@
         "name": "neigerium.imitatedphysics",
         "displayName": "Imitated Physics",
         "description": "Alternative scripts for VRC PhysBone for use outside of VRC",
-        "latestVersion": "0.1.4",
-        "versionCount": 5,
+        "latestVersion": "0.1.5",
+        "versionCount": 6,
         "keywords": [],
         "unity": "2021.3",
         "author": {
@@ -117284,6 +117620,16 @@
           "url": "https://github.com/Snow1226/ImitatedPhysics"
         },
         "versions": {
+          "0.1.5": {
+            "version": "0.1.5",
+            "name": "neigerium.imitatedphysics",
+            "displayName": "Imitated Physics",
+            "description": "Alternative scripts for VRC PhysBone for use outside of VRC",
+            "url": "https://github.com/Snow1226/ImitatedPhysics/releases/download/0.1.5/neigerium.imitatedphysics.0.1.5.zip",
+            "zipSha256": null,
+            "unity": "2021.3",
+            "vpmDependencies": {}
+          },
           "0.1.4": {
             "version": "0.1.4",
             "name": "neigerium.imitatedphysics",
@@ -120146,8 +120492,8 @@
     "name": "yukiyosanako's VPM Repository",
     "id": "io.github.ykysnk.vpm",
     "author": "yukiyosanako / ゆきよさなこ",
-    "hash": "1e4fa2e75d6b1ac62a14ad242077215f240a1b8a9c561b2389bd783eeed61f29",
-    "last_updated": "2026-12-19T20:21:45.000Z",
+    "hash": "d718519d02047dba7164e8d90429951b1575fa3dac7bdcab9595cfd08dfbd3de",
+    "last_updated": "2026-12-20T17:47:49.000Z",
     "packageCount": 18,
     "packages": {
       "io.github.ykysnk.utils": {
@@ -124275,8 +124621,8 @@
         "name": "io.github.ykysnk.localization",
         "displayName": "Localization",
         "description": "Key-based editor localization for VPM and Unity: one asset per language, keys in UXML, live language switching, and JSON/PO import and export.",
-        "latestVersion": "1.1.0",
-        "versionCount": 46,
+        "latestVersion": "1.2.0",
+        "versionCount": 47,
         "keywords": [
           "unity",
           "vpm",
@@ -124294,6 +124640,18 @@
           "url": "https://github.com/T2PeNBiX99wcoxKv3A4g"
         },
         "versions": {
+          "1.2.0": {
+            "version": "1.2.0",
+            "name": "io.github.ykysnk.localization",
+            "displayName": "Localization",
+            "description": "Key-based editor localization for VPM and Unity: one asset per language, keys in UXML, live language switching, and JSON/PO import and export.",
+            "url": "https://github.com/T2PeNBiX99wcoxKv3A4g/VPM.Localization/releases/download/1.2.0/io.github.ykysnk.localization-1.2.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "io.github.ykysnk.utils": ">=0.33.2"
+            }
+          },
           "1.1.0": {
             "version": "1.1.0",
             "name": "io.github.ykysnk.localization",
@@ -124835,8 +125193,8 @@
         "name": "io.github.ykysnk.yky-toolkit",
         "displayName": "YKY Toolkit",
         "description": "Editor toolkit for Unity: a UPM package installer, import watcher, delete history, resource monitor, cache cleanup and an enhanced transform inspector.",
-        "latestVersion": "1.5.3",
-        "versionCount": 59,
+        "latestVersion": "1.5.4",
+        "versionCount": 60,
         "keywords": [
           "unity",
           "vpm",
@@ -124854,6 +125212,19 @@
           "url": "https://github.com/T2PeNBiX99wcoxKv3A4g"
         },
         "versions": {
+          "1.5.4": {
+            "version": "1.5.4",
+            "name": "io.github.ykysnk.yky-toolkit",
+            "displayName": "YKY Toolkit",
+            "description": "Editor toolkit for Unity: a UPM package installer, import watcher, delete history, resource monitor, cache cleanup and an enhanced transform inspector.",
+            "url": "https://github.com/T2PeNBiX99wcoxKv3A4g/VPM.YKYToolKit/releases/download/1.5.4/io.github.ykysnk.yky-toolkit-1.5.4.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "io.github.ykysnk.utils": ">=1.11.1",
+              "io.github.ykysnk.localization": ">=1.1.0"
+            }
+          },
           "1.5.3": {
             "version": "1.5.3",
             "name": "io.github.ykysnk.yky-toolkit",
@@ -132291,7 +132662,7 @@
     "id": "com.tsukumodo.avatar-omamori.listing",
     "author": "tsukumodo",
     "hash": "59f5a86438b7e491f191266ac13022138d90c0aee2cfec0eb8a99823c588cbe2",
-    "last_updated": "2026-12-12T11:19:06.000Z",
+    "last_updated": "2026-12-12T11:19:07.000Z",
     "packageCount": 1,
     "packages": {
       "com.tsukumodo.avatar-omamori": {
@@ -132490,7 +132861,7 @@
     "id": "io.github.tumayouzyo.tools",
     "author": "tumayouzyo",
     "hash": "30c3d971761241c4e6f1c5a55b9b6fdb25537668ed0e4871b043c8a9def43f64",
-    "last_updated": "2026-12-20T02:25:48.000Z",
+    "last_updated": "2026-12-21T02:11:05.000Z",
     "packageCount": 3,
     "packages": {
       "io.github.tumayouzyo.fx-facial-assistant": {
@@ -135022,8 +135393,8 @@
     "name": "VRCFury Repo",
     "id": "com.vrcfury.vcc",
     "author": "VRCFury Developers",
-    "hash": "88b209e55b3c75d5efa35874d20f746ece42cea7bb5893349b01d7cbff12f7d3",
-    "last_updated": "2026-12-20T03:34:03.000Z",
+    "hash": "5c3a41d484b77168890bc9d257fbbc1eb8fa277cd0d07dbfda9148fa287acf3c",
+    "last_updated": "2026-12-21T03:52:03.000Z",
     "packageCount": 1,
     "packages": {
       "com.vrcfury.vrcfury": {
@@ -150370,137 +150741,17 @@
     "name": "Vixens Toolbox",
     "id": "com.vixencreations.vixens-toolbox.listing",
     "author": "Vixenlicous",
-    "hash": "4d532a443564423b4825e2b3a0dd7ba7ae26cb3333e0322e49008c9aae385d29",
-    "last_updated": "2026-12-12T00:45:47.000Z",
+    "hash": "6f00db758ad471ef5c2d184de2b47398fdfd30e02dd787f5ff176e12fdce989f",
+    "last_updated": "2026-12-20T20:43:27.000Z",
     "packageCount": 3,
     "packages": {
-      "com.vixencreations.vixforge-shaders": {
-        "id": "com.vixencreations.vixforge-shaders",
-        "name": "com.vixencreations.vixforge-shaders",
-        "displayName": "VixForge Shaders",
-        "description": "All six VixForge shaders: Latex Ultra, Toon, Clothing Pro, Fur Pro, World Surface and World Fur, with the Shader Hub and its tools. This is the previous release; the newest version comes out first on Gumroad. Use either this package or the Gumroad copy in a project, not both.",
-        "latestVersion": "5.12.0",
-        "versionCount": 8,
-        "keywords": [
-          "shaders",
-          "latex",
-          "toon",
-          "fur",
-          "clothing",
-          "world shaders"
-        ],
-        "unity": "2022.3",
-        "author": {
-          "name": "VixenCreations",
-          "email": "Vixenlicious@outlook.com",
-          "url": "https://github.com/VixenCreations"
-        },
-        "versions": {
-          "5.12.0": {
-            "version": "5.12.0",
-            "name": "com.vixencreations.vixforge-shaders",
-            "displayName": "VixForge Shaders",
-            "description": "All six VixForge shaders: Latex Ultra, Toon, Clothing Pro, Fur Pro, World Surface and World Fur, with the Shader Hub and its tools. This is the previous release; the newest version comes out first on Gumroad. Use either this package or the Gumroad copy in a project, not both.",
-            "url": "https://github.com/VixenCreations/VixenToolBox/releases/download/vixforge-shaders-5.12.0/com.vixencreations.vixforge-shaders-5.12.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.base": "^3.7.0"
-            }
-          },
-          "5.11.0": {
-            "version": "5.11.0",
-            "name": "com.vixencreations.vixforge-shaders",
-            "displayName": "VixForge Shaders",
-            "description": "All six VixForge shaders: Latex Ultra, Toon, Clothing Pro, Fur Pro, World Surface and World Fur, with the Shader Hub and its tools. This is the previous release; the newest version comes out first on Gumroad. Use either this package or the Gumroad copy in a project, not both.",
-            "url": "https://github.com/VixenCreations/VixenToolBox/releases/download/vixforge-shaders-5.11.0/com.vixencreations.vixforge-shaders-5.11.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.base": "^3.7.0"
-            }
-          },
-          "5.10.1": {
-            "version": "5.10.1",
-            "name": "com.vixencreations.vixforge-shaders",
-            "displayName": "VixForge Shaders",
-            "description": "All six VixForge shaders: Latex Ultra, Toon, Clothing Pro, Fur Pro, World Surface and World Fur, with the Shader Hub and its tools. This is the previous release; the newest version comes out first on Gumroad. Use either this package or the Gumroad copy in a project, not both.",
-            "url": "https://github.com/VixenCreations/VixenToolBox/releases/download/vixforge-shaders-5.10.1/com.vixencreations.vixforge-shaders-5.10.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.base": "^3.7.0"
-            }
-          },
-          "5.10.0": {
-            "version": "5.10.0",
-            "name": "com.vixencreations.vixforge-shaders",
-            "displayName": "VixForge Shaders",
-            "description": "All six VixForge shaders: Latex Ultra, Toon, Clothing Pro, Fur Pro, World Surface and World Fur, with the Shader Hub and its tools. This is the previous release; the newest version comes out first on Gumroad. Use either this package or the Gumroad copy in a project, not both.",
-            "url": "https://github.com/VixenCreations/VixenToolBox/releases/download/vixforge-shaders-5.10.0/com.vixencreations.vixforge-shaders-5.10.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.base": "^3.7.0"
-            }
-          },
-          "5.8.0": {
-            "version": "5.8.0",
-            "name": "com.vixencreations.vixforge-shaders",
-            "displayName": "VixForge Shaders",
-            "description": "All six VixForge shaders: Latex Ultra, Toon, Clothing Pro, Fur Pro, World Surface and World Fur, with the Shader Hub and its tools. This is the previous release; the newest version comes out first on Gumroad. Use either this package or the Gumroad copy in a project, not both.",
-            "url": "https://github.com/VixenCreations/VixenToolBox/releases/download/vixforge-shaders-5.8.0/com.vixencreations.vixforge-shaders-5.8.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.base": "^3.7.0"
-            }
-          },
-          "5.7.0": {
-            "version": "5.7.0",
-            "name": "com.vixencreations.vixforge-shaders",
-            "displayName": "VixForge Shaders",
-            "description": "All six VixForge shaders: Latex Ultra, Toon, Clothing Pro, Fur Pro, World Surface and World Fur, with the Shader Hub and its tools. This is the previous release; the newest version comes out first on Gumroad. Use either this package or the Gumroad copy in a project, not both.",
-            "url": "https://github.com/VixenCreations/VixenToolBox/releases/download/vixforge-shaders-5.7.0/com.vixencreations.vixforge-shaders-5.7.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.base": "^3.7.0"
-            }
-          },
-          "5.6.1": {
-            "version": "5.6.1",
-            "name": "com.vixencreations.vixforge-shaders",
-            "displayName": "VixForge Shaders",
-            "description": "All six VixForge shaders: Latex Ultra, Toon, Clothing Pro, Fur Pro, World Surface and World Fur, with the Shader Hub and its tools. This is the previous release; the newest version comes out first on Gumroad. Use either this package or the Gumroad copy in a project, not both.",
-            "url": "https://github.com/VixenCreations/VixenToolBox/releases/download/vixforge-shaders-5.6.1/com.vixencreations.vixforge-shaders-5.6.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.base": "^3.7.0"
-            }
-          },
-          "5.6.0": {
-            "version": "5.6.0",
-            "name": "com.vixencreations.vixforge-shaders",
-            "displayName": "VixForge Shaders",
-            "description": "All six VixForge shaders: Latex Ultra, Toon, Clothing Pro, Fur Pro, World Surface and World Fur, with the Shader Hub and its tools. This is the previous release; the newest version comes out first on Gumroad. Use either this package or the Gumroad copy in a project, not both.",
-            "url": "https://github.com/VixenCreations/VixenToolBox/releases/download/vixforge-shaders-5.6.0/com.vixencreations.vixforge-shaders-5.6.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrchat.base": "^3.7.0"
-            }
-          }
-        }
-      },
       "com.vixencreations.vixens-toolbox": {
         "id": "com.vixencreations.vixens-toolbox",
         "name": "com.vixencreations.vixens-toolbox",
         "displayName": "Vixen Tool Box",
         "description": "A Feature-rich suite of Unity Editor tools for VRChat creators, hand-built by VixForge Interactive supporting both Avatars and Worlds with over 4,500 Downloads!",
-        "latestVersion": "2.24.0",
-        "versionCount": 62,
+        "latestVersion": "2.24.1",
+        "versionCount": 63,
         "keywords": [
           "shaders",
           "tools",
@@ -150514,6 +150765,18 @@
           "url": "https://github.com/VixenCreations"
         },
         "versions": {
+          "2.24.1": {
+            "version": "2.24.1",
+            "name": "com.vixencreations.vixens-toolbox",
+            "displayName": "Vixen Tool Box",
+            "description": "A Feature-rich suite of Unity Editor tools for VRChat creators, hand-built by VixForge Interactive supporting both Avatars and Worlds with over 4,500 Downloads!",
+            "url": "https://github.com/VixenCreations/VixenToolBox/releases/download/2.24.1/com.vixen.tools-2.24.1.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.base": "^3.10.3"
+            }
+          },
           "2.24.0": {
             "version": "2.24.0",
             "name": "com.vixencreations.vixens-toolbox",
@@ -151268,6 +151531,138 @@
           }
         }
       },
+      "com.vixencreations.vixforge-shaders": {
+        "id": "com.vixencreations.vixforge-shaders",
+        "name": "com.vixencreations.vixforge-shaders",
+        "displayName": "VixForge Shaders",
+        "description": "All six VixForge shaders: Latex Ultra, Toon, Clothing Pro, Fur Pro, World Surface and World Fur, with the Shader Hub and its tools. This is the previous release; the newest version comes out first on Gumroad. Use either this package or the Gumroad copy in a project, not both.",
+        "latestVersion": "5.12.1",
+        "versionCount": 9,
+        "keywords": [
+          "shaders",
+          "latex",
+          "toon",
+          "fur",
+          "clothing",
+          "world shaders"
+        ],
+        "unity": "2022.3",
+        "author": {
+          "name": "VixenCreations",
+          "email": "Vixenlicious@outlook.com",
+          "url": "https://github.com/VixenCreations"
+        },
+        "versions": {
+          "5.12.1": {
+            "version": "5.12.1",
+            "name": "com.vixencreations.vixforge-shaders",
+            "displayName": "VixForge Shaders",
+            "description": "All six VixForge shaders: Latex Ultra, Toon, Clothing Pro, Fur Pro, World Surface and World Fur, with the Shader Hub and its tools. This is the previous release; the newest version comes out first on Gumroad. Use either this package or the Gumroad copy in a project, not both.",
+            "url": "https://github.com/VixenCreations/VixenToolBox/releases/download/vixforge-shaders-5.12.1/com.vixencreations.vixforge-shaders-5.12.1.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.base": "^3.7.0"
+            }
+          },
+          "5.12.0": {
+            "version": "5.12.0",
+            "name": "com.vixencreations.vixforge-shaders",
+            "displayName": "VixForge Shaders",
+            "description": "All six VixForge shaders: Latex Ultra, Toon, Clothing Pro, Fur Pro, World Surface and World Fur, with the Shader Hub and its tools. This is the previous release; the newest version comes out first on Gumroad. Use either this package or the Gumroad copy in a project, not both.",
+            "url": "https://github.com/VixenCreations/VixenToolBox/releases/download/vixforge-shaders-5.12.0/com.vixencreations.vixforge-shaders-5.12.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.base": "^3.7.0"
+            }
+          },
+          "5.11.0": {
+            "version": "5.11.0",
+            "name": "com.vixencreations.vixforge-shaders",
+            "displayName": "VixForge Shaders",
+            "description": "All six VixForge shaders: Latex Ultra, Toon, Clothing Pro, Fur Pro, World Surface and World Fur, with the Shader Hub and its tools. This is the previous release; the newest version comes out first on Gumroad. Use either this package or the Gumroad copy in a project, not both.",
+            "url": "https://github.com/VixenCreations/VixenToolBox/releases/download/vixforge-shaders-5.11.0/com.vixencreations.vixforge-shaders-5.11.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.base": "^3.7.0"
+            }
+          },
+          "5.10.1": {
+            "version": "5.10.1",
+            "name": "com.vixencreations.vixforge-shaders",
+            "displayName": "VixForge Shaders",
+            "description": "All six VixForge shaders: Latex Ultra, Toon, Clothing Pro, Fur Pro, World Surface and World Fur, with the Shader Hub and its tools. This is the previous release; the newest version comes out first on Gumroad. Use either this package or the Gumroad copy in a project, not both.",
+            "url": "https://github.com/VixenCreations/VixenToolBox/releases/download/vixforge-shaders-5.10.1/com.vixencreations.vixforge-shaders-5.10.1.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.base": "^3.7.0"
+            }
+          },
+          "5.10.0": {
+            "version": "5.10.0",
+            "name": "com.vixencreations.vixforge-shaders",
+            "displayName": "VixForge Shaders",
+            "description": "All six VixForge shaders: Latex Ultra, Toon, Clothing Pro, Fur Pro, World Surface and World Fur, with the Shader Hub and its tools. This is the previous release; the newest version comes out first on Gumroad. Use either this package or the Gumroad copy in a project, not both.",
+            "url": "https://github.com/VixenCreations/VixenToolBox/releases/download/vixforge-shaders-5.10.0/com.vixencreations.vixforge-shaders-5.10.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.base": "^3.7.0"
+            }
+          },
+          "5.8.0": {
+            "version": "5.8.0",
+            "name": "com.vixencreations.vixforge-shaders",
+            "displayName": "VixForge Shaders",
+            "description": "All six VixForge shaders: Latex Ultra, Toon, Clothing Pro, Fur Pro, World Surface and World Fur, with the Shader Hub and its tools. This is the previous release; the newest version comes out first on Gumroad. Use either this package or the Gumroad copy in a project, not both.",
+            "url": "https://github.com/VixenCreations/VixenToolBox/releases/download/vixforge-shaders-5.8.0/com.vixencreations.vixforge-shaders-5.8.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.base": "^3.7.0"
+            }
+          },
+          "5.7.0": {
+            "version": "5.7.0",
+            "name": "com.vixencreations.vixforge-shaders",
+            "displayName": "VixForge Shaders",
+            "description": "All six VixForge shaders: Latex Ultra, Toon, Clothing Pro, Fur Pro, World Surface and World Fur, with the Shader Hub and its tools. This is the previous release; the newest version comes out first on Gumroad. Use either this package or the Gumroad copy in a project, not both.",
+            "url": "https://github.com/VixenCreations/VixenToolBox/releases/download/vixforge-shaders-5.7.0/com.vixencreations.vixforge-shaders-5.7.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.base": "^3.7.0"
+            }
+          },
+          "5.6.1": {
+            "version": "5.6.1",
+            "name": "com.vixencreations.vixforge-shaders",
+            "displayName": "VixForge Shaders",
+            "description": "All six VixForge shaders: Latex Ultra, Toon, Clothing Pro, Fur Pro, World Surface and World Fur, with the Shader Hub and its tools. This is the previous release; the newest version comes out first on Gumroad. Use either this package or the Gumroad copy in a project, not both.",
+            "url": "https://github.com/VixenCreations/VixenToolBox/releases/download/vixforge-shaders-5.6.1/com.vixencreations.vixforge-shaders-5.6.1.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.base": "^3.7.0"
+            }
+          },
+          "5.6.0": {
+            "version": "5.6.0",
+            "name": "com.vixencreations.vixforge-shaders",
+            "displayName": "VixForge Shaders",
+            "description": "All six VixForge shaders: Latex Ultra, Toon, Clothing Pro, Fur Pro, World Surface and World Fur, with the Shader Hub and its tools. This is the previous release; the newest version comes out first on Gumroad. Use either this package or the Gumroad copy in a project, not both.",
+            "url": "https://github.com/VixenCreations/VixenToolBox/releases/download/vixforge-shaders-5.6.0/com.vixencreations.vixforge-shaders-5.6.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.base": "^3.7.0"
+            }
+          }
+        }
+      },
       "com.vixencreations.vixen-mmd": {
         "id": "com.vixencreations.vixen-mmd",
         "name": "com.vixencreations.vixen-mmd",
@@ -151312,7 +151707,7 @@
     "id": "io.mekabu.vpm-repository",
     "author": "contact@mekabu.io",
     "hash": "afb531d339483772668bf9b0fbe2f91415a0d37733b4adad67544741ae03cb2e",
-    "last_updated": "2026-12-20T03:32:24.000Z",
+    "last_updated": "2026-12-21T03:47:24.000Z",
     "packageCount": 2,
     "packages": {
       "com.mekabu.blendshape-animation-creator": {
@@ -160634,7 +161029,7 @@
     "id": "org.azuretek.vpm",
     "author": "kobi32768",
     "hash": "9afa17a9cee430b616075de3b61791fa9b017b425564b6b56bd38722425d00db",
-    "last_updated": "2026-11-19T01:58:41.000Z",
+    "last_updated": "2026-12-20T10:32:52.000Z",
     "packageCount": 1,
     "packages": {
       "org.azuretek.copy-transform-shortcut": {
@@ -161104,8 +161499,8 @@
     "name": "BluWizard LABS Repository",
     "id": "net.bluwizard.vpmlist",
     "author": "BluWizard",
-    "hash": "a54b3f07d29240d77d2765d8adb347a7df109110d4fc056ae8c9606a606205fb",
-    "last_updated": "2026-12-08T01:13:00.000Z",
+    "hash": "c8a080be8a96eed46356bf548c45f647828a8d3a4c1accfc86d8b1dca28d0dac",
+    "last_updated": "2026-12-20T06:12:47.000Z",
     "packageCount": 6,
     "packages": {
       "net.bluwizard.hierarchy": {
@@ -161113,8 +161508,8 @@
         "name": "net.bluwizard.hierarchy",
         "displayName": "BluWizard LABS - Enhanced Hierarchy System",
         "description": "Blu's personal editor enhancement system that introduces an improved Hierarchy look for Unity, tailored made for VRChat Creators.",
-        "latestVersion": "1.15.1",
-        "versionCount": 55,
+        "latestVersion": "1.15.2",
+        "versionCount": 56,
         "keywords": [],
         "unity": "2021.3",
         "author": {
@@ -161123,6 +161518,16 @@
           "url": "https://vpm.bluwizard.net"
         },
         "versions": {
+          "1.15.2": {
+            "version": "1.15.2",
+            "name": "net.bluwizard.hierarchy",
+            "displayName": "BluWizard LABS - Enhanced Hierarchy System",
+            "description": "Blu's personal editor enhancement system that introduces an improved Hierarchy look for Unity, tailored made for VRChat Creators.",
+            "url": "https://github.com/BluWizard10/Blu-Hierarchy/releases/download/1.15.2/net.bluwizard.hierarchy-1.15.2.zip",
+            "zipSha256": null,
+            "unity": "2021.3",
+            "vpmDependencies": {}
+          },
           "1.15.1": {
             "version": "1.15.1",
             "name": "net.bluwizard.hierarchy",
@@ -162466,8 +162871,8 @@
         "name": "net.bluwizard.preview",
         "displayName": "BluWizard LABS - Preview",
         "description": "Lighting Preview Scene for basic Avatar Creation.",
-        "latestVersion": "0.1.0",
-        "versionCount": 1,
+        "latestVersion": "0.1.1",
+        "versionCount": 2,
         "keywords": [],
         "unity": "6000.0",
         "author": {
@@ -162476,6 +162881,16 @@
           "url": "https://vpm.bluwizard.net"
         },
         "versions": {
+          "0.1.1": {
+            "version": "0.1.1",
+            "name": "net.bluwizard.preview",
+            "displayName": "BluWizard LABS - Preview",
+            "description": "Lighting Preview Scene for basic Avatar Creation.",
+            "url": "https://github.com/BluWizard10/Preview/releases/download/0.1.1/net.bluwizard.preview-0.1.1.zip",
+            "zipSha256": null,
+            "unity": "6000.0",
+            "vpmDependencies": {}
+          },
           "0.1.0": {
             "version": "0.1.0",
             "name": "net.bluwizard.preview",
@@ -163614,7 +164029,7 @@
     "id": "com.foulfoxhacks.vpm",
     "author": "FoulFoxHacks (Sammy The Femboy Puppy)",
     "hash": "0cb9f83febe1db5cb2df18254da1efa97994e3dc84fd2b6f1f95e3d83ebb81a7",
-    "last_updated": "2026-12-19T21:30:05.000Z",
+    "last_updated": "2026-12-20T21:47:24.000Z",
     "packageCount": 4,
     "packages": {
       "com.foulfoxhacks.betteryts": {
@@ -164054,7 +164469,7 @@
     "id": "com.gokoukotori.vpm",
     "author": "GokouKotori",
     "hash": "d14100744809b29c3a506cb3902efea4e24ae813037d5850748c0bdacaef91d9",
-    "last_updated": "2026-12-16T02:16:45.000Z",
+    "last_updated": "2026-12-16T02:16:44.000Z",
     "packageCount": 11,
     "packages": {
       "com.gokoukotori.posetune": {
@@ -165499,7 +165914,7 @@
     "name": "Hackebein's VPM Listing",
     "id": "dev.vpmm.public.hackebein",
     "author": "Hackebein",
-    "hash": "3ea447f60e409b6197def08ea3e24287a04ff855fcdaee4091f5f66f0df07492",
+    "hash": "c71597a2bc8c53d34c6209d7b42ff5ef4e62aec69228df2ae7a7517c4b4cc236",
     "last_updated": "2026-12-06T02:31:15.000Z",
     "packageCount": 14,
     "packages": {
@@ -166950,8 +167365,8 @@
         "name": "hackebein.vpm.packager",
         "displayName": "Hackebein's VPM Packager",
         "description": "Editor tools to edit VRChat VPM package.json files and export VPM zips.",
-        "latestVersion": "0.1.4",
-        "versionCount": 3,
+        "latestVersion": "0.2.0",
+        "versionCount": 4,
         "keywords": [],
         "unity": "2022.3",
         "author": {
@@ -166960,6 +167375,16 @@
           "url": "https://hackebein.dev"
         },
         "versions": {
+          "0.2.0": {
+            "version": "0.2.0",
+            "name": "hackebein.vpm.packager",
+            "displayName": "Hackebein's VPM Packager",
+            "description": "Editor tools to edit VRChat VPM package.json files and export VPM zips.",
+            "url": "https://github.com/Hackebein/hackebein.vpm.packager/releases/download/v0.2.0/hackebein.vpm.packager-0.2.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {}
+          },
           "0.1.4": {
             "version": "0.1.4",
             "name": "hackebein.vpm.packager",
@@ -168962,7 +169387,7 @@
     "id": "jp.hinasense.vpm",
     "author": "HinanoAira",
     "hash": "6101414a61af4480361097ebeaa841db500396ff4f3b1c47e3db8a078521a2fc",
-    "last_updated": "2026-12-20T03:00:01.000Z",
+    "last_updated": "2026-12-21T03:00:02.000Z",
     "packageCount": 2,
     "packages": {
       "jp.hinasense.liltoon.freak": {
@@ -198425,8 +198850,8 @@
     "name": "pipipigiken Packages",
     "id": "jp.pipipigiken.vpm",
     "author": "orange3134",
-    "hash": "9a7161d8e766a936f6fcd72dc53db1da2cba653ec23a31baf9156c4f49c27d3c",
-    "last_updated": "2026-12-20T01:12:12.000Z",
+    "hash": "dadc86869eb0ecab3c4bb210b6724b266b8d7664fdf13e80c434cac690032963",
+    "last_updated": "2026-12-21T02:18:56.000Z",
     "packageCount": 3,
     "packages": {
       "jp.pipipigiken.mpavatar-package": {
@@ -198588,14 +199013,26 @@
         "name": "jp.pipipigiken.resopon",
         "displayName": "ResoPon",
         "description": "Convert VRChat avatars to Resonite packages on Windows. Includes ResoPon.exe.",
-        "latestVersion": "1.0.0-alpha.3",
-        "versionCount": 3,
+        "latestVersion": "1.0.0",
+        "versionCount": 4,
         "keywords": [],
         "unity": "2022.3",
         "author": {
           "name": "orange3134"
         },
         "versions": {
+          "1.0.0": {
+            "version": "1.0.0",
+            "name": "jp.pipipigiken.resopon",
+            "displayName": "ResoPon",
+            "description": "Convert VRChat avatars to Resonite packages on Windows. Includes ResoPon.exe.",
+            "url": "https://github.com/orange3134/VRMtoResonitePackage/releases/download/v1.0.0/ResoPon.Unity-1.0.0.zip",
+            "zipSha256": null,
+            "unity": "2022.3",
+            "vpmDependencies": {
+              "com.vrchat.avatars": ">=3.0.0"
+            }
+          },
           "1.0.0-alpha.3": {
             "version": "1.0.0-alpha.3",
             "name": "jp.pipipigiken.resopon",
@@ -204507,7 +204944,7 @@
     "id": "dev.thry.vpm",
     "author": "Thryrallo",
     "hash": "0189583cd590af92f6337bf072cfea3211c6a3ca90738536d8f30bcd5fab82cb",
-    "last_updated": "2024-08-05T22:13:00.000Z",
+    "last_updated": "2024-08-05T22:13:01.000Z",
     "packageCount": 1,
     "packages": {
       "de.thryrallo.vrc.avatar-performance-tools": {
@@ -205618,7 +206055,7 @@
     "id": "dev.whyknot.vpm",
     "author": "WhyKnot",
     "hash": "f55a664e3a5350e1f2def05a18cb6fc37d603ce465f8e21da2aa6c169d28cf0c",
-    "last_updated": "2026-11-10T00:36:24.000Z",
+    "last_updated": "2026-11-10T00:36:22.000Z",
     "packageCount": 1,
     "packages": {
       "dev.whyknot.wk-vrcfury-qol": {
@@ -213817,7 +214254,7 @@
     "id": "io.github.vrclearn.filamented",
     "author": "VRCLearn",
     "hash": "e6c792391f024fdb7fdc0cdfd72a939e5666aa0e8eb5ccd0a7871c09769bf0ab",
-    "last_updated": "2026-12-18T17:08:35.000Z",
+    "last_updated": "2026-12-20T09:43:34.000Z",
     "packageCount": 1,
     "packages": {
       "s-ilent.filamented": {
@@ -213855,7 +214292,7 @@
     "id": "io.github.vrclearn.hierarchydecorator",
     "author": "VRCLearn",
     "hash": "d12f994fadcfa703a1492a887e7fa3a72ee592530b920e6b07d16e513f873f57",
-    "last_updated": "2026-12-18T17:08:43.000Z",
+    "last_updated": "2026-12-20T09:44:24.000Z",
     "packageCount": 2,
     "packages": {
       "com.vrclearn.hierarchydecorator": {
@@ -215863,1593 +216300,13 @@
   },
   {
     "url": "https://vrvlog.fun/exporter/index.json",
-    "name": "VR Vlog Packages",
-    "id": "com.vrvlog.packages",
+    "name": "Vrvlog - Exporter",
+    "id": "vrvlog.fun",
     "author": "VR Vlog",
-    "hash": "bc0c595f629e7db926931bcee7b2d7a3040efd15e8c4083a70140715fec4e46f",
+    "hash": null,
     "last_updated": "2026-12-20T03:25:50.000Z",
-    "packageCount": 5,
-    "packages": {
-      "com.anatawa12.avatar-optimizer": {
-        "id": "com.anatawa12.avatar-optimizer",
-        "name": "com.anatawa12.avatar-optimizer",
-        "displayName": "AAO: Avatar Optimizer",
-        "description": "Set of Anatawa12's Small Avatar Optimization Utilities",
-        "latestVersion": "1.9.25",
-        "versionCount": 1,
-        "keywords": [],
-        "unity": "2022.3",
-        "author": {
-          "name": "anatawa12",
-          "url": "https://anatawa12.com/"
-        },
-        "versions": {
-          "1.9.25": {
-            "version": "1.9.25",
-            "name": "com.anatawa12.avatar-optimizer",
-            "displayName": "AAO: Avatar Optimizer",
-            "description": "Set of Anatawa12's Small Avatar Optimization Utilities",
-            "url": "https://github.com/anatawa12/AvatarOptimizer/releases/download/v1.9.25/com.anatawa12.avatar-optimizer-1.9.25.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "nadena.dev.ndmf": ">=1.8.0 <2.0.0",
-              "com.vrchat.avatars": ">=3.7.0 <3.11.0"
-            }
-          }
-        }
-      },
-      "nadena.dev.ndmf": {
-        "id": "nadena.dev.ndmf",
-        "name": "nadena.dev.ndmf",
-        "displayName": "Non-Destructive Modular Framework",
-        "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
-        "latestVersion": "1.15.1",
-        "versionCount": 1,
-        "keywords": [],
-        "unity": "2022.3",
-        "author": {
-          "name": "bd_",
-          "email": "bd_@nadena.dev",
-          "url": "https://github.com/bdunderscore/ndmf"
-        },
-        "versions": {
-          "1.15.1": {
-            "version": "1.15.1",
-            "name": "nadena.dev.ndmf",
-            "displayName": "Non-Destructive Modular Framework",
-            "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
-            "url": "https://github.com/bdunderscore/ndmf/releases/download/1.15.1/nadena.dev.ndmf-1.15.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.unity.collections": "2.1.4",
-              "com.unity.mathematics": "1.2.6",
-              "com.unity.modules.animation": "1.0.0"
-            }
-          }
-        }
-      },
-      "com.vrvlog.liltoon-vrm-exporter": {
-        "id": "com.vrvlog.liltoon-vrm-exporter",
-        "name": "com.vrvlog.liltoon-vrm-exporter",
-        "displayName": "VR Vlog lilToon VRM Exporter",
-        "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-        "latestVersion": "2.2.0",
-        "versionCount": 121,
-        "keywords": [
-          "vrm",
-          "liltoon",
-          "exporter",
-          "vpm"
-        ],
-        "unity": "2022.3",
-        "author": {
-          "name": "VR Vlog"
-        },
-        "versions": {
-          "2.2.0": {
-            "version": "2.2.0",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v2.2.0/com.vrvlog.liltoon-vrm-exporter-2.2.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.anatawa12.avatar-optimizer": ">=1.7.0"
-            }
-          },
-          "2.1.3": {
-            "version": "2.1.3",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v2.1.3/com.vrvlog.liltoon-vrm-exporter-2.1.3.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.anatawa12.avatar-optimizer": ">=1.7.0"
-            }
-          },
-          "2.1.2": {
-            "version": "2.1.2",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v2.1.2/com.vrvlog.liltoon-vrm-exporter-2.1.2.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.anatawa12.avatar-optimizer": ">=1.7.0"
-            }
-          },
-          "2.1.1": {
-            "version": "2.1.1",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v2.1.1/com.vrvlog.liltoon-vrm-exporter-2.1.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.anatawa12.avatar-optimizer": ">=1.7.0"
-            }
-          },
-          "2.1.0": {
-            "version": "2.1.0",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v2.1.0/com.vrvlog.liltoon-vrm-exporter-2.1.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.anatawa12.avatar-optimizer": ">=1.7.0"
-            }
-          },
-          "2.0.2": {
-            "version": "2.0.2",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v2.0.2/com.vrvlog.liltoon-vrm-exporter-2.0.2.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "2.0.1": {
-            "version": "2.0.1",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v2.0.1/com.vrvlog.liltoon-vrm-exporter-2.0.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "2.0.0": {
-            "version": "2.0.0",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v2.0.0/com.vrvlog.liltoon-vrm-exporter-2.0.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "2.0.0-alpha.1": {
-            "version": "2.0.0-alpha.1",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v2.0.0-alpha.1/com.vrvlog.liltoon-vrm-exporter-2.0.0-alpha.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.17.0": {
-            "version": "1.17.0",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.17.0/com.vrvlog.liltoon-vrm-exporter-1.17.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.16.1": {
-            "version": "1.16.1",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.16.1/com.vrvlog.liltoon-vrm-exporter-1.16.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.15.2": {
-            "version": "1.15.2",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.15.2/com.vrvlog.liltoon-vrm-exporter-1.15.2.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.15.1": {
-            "version": "1.15.1",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.15.1/com.vrvlog.liltoon-vrm-exporter-1.15.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.15.0": {
-            "version": "1.15.0",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.15.0/com.vrvlog.liltoon-vrm-exporter-1.15.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.14.0": {
-            "version": "1.14.0",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.14.0/com.vrvlog.liltoon-vrm-exporter-1.14.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.13.0": {
-            "version": "1.13.0",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.13.0/com.vrvlog.liltoon-vrm-exporter-1.13.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.12.0": {
-            "version": "1.12.0",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.12.0/com.vrvlog.liltoon-vrm-exporter-1.12.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.11.0": {
-            "version": "1.11.0",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.11.0/com.vrvlog.liltoon-vrm-exporter-1.11.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.10.1": {
-            "version": "1.10.1",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.10.1/com.vrvlog.liltoon-vrm-exporter-1.10.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.10.0": {
-            "version": "1.10.0",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.10.0/com.vrvlog.liltoon-vrm-exporter-1.10.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.9.2": {
-            "version": "1.9.2",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.9.2/com.vrvlog.liltoon-vrm-exporter-1.9.2.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.9.1": {
-            "version": "1.9.1",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.9.1/com.vrvlog.liltoon-vrm-exporter-1.9.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.9.0": {
-            "version": "1.9.0",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.9.0/com.vrvlog.liltoon-vrm-exporter-1.9.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.8.0": {
-            "version": "1.8.0",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.8.0/com.vrvlog.liltoon-vrm-exporter-1.8.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.7.1": {
-            "version": "1.7.1",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.7.1/com.vrvlog.liltoon-vrm-exporter-1.7.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.7.0": {
-            "version": "1.7.0",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.7.0/com.vrvlog.liltoon-vrm-exporter-1.7.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.6.0": {
-            "version": "1.6.0",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.6.0/com.vrvlog.liltoon-vrm-exporter-1.6.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.5.4": {
-            "version": "1.5.4",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.5.4/com.vrvlog.liltoon-vrm-exporter-1.5.4.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.5.3": {
-            "version": "1.5.3",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.5.3/com.vrvlog.liltoon-vrm-exporter-1.5.3.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.5.2": {
-            "version": "1.5.2",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.5.2/com.vrvlog.liltoon-vrm-exporter-1.5.2.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.5.1": {
-            "version": "1.5.1",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.5.1/com.vrvlog.liltoon-vrm-exporter-1.5.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.5.0": {
-            "version": "1.5.0",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.5.0/com.vrvlog.liltoon-vrm-exporter-1.5.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.4.4": {
-            "version": "1.4.4",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.4.4/com.vrvlog.liltoon-vrm-exporter-1.4.4.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.4.3": {
-            "version": "1.4.3",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.4.3/com.vrvlog.liltoon-vrm-exporter-1.4.3.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.4.2": {
-            "version": "1.4.2",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.4.2/com.vrvlog.liltoon-vrm-exporter-1.4.2.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.4.1": {
-            "version": "1.4.1",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.4.1/com.vrvlog.liltoon-vrm-exporter-1.4.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.4.0": {
-            "version": "1.4.0",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.4.0/com.vrvlog.liltoon-vrm-exporter-1.4.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.3.6": {
-            "version": "1.3.6",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.3.6/com.vrvlog.liltoon-vrm-exporter-1.3.6.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.3.5": {
-            "version": "1.3.5",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.3.5/com.vrvlog.liltoon-vrm-exporter-1.3.5.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.3.4": {
-            "version": "1.3.4",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.3.4/com.vrvlog.liltoon-vrm-exporter-1.3.4.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.3.3": {
-            "version": "1.3.3",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.3.3/com.vrvlog.liltoon-vrm-exporter-1.3.3.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.3.2": {
-            "version": "1.3.2",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.3.2/com.vrvlog.liltoon-vrm-exporter-1.3.2.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.3.1": {
-            "version": "1.3.1",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.3.1/com.vrvlog.liltoon-vrm-exporter-1.3.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.3.0": {
-            "version": "1.3.0",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.3.0/com.vrvlog.liltoon-vrm-exporter-1.3.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.2.0": {
-            "version": "1.2.0",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.2.0/com.vrvlog.liltoon-vrm-exporter-1.2.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.1.0": {
-            "version": "1.1.0",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.1.0/com.vrvlog.liltoon-vrm-exporter-1.1.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "1.0.0": {
-            "version": "1.0.0",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v1.0.0/com.vrvlog.liltoon-vrm-exporter-1.0.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "0.12.0-beta.9": {
-            "version": "0.12.0-beta.9",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.12.0-beta.9/com.vrvlog.liltoon-vrm-exporter-0.12.0-beta.9.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "0.12.0-beta.10": {
-            "version": "0.12.0-beta.10",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.12.0-beta.10/com.vrvlog.liltoon-vrm-exporter-0.12.0-beta.10.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "0.12.0-beta.8": {
-            "version": "0.12.0-beta.8",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.12.0-beta.8/com.vrvlog.liltoon-vrm-exporter-0.12.0-beta.8.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {}
-          },
-          "0.12.0-beta.7": {
-            "version": "0.12.0-beta.7",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.12.0-beta.7/com.vrvlog.liltoon-vrm-exporter-0.12.0-beta.7.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.12.0-beta.6": {
-            "version": "0.12.0-beta.6",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.12.0-beta.6/com.vrvlog.liltoon-vrm-exporter-0.12.0-beta.6.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.12.0-beta.5": {
-            "version": "0.12.0-beta.5",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.12.0-beta.5/com.vrvlog.liltoon-vrm-exporter-0.12.0-beta.5.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.12.0-beta.4": {
-            "version": "0.12.0-beta.4",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.12.0-beta.4/com.vrvlog.liltoon-vrm-exporter-0.12.0-beta.4.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.12.0-beta.3": {
-            "version": "0.12.0-beta.3",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.12.0-beta.3/com.vrvlog.liltoon-vrm-exporter-0.12.0-beta.3.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.12.0-beta.2": {
-            "version": "0.12.0-beta.2",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.12.0-beta.2/com.vrvlog.liltoon-vrm-exporter-0.12.0-beta.2.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.12.0-beta.1": {
-            "version": "0.12.0-beta.1",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.12.0-beta.1/com.vrvlog.liltoon-vrm-exporter-0.12.0-beta.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.15": {
-            "version": "0.11.15",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.15/com.vrvlog.liltoon-vrm-exporter-0.11.15.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.15-beta.2": {
-            "version": "0.11.15-beta.2",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.15-beta.2/com.vrvlog.liltoon-vrm-exporter-0.11.15-beta.2.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.15-beta.1": {
-            "version": "0.11.15-beta.1",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.15-beta.1/com.vrvlog.liltoon-vrm-exporter-0.11.15-beta.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.14": {
-            "version": "0.11.14",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.14/com.vrvlog.liltoon-vrm-exporter-0.11.14.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.13": {
-            "version": "0.11.13",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.13/com.vrvlog.liltoon-vrm-exporter-0.11.13.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.12": {
-            "version": "0.11.12",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.12/com.vrvlog.liltoon-vrm-exporter-0.11.12.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.12-beta.1": {
-            "version": "0.11.12-beta.1",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.12-beta.1/com.vrvlog.liltoon-vrm-exporter-0.11.12-beta.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.11": {
-            "version": "0.11.11",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.11/com.vrvlog.liltoon-vrm-exporter-0.11.11.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.11-beta.16": {
-            "version": "0.11.11-beta.16",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.11-beta.16/com.vrvlog.liltoon-vrm-exporter-0.11.11-beta.16.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.11-beta.15": {
-            "version": "0.11.11-beta.15",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.11-beta.15/com.vrvlog.liltoon-vrm-exporter-0.11.11-beta.15.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.11-beta.14": {
-            "version": "0.11.11-beta.14",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.11-beta.14/com.vrvlog.liltoon-vrm-exporter-0.11.11-beta.14.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.11-beta.13": {
-            "version": "0.11.11-beta.13",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.11-beta.13/com.vrvlog.liltoon-vrm-exporter-0.11.11-beta.13.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.11-beta.12": {
-            "version": "0.11.11-beta.12",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.11-beta.12/com.vrvlog.liltoon-vrm-exporter-0.11.11-beta.12.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.11-beta.9": {
-            "version": "0.11.11-beta.9",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.11-beta.9/com.vrvlog.liltoon-vrm-exporter-0.11.11-beta.9.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.11-beta.8": {
-            "version": "0.11.11-beta.8",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.11-beta.8/com.vrvlog.liltoon-vrm-exporter-0.11.11-beta.8.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.11-beta.7": {
-            "version": "0.11.11-beta.7",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.11-beta.7/com.vrvlog.liltoon-vrm-exporter-0.11.11-beta.7.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.11-beta.11": {
-            "version": "0.11.11-beta.11",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.11-beta.11/com.vrvlog.liltoon-vrm-exporter-0.11.11-beta.11.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.11-beta.10": {
-            "version": "0.11.11-beta.10",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.11-beta.10/com.vrvlog.liltoon-vrm-exporter-0.11.11-beta.10.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.11-beta.6": {
-            "version": "0.11.11-beta.6",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.11-beta.6/com.vrvlog.liltoon-vrm-exporter-0.11.11-beta.6.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.11-beta.5": {
-            "version": "0.11.11-beta.5",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.11-beta.5/com.vrvlog.liltoon-vrm-exporter-0.11.11-beta.5.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.11-beta.4": {
-            "version": "0.11.11-beta.4",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.11-beta.4/com.vrvlog.liltoon-vrm-exporter-0.11.11-beta.4.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.11-beta.3": {
-            "version": "0.11.11-beta.3",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.11-beta.3/com.vrvlog.liltoon-vrm-exporter-0.11.11-beta.3.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.11-beta.2": {
-            "version": "0.11.11-beta.2",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.11-beta.2/com.vrvlog.liltoon-vrm-exporter-0.11.11-beta.2.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.11-beta.1": {
-            "version": "0.11.11-beta.1",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.11-beta.1/com.vrvlog.liltoon-vrm-exporter-0.11.11-beta.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.10": {
-            "version": "0.11.10",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.10/com.vrvlog.liltoon-vrm-exporter-0.11.10.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.9": {
-            "version": "0.11.9",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.9/com.vrvlog.liltoon-vrm-exporter-0.11.9.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.8": {
-            "version": "0.11.8",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.8/com.vrvlog.liltoon-vrm-exporter-0.11.8.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.7": {
-            "version": "0.11.7",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.7/com.vrvlog.liltoon-vrm-exporter-0.11.7.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.6": {
-            "version": "0.11.6",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.6/com.vrvlog.liltoon-vrm-exporter-0.11.6.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.4": {
-            "version": "0.11.4",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.4/com.vrvlog.liltoon-vrm-exporter-0.11.4.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.3": {
-            "version": "0.11.3",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.3/com.vrvlog.liltoon-vrm-exporter-0.11.3.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.2": {
-            "version": "0.11.2",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.2/com.vrvlog.liltoon-vrm-exporter-0.11.2.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.1": {
-            "version": "0.11.1",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.1/com.vrvlog.liltoon-vrm-exporter-0.11.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.11.0": {
-            "version": "0.11.0",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.0/com.vrvlog.liltoon-vrm-exporter-0.11.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.10.6": {
-            "version": "0.10.6",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.10.6/com.vrvlog.liltoon-vrm-exporter-0.10.6.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.10.5": {
-            "version": "0.10.5",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.10.5/com.vrvlog.liltoon-vrm-exporter-0.10.5.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.10.4": {
-            "version": "0.10.4",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.10.4/com.vrvlog.liltoon-vrm-exporter-0.10.4.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.10.3": {
-            "version": "0.10.3",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.10.3/com.vrvlog.liltoon-vrm-exporter-0.10.3.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.10.2": {
-            "version": "0.10.2",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.10.2/com.vrvlog.liltoon-vrm-exporter-0.10.2.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.10.1": {
-            "version": "0.10.1",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.10.1/com.vrvlog.liltoon-vrm-exporter-0.10.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.10.0": {
-            "version": "0.10.0",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.10.0/com.vrvlog.liltoon-vrm-exporter-0.10.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.9.0": {
-            "version": "0.9.0",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.9.0/com.vrvlog.liltoon-vrm-exporter-0.9.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.8.1": {
-            "version": "0.8.1",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.8.1/com.vrvlog.liltoon-vrm-exporter-0.8.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.8.0": {
-            "version": "0.8.0",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.8.0/com.vrvlog.liltoon-vrm-exporter-0.8.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.7.4": {
-            "version": "0.7.4",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.7.4/com.vrvlog.liltoon-vrm-exporter-0.7.4.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.7.3": {
-            "version": "0.7.3",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.7.3/com.vrvlog.liltoon-vrm-exporter-0.7.3.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.7.2": {
-            "version": "0.7.2",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.7.2/com.vrvlog.liltoon-vrm-exporter-0.7.2.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.7.1": {
-            "version": "0.7.1",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.7.1/com.vrvlog.liltoon-vrm-exporter-0.7.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.7.0": {
-            "version": "0.7.0",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.7.0/com.vrvlog.liltoon-vrm-exporter-0.7.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.6.1": {
-            "version": "0.6.1",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.6.1/com.vrvlog.liltoon-vrm-exporter-0.6.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.6.0": {
-            "version": "0.6.0",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.6.0/com.vrvlog.liltoon-vrm-exporter-0.6.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.5.1": {
-            "version": "0.5.1",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.5.1/com.vrvlog.liltoon-vrm-exporter-0.5.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.5.0": {
-            "version": "0.5.0",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.5.0/com.vrvlog.liltoon-vrm-exporter-0.5.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.4.1": {
-            "version": "0.4.1",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.4.1/com.vrvlog.liltoon-vrm-exporter-0.4.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.4.0": {
-            "version": "0.4.0",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.4.0/com.vrvlog.liltoon-vrm-exporter-0.4.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.3.8": {
-            "version": "0.3.8",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.3.8/com.vrvlog.liltoon-vrm-exporter-0.3.8.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.3.7": {
-            "version": "0.3.7",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.3.7/com.vrvlog.liltoon-vrm-exporter-0.3.7.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.3.6": {
-            "version": "0.3.6",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.3.6/com.vrvlog.liltoon-vrm-exporter-0.3.6.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.3.5": {
-            "version": "0.3.5",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.3.5/com.vrvlog.liltoon-vrm-exporter-0.3.5.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.3.4": {
-            "version": "0.3.4",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.3.4/com.vrvlog.liltoon-vrm-exporter-0.3.4.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.3.3": {
-            "version": "0.3.3",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.3.3/com.vrvlog.liltoon-vrm-exporter-0.3.3.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.3.2": {
-            "version": "0.3.2",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.3.2/com.vrvlog.liltoon-vrm-exporter-0.3.2.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.3.1": {
-            "version": "0.3.1",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.3.1/com.vrvlog.liltoon-vrm-exporter-0.3.1.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          },
-          "0.3.0": {
-            "version": "0.3.0",
-            "name": "com.vrvlog.liltoon-vrm-exporter",
-            "displayName": "VR Vlog lilToon VRM Exporter",
-            "description": "Exports a VRM 1.0 MToon fallback and validated lilToon extension in one step.",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.3.0/com.vrvlog.liltoon-vrm-exporter-0.3.0.zip",
-            "zipSha256": null,
-            "unity": "2022.3",
-            "vpmDependencies": {
-              "com.vrmc.gltf": "0.131.x",
-              "com.vrmc.vrm": "0.131.x"
-            }
-          }
-        }
-      },
-      "com.vrmc.gltf": {
-        "id": "com.vrmc.gltf",
-        "name": "com.vrmc.gltf",
-        "displayName": "UniGLTF",
-        "description": "GLTF importer and exporter",
-        "latestVersion": "0.131.0",
-        "versionCount": 1,
-        "keywords": [
-          "gltf"
-        ],
-        "unity": "2021.3",
-        "author": {
-          "name": "VRM Consortium"
-        },
-        "versions": {
-          "0.131.0": {
-            "version": "0.131.0",
-            "name": "com.vrmc.gltf",
-            "displayName": "UniGLTF",
-            "description": "GLTF importer and exporter",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.15/com.vrmc.gltf-0.131.0.zip",
-            "zipSha256": null,
-            "unity": "2021.3",
-            "vpmDependencies": {
-              "com.unity.modules.animation": "1.0.0",
-              "com.unity.modules.imgui": "1.0.0",
-              "com.unity.modules.imageconversion": "1.0.0",
-              "com.unity.test-framework": "1.4.6",
-              "com.unity.mathematics": "1.2.6"
-            }
-          }
-        }
-      },
-      "com.vrmc.vrm": {
-        "id": "com.vrmc.vrm",
-        "name": "com.vrmc.vrm",
-        "displayName": "VRM-1.0",
-        "description": "VRM-1.0 importer",
-        "latestVersion": "0.131.0",
-        "versionCount": 1,
-        "keywords": [
-          "vrm",
-          "importer",
-          "avatar",
-          "vr"
-        ],
-        "unity": "2021.3",
-        "author": {
-          "name": "VRM Consortium"
-        },
-        "versions": {
-          "0.131.0": {
-            "version": "0.131.0",
-            "name": "com.vrmc.vrm",
-            "displayName": "VRM-1.0",
-            "description": "VRM-1.0 importer",
-            "url": "https://github.com/VR-Vlog/VR-Vlog-Avatar-Exporter/releases/download/v0.11.15/com.vrmc.vrm-0.131.0.zip",
-            "zipSha256": null,
-            "unity": "2021.3",
-            "vpmDependencies": {
-              "com.unity.timeline": "1.7.6",
-              "com.vrmc.gltf": "0.131.0"
-            }
-          }
-        }
-      }
-    }
+    "packageCount": 0,
+    "packages": {}
   },
   {
     "url": "https://wagunasu812.github.io/vpm-listing/index.json",
@@ -226404,7 +225261,7 @@
     "id": "io.github.z3y.vpm-package-listing",
     "author": "z3y",
     "hash": "1c8ce20637787da21794da4c1cbe91623cff168b075c6e384a1dd3139b02a594",
-    "last_updated": "2026-12-01T21:18:58.000Z",
+    "last_updated": "2026-12-01T21:18:57.000Z",
     "packageCount": 8,
     "packages": {
       "com.z3y.graphlit": {
